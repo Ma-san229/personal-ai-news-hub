@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-11-30",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "AI同士が文章を介さず情報を渡すとき、何を設計し直すか",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/mhamadajp/items/df536854c121178b66fd",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/songchong/items/cf50402859f6d83f9024",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Why I can't sell you a €1 email inbox",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://arxiv.org/abs/2611.27425",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "話題のChatMateの添付攻撃をOpenClawで試してみた",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/petittomato/articles/openclaw-chatmate-attack",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
