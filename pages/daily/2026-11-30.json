@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "AI同士が文章を介さず情報を渡すとき、何を設計し直すか",
+          "headline": "電子カルテから自動生成したQAベンチマークから得た教訓",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/mhamadajp/items/df536854c121178b66fd",
+              "source_url": "https://qiita.com/bumbuboon/items/7fe585b436bed36c89ff",
               "source_date": "2026-11-30"
             }
           ],
           "implications": []
         },
         {
-          "headline": "なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと",
+          "headline": "LLMに長編小説を書かせるための「階層YAML」設計 ― AIに“勝手に直させない”ためのルール集",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/songchong/items/cf50402859f6d83f9024",
+              "source_url": "https://qiita.com/tokyoscarecrow/items/204bc70a0348f1004679",
               "source_date": "2026-11-30"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Why I can't sell you a €1 email inbox",
+          "headline": "SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+              "source_date": "2026-11-30"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Sudoku's Hidden Rule",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+              "source_url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
               "source_date": "2026-11-30"
             }
           ],
           "implications": []
         },
         {
-          "headline": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "headline": "[イベント実施レポート] AIと働く日常を語る夜「Dots Night」を開催しました！",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://arxiv.org/abs/2611.27425",
-              "source_date": "2026-11-30"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "話題のChatMateの添付攻撃をOpenClawで試してみた",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/petittomato/articles/openclaw-chatmate-attack",
+              "text": "SB OAI Japan が公開",
+              "source_url": "https://zenn.dev/sboai_tech/articles/a8cf7d5eae54b5",
               "source_date": "2026-11-30"
             }
           ],
