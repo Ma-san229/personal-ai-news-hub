@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-01",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "quantGAIクオンツプラットフォームの更新日記-2026-11-29～30",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/gzhforever1994/items/706223bab7c688c1de61",
+              "source_date": "2026-12-01"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Cursor が Grok Build に名称変更など、12/1 の AI ニュース",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/xdaily/items/7d1f00413337f0a24b19",
+              "source_date": "2026-12-01"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "SB OAI Japan Advent Calendar 2026｜公開予定と見どころ",
+          "facts": [
+            {
+              "text": "SB OAI Japan が公開",
+              "source_url": "https://zenn.dev/sboai_tech/articles/e592e43b709f38",
+              "source_date": "2026-12-01"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ABEJA Tech Blog 313 件 (10年分) を分析してみた",
+          "facts": [
+            {
+              "text": "ABEJA が公開",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day1-1",
+              "source_date": "2026-12-01"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "組織のコンテキストをスキルにしたら、共有の問題になった：AIエージェント時代のエンジニアリング組織",
+          "facts": [
+            {
+              "text": "Insight Edge が公開",
+              "source_url": "https://techblog.insightedge.jp/entry/org-context-as-skills",
+              "source_date": "2026-12-01"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
