@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-02",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "文章ではなく「型のある判断」を返すモデル：Jev、決定モデルの脆さ、ベンチマークが測れないものをめぐる10本",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/redreamality/items/1be313a2315ccd3fa6ed",
+              "source_date": "2026-12-02"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Amazon がオープンウェイトの Ergo を公開など、12/2 の AI ニュース",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/xdaily/items/96a98bc11abe8624c4de",
+              "source_date": "2026-12-02"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "3年運用したAWS開発環境、そのリソースそろそろ消していいですか？",
+          "facts": [
+            {
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261202_aws_resource_deletion",
+              "source_date": "2026-12-02"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ゲーミングPC(Windows11 + Radeon + 32GBメモリ)でローカルLLMはどこまで動かせるのか",
+          "facts": [
+            {
+              "text": "ABEJA が公開",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day2-1",
+              "source_date": "2026-12-02"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール",
+          "facts": [
+            {
+              "text": "Insight Edge が公開",
+              "source_url": "https://techblog.insightedge.jp/entry/logic_tree_editor",
+              "source_date": "2026-12-02"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
