@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-03",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Ring -1 の外科医の訓練手順と知見 ― 教師データ生成から .r1m パックまで",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/nodokaha/items/9b48bf3d115dd0fbdf8e",
+              "source_date": "2026-12-03"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "DGX Spark 1 台でLLMは何人まで同時使用出来るのか？",
+          "facts": [
+            {
+              "text": "レトリバ が公開",
+              "source_url": "https://zenn.dev/retrieva_tech/articles/6af64ef219b709",
+              "source_date": "2026-12-03"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "facts": [
+            {
+              "text": "Hugging Face Blog が公開",
+              "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "source_date": "2026-12-03"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "GitHub Actions で Claude Security を週次で回し続けるようにしてみた",
+          "facts": [
+            {
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261203_weekly_claude_security",
+              "source_date": "2026-12-03"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Joint statement on transition to post-quantum cryptography",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+              "source_date": "2026-12-03"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
