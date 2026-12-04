@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-04",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "【LM Studio】LM Linkで遠隔のGPU PCのローカルLLMを、手元のlocalhostからHTTPリクエストで使う",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/kassy-dev/items/1cdf4fdb009c5b5f1224",
+              "source_date": "2026-12-04"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIの「この回答だけ取り消したい」をGitで実装したときにハマったこと",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/hapick8350/items/2287b3e669d244cb8d5e",
+              "source_date": "2026-12-04"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Keeping HTTPS Connections Safe in Chrome",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+              "source_date": "2026-12-04"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【新卒入社リアルレポート：2026年4月入社編】データサイエンティスト・セールス・エンジニア、職種の異なる新卒3人の研修3か月～現場デビューに迫る！",
+          "facts": [
+            {
+              "text": "BrainPad が公開",
+              "source_url": "https://blog.brainpad.co.jp/entry/2026/12/04/140000",
+              "source_date": "2026-12-04"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+              "source_date": "2026-12-04"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
