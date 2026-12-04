@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-05",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Anthropicが事前学習の損失曲線を公開：Kaplan氏の新記事を解説",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/picnic/items/40bc2255d3683d6b923f",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Qwen4-35B-A3B の config.json を読んでみた：56.8B パラメータの内訳、12 ベンチマーク、運用時の注意点 4 つ",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/redrouter/items/7883e94c31fe3835734a",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Claude still falls for old jailbreak exploits",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Expanding AI access for California’s public servants",
+          "facts": [
+            {
+              "text": "OpenAI News が公開",
+              "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
