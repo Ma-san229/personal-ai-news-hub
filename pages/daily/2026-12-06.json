@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-06",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "【AIの守り方⑧】ウイルス対策ソフトでは足りない理由。入口ではなく出口で見張る",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/naoto-shimoda/items/3814d84f4ab84ccc12e4",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "同じワークスペースで GLM 5.4 と GLM 5.3 を切り替える",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/graceturner_ai/items/fac02d689a37874117f5",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "自宅に置くAI仲人――Surface Laptop Ultraを“専属の仲人ボックス”にする構想",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/hirosi1027/articles/86239dea0b106e",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
