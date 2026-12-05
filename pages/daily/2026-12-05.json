@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Anthropicが事前学習の損失曲線を公開：Kaplan氏の新記事を解説",
+          "headline": "国産LLMを作ろう！第二弾【微調整のテスト】",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/picnic/items/40bc2255d3683d6b923f",
+              "source_url": "https://qiita.com/ayunabezx/items/c63c8041661f9d1a5377",
               "source_date": "2026-12-05"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Qwen4-35B-A3B の config.json を読んでみた：56.8B パラメータの内訳、12 ベンチマーク、運用時の注意点 4 つ",
+          "headline": "日本語の入力は止まるか：watsonx の2つのガードレールを20個の入力で試した",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/redrouter/items/7883e94c31fe3835734a",
+              "source_url": "https://qiita.com/sdt-bizdev/items/231f0041e10794a86f89",
               "source_date": "2026-12-05"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Claude still falls for old jailbreak exploits",
+          "headline": "2026/12/05 #759 - 今日の技術情報ダイジェスト",
+          "facts": [
+            {
+              "text": "Engineer's Digest（ponkotsu.dev） が公開",
+              "source_url": "https://www.ponkotsu.dev/entry/20261205/1796439998",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "同じAIで形の違うロボットを制御できるのか？ AIRoA-0をMuJoCoで試す",
+          "facts": [
+            {
+              "text": "松尾研究所 が公開",
+              "source_url": "https://zenn.dev/mkj/articles/airoa0-yubi-robot-transfer",
+              "source_date": "2026-12-05"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-              "source_date": "2026-12-05"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-              "source_date": "2026-12-05"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Expanding AI access for California’s public servants",
-          "facts": [
-            {
-              "text": "OpenAI News が公開",
-              "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+              "source_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
               "source_date": "2026-12-05"
             }
           ],
