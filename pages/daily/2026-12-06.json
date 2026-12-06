@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "【AIの守り方⑧】ウイルス対策ソフトでは足りない理由。入口ではなく出口で見張る",
+          "headline": "\"Sarashina\"とは何者か？",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/naoto-shimoda/items/3814d84f4ab84ccc12e4",
+              "source_url": "https://qiita.com/wakama1994/items/7b11d5a0901ac870e538",
               "source_date": "2026-12-06"
             }
           ],
           "implications": []
         },
         {
-          "headline": "同じワークスペースで GLM 5.4 と GLM 5.3 を切り替える",
+          "headline": "オントロジーは「繋ぐ」話じゃない。「意味を揃える」話だ",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/graceturner_ai/items/fac02d689a37874117f5",
+              "source_url": "https://qiita.com/TT-Resolver/items/de81ea1d57669f4cb19c",
               "source_date": "2026-12-06"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "headline": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
               "source_date": "2026-12-06"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+          "headline": "Lima で AI エージェントを隔離して分かった、通信と認証情報は自分で絞る",
+          "facts": [
+            {
+              "text": "Algomatic が公開",
+              "source_url": "https://tech.algomatic.jp/entry/lima-ai-agent-sandbox-2026-12",
+              "source_date": "2026-12-06"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-              "source_date": "2026-12-06"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "自宅に置くAI仲人――Surface Laptop Ultraを“専属の仲人ボックス”にする構想",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/hirosi1027/articles/86239dea0b106e",
+              "source_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
               "source_date": "2026-12-06"
             }
           ],
