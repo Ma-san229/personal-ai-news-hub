@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "🤖富士通PHOTONはなぜ叩かれてしまったのか ── 技術の中身より先に「看板」が独り歩きした話🖥️",
+          "headline": "ローカル LLM でパケット解析クイズを生成 pcap2quiz の現状",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/outcast_zari/items/facfb02923006322c643",
+              "source_url": "https://qiita.com/yasumichi/items/8c3e32f886c7a000ef5d",
               "source_date": "2026-12-07"
             }
           ],
           "implications": []
         },
         {
-          "headline": "AIはなぜ「さっき言ったこと」を忘れるのか",
+          "headline": "【LLMセキュリティ】間接的プロンプトインジェクションの脅威と対策",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9",
+              "source_url": "https://qiita.com/akariinc_talent_success/items/cf09457e6b1cf5534db5",
               "source_date": "2026-12-07"
             }
           ],
           "implications": []
         },
         {
-          "headline": "How fast can you break an elliptic curve?",
+          "headline": "埋め込みモデルを試す",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://ecdlp.live/",
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261207_test_embedding_models",
               "source_date": "2026-12-07"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Cracking the cryptogram in a Zürich law firm's window",
+          "headline": "配送計画を LLM にシミュレーターで1手ずつ考えさせてみた",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261206_llm_simulator_pvrp",
               "source_date": "2026-12-07"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+          "headline": "システムの開発当時の仕様の決定経緯を検索するAgentic RAGを開発運用している話",
           "facts": [
             {
-              "text": "Google Cloud Japan が公開",
-              "source_url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+              "text": "Insight Edge が公開",
+              "source_url": "https://techblog.insightedge.jp/entry/ops-chat-agent",
               "source_date": "2026-12-07"
             }
           ],
