@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-09",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Nano Banana 3",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "facts": [
+            {
+              "text": "Google AI Blog が公開",
+              "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "facts": [
+            {
+              "text": "Google AI Blog が公開",
+              "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "いつから「効いて」いるの？",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/uduki-oh-yeah/items/bdae6a077dccaa554cff",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
