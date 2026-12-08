@@ -1,6 +1,536 @@
 {
-  "updatedAt": "2026-12-07T08:12:31.404Z",
+  "updatedAt": "2026-12-08T02:00:30.364Z",
   "articles": [
+    {
+      "id": "3ca8983686d0cec21523ef61",
+      "title": "Gemini APIで会話の途中から指示と関数ツールを切り替える（system_input／プレビュー）",
+      "url": "https://qiita.com/sin-aiagent/items/76069affe06e4814a103",
+      "publishedAt": "2026-12-08T01:53:38.000Z",
+      "description": "2026年12月3日、GoogleはGemini APIで「会話の途中から指示と関数ツールを更新する」仕組みをパブリックプレビューとして発表しました。この記事は公式発表とドキュメントを読み、「途中で読み取り専用に切り替える」という場面に当てはめて整理したものです（確認日：2...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "3f73ea557e4ca92ed6156420",
+      "title": "Google が Gemini API のレート制限を 3 倍に引き上げなど、12/8 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/fff22bb0bcc6a847909e",
+      "publishedAt": "2026-12-08T01:48:26.000Z",
+      "description": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。\n\n2026年12月8日更新。今日は 12 本です。\n毎朝メールで受け取る場合はこちら。\n\n今日の 3 本\n\nGoogle、Gemini API のレート制限を 3 倍に引...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "d3798e884b591f0120c94170",
+      "title": "文章の矛盾を AI が指摘する執筆支援ツール Sarashina Editor を試験公開しました",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/sarashina-editor",
+      "publishedAt": "2026-12-08T01:46:19.000Z",
+      "description": "段落同士の食い違いや論理の飛躍を見つけて、理由と修正案を示す執筆支援ツール「Sarashina Editor」を公開しました。UIST 2026 で発表した研究 DocuDebug をもとに、日本語に強い Sarashina で動きます。",
+      "sourceName": "SB Intuitions",
+      "category": "engineer",
+      "feedId": "tbrf-sb-intuitions"
+    },
+    {
+      "id": "15b6f58d9c21257505d901f5",
+      "title": "LLM UIの「臭い」とは？HNで話題のアンチパターンと回避策",
+      "url": "https://qiita.com/picnic/items/1819e1e919674095aea0",
+      "publishedAt": "2026-12-08T00:52:14.000Z",
+      "description": "はじめに\n2026年12月8日、Hacker News で 「LLM UI smells and how to avoid them」 という投稿が 1,087ポイント を集めました。投稿者は supermatt 氏で、リンク先は GitHub Gist です。\n\n元記事...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "3a8fcd70e33ff92cbfbb1139",
+      "title": "Cursor Cloud Agentsが@Buildでチーム共同作業に対応、Agent SDKも一般提供",
+      "url": "https://qiita.com/picnic/items/a0b28704e902faf0fd33",
+      "publishedAt": "2026-12-08T00:50:57.000Z",
+      "description": "はじめに\nCursor は 2026年10月16日〜12月7日に、Cloud Agents を中心とした大型アップデートを続けて公開しました。主な内容は次のとおりです。\n\n@Build によるマルチプレイヤーエージェント（Slack / Teams / Linear /...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "2d9aceaa2211e68436c2ba69",
+      "title": "Google Cloud でデータレイクハウスはどう実現する？── 中核となる「レイクハウス」を簡単にご紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/acb752b9b3ec5d",
+      "publishedAt": "2026-12-08T00:33:39.000Z",
+      "description": "皆さん、グーグルクラウドのレイクハウスというプロダクトはご存じでしょうか。 「レイクハウス」と聞くと、データレイクとデータウェアハウスを組み合わせた一般的なアーキテクチャ（データレイクハウス）を思い浮かべる方が多いかもしれません。Google Cloud には、データレイクハウスアーキテクチャを実現するためのマネージドなストレージエンジンとして、「レイクハウス（Lakehouse）」 というプロダクトが存在します。 かつて BigLake と呼ばれていたプロダクトが 2026 年 4 月に名称変更されたもので、API（biglake.googleapis.com）や CLI などには現在...",
+      "sourceName": "Google Cloud Japan",
+      "category": "engineer",
+      "feedId": "tbrf-google-cloud-jp"
+    },
+    {
+      "id": "0446ca9b7968de76ceb35e62",
+      "title": "わたしは、十分覚えている ― 毎晩 9 分遅れる通知と、VPC ファイアウォール",
+      "url": "https://zenn.dev/google_cloud_jp/articles/vpc-firewall-9min-delay",
+      "publishedAt": "2026-12-08T00:14:36.000Z",
+      "description": "この記事は Google Cloud Japan Advent Calendar 2026 の 8 日目の記事です。 Google Cloud の VPC ファイアウォールのしくみとトラブルシューティング手法について架空の人物の会話を通してお届けいたします。読者への挑戦状つきの本格ミステリー仕立てです。 ※図版は PC ではクリックで拡大、スマホではピンチ操作や横向き表示でご覧いただけます。 自分の書いたコードにバグがあってほしい。 エンジニアがそう願う朝はめったにない。流宇太（るうた）にとっては今朝がそれだった。 12 月 8 日、火曜日。午前 8 時 35 分。検証センターの 221...",
+      "sourceName": "Google Cloud Japan",
+      "category": "engineer",
+      "feedId": "tbrf-google-cloud-jp"
+    },
+    {
+      "id": "3f8a2157e8e86f2fab3d44d3",
+      "title": "幼馴染の恋愛相談に自由入力で答える LLM 恋愛ADV「負けヒロイン育成計画」を作っている",
+      "url": "https://zenn.dev/emuni/articles/llm-romance-adv-heroine-advisor",
+      "publishedAt": "2026-12-08T00:05:27.000Z",
+      "description": "この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月8日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発しているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している LLM 恋愛アドベンチャー「負けヒロイン育成計画」の Web 版をご紹介します🐱 幼馴染のヒロインの恋愛相談に、選択肢ではなく自分の言葉で答えるゲームです。 プレイヤーは匿名の恋愛相談サービスの相談員になり、控えめ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "8cc44701e2d8b10d986f0401",
+      "title": "話者分離・話者識別の実務入門",
+      "url": "https://tech-blog.abeja.asia/entry/advent-2026-day8-1",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "description": "0. はじめに こんにちは！ABEJAのデータサイエンス（DS）部の大田です。本記事は、ABEJAアドベントカレンダー2026の8日目の記事です。 プロジェクトで話者認識を扱う機会があったので、ビジネス職の方にも伝わるように、要件を整理したり、技術メンバーと相談したりする際に知っておきたいことをまとめてみました。 本記事では、まず用語と要件の整理から始め、話者分離の仕組み、文字起こしとの組み合わせ方、個人名や役割を付ける方法、実際のプロジェクトで起きやすい失敗と評価のポイントを順に紹介します。技術的な話にも少し踏み込みますが、「何を実現したいのか」「どんな条件だと難しくなるのか」「何を確認して…",
+      "sourceName": "ABEJA",
+      "category": "engineer",
+      "feedId": "tbrf-abeja"
+    },
+    {
+      "id": "cc694aa6e7ccc20d40f79814",
+      "title": "CLAUDE.md と AGENTS.md の最新の書き方 ── 論文7本と Anthropic・OpenAI の公式文書から読む",
+      "url": "https://zenn.dev/singularity/articles/claude-md-agents-md-research",
+      "publishedAt": "2026-12-07T23:33:19.000Z",
+      "description": "CLAUDE.md を使い始めると、だんだん長くなっていきます。 AI が同じミスをしたら一行足す。それでも守らないので、行頭に IMPORTANT を付ける。まだ守らないので、MUST や NEVER を大文字にする。気がつくと数百行になっていて、どこに何が書いてあるのか自分でも分からない。そんな CLAUDE.md を抱えている人は多いのではないでしょうか。 ところが、今の Anthropic と OpenAI の公式文書を読むと、こうした書き方の多くは「もうやらなくてよい」側に入っています。2026年に入ってからは、指示ファイルが本当に効いているのかを実際に測った論文もいくつか出ま...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "f28542fe4dda2ad68dc308b1",
+      "title": "Binance APIとRSSニュースで作るAIトレードアプリ ― 分析・注文・リスク制御のつなぎ方",
+      "url": "https://zenn.dev/sboai_tech/articles/c6bc21b059d213",
+      "publishedAt": "2026-12-07T23:30:05.000Z",
+      "description": "本記事で紹介する「コインメイト」は、筆者本人が自身の口座・資金で利用するために開発した個人用アプリです。第三者向けのサービス提供や取引代行は行っていません。本記事は、個人開発で得た技術的な知見を共有するものです。 コインの値動きを確認するとき、チャートだけでなく、関連ニュースや市場全体の動きも気になります。これらを別々に確認する手間を減らしたいと考え、分析から注文までを一つのアプリで扱える「コインメイト」を作りました。 Binanceの市場データとRSSニュースを取り込み、AIが分析意見、売買シグナル、注文数量を出力します。AI分析に基づく自動注文のほか、画面のボタンから手動で注文するこ...",
+      "sourceName": "SB OAI Japan",
+      "category": "engineer",
+      "feedId": "tbrf-sb-oai-japan"
+    },
+    {
+      "id": "ed17b5305441acba6938d728",
+      "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
+      "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+      "publishedAt": "2026-12-07T23:30:05.000Z",
+      "description": "私は、外国製のオープンウェイトモデルを日本語で継続事前学習（CPT）するなら、日本語を流暢にするだけでなく、新しい知識も与えたいと考えています。そのためには、新しい日本語のデータが要ります。 Common Crawl から作った日本語のデータセットには、ABEJA-CC-JA があります。私もこれまで大変お世話になってきました。これほど大規模な日本語のデータセットを公開してくださった ABEJA の皆さんに、感謝しています。ABEJA-CC-JA に含まれるのは2019年から2023年までのクロールで、今となってはやや内容が古くなっています。また、ABEJA-CC-JA は、性的なページ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "7989077fbd09017d26f484a2",
+      "title": "2026/12/08 #762 - 今日の技術情報ダイジェスト",
+      "url": "https://www.ponkotsu.dev/entry/20261208/1796684752",
+      "publishedAt": "2026-12-07T23:05:52.000Z",
+      "description": "Claude Codeの調査スキル「imozuru」の紹介 Meta「Muse」のスペース機能で作るミニアプリ Active Directoryの仕組みを学べる無償技術書の公開 富士通の新技術PHOTONによるLLM高速化と国産モデル AI時代に基礎学習が重要な理由と開発者の心構え AIエージェントに仕様書を読ませる環境づくりと開発プロセス LLMで売買ルールを自動探索するループの構築 Googleのゲーム生成AI「Pillowfort」公開 Android 18のコードネーム「Daifuku」決定 SaaS管理サービスへの不正アクセスと情報漏えい AI時代のエンジニアが業務の前提を疑う提案 …",
+      "sourceName": "Engineer's Digest（ponkotsu.dev）",
+      "category": "engineer",
+      "feedId": "engineers-digest"
+    },
+    {
+      "id": "8ea3ebb79827e3dfde1a4cb1",
+      "title": "「嘘をつけない」AIエージェントを作る：エビデンスに基づく金融予測",
+      "url": "https://zenn.dev/natpaphonnn/articles/agenthon-2026-track4-evidence-grounded",
+      "publishedAt": "2026-12-07T23:00:06.000Z",
+      "description": "この記事は Medium に投稿した英語版の日本語訳です。 英語版：Building an AI Agent That Can’t Lie: Evidence-Grounded Financial Forecasting NeurIPS 2026 Competition Track「Agenthon 2026」Track 4 の振り返りです。ベースライン 0.15 から、最終的に 63 チーム中 9 位までの過程をまとめます。 カバーイラスト：Google Gemini で生成 Agenthon 2026 は NeurIPS 2026 Competition Track の一つで、テーマ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "109b12c5d9c706499b27ccae",
+      "title": "AIに書かせ、極小Rust核で証明する：要件・設計からドメイン専用言語(DSFL)まで検証する「xiryu（犀龍）」を公開した",
+      "url": "https://zenn.dev/caphtech/articles/xiryu-untrusted-ai-trusted-kernel-verification",
+      "publishedAt": "2026-12-07T22:43:42.000Z",
+      "description": "AIエージェントに状態遷移の設計やDBマイグレーションを書かせると、単体テストをすべて通したあとで「特定の手順で切り戻したときだけデータが欠ける」「別の操作と重なった瞬間にロックで止まる」といった不具合がすり抜けます。書く側もレビューする側も同じLLMである以上、目視や自己点検だけでは見落としが消えません。 今回公開した 「xiryu（犀龍）」 は、AIに仕様やドメイン翻訳器を書かせつつその出力は一切信用せず、外部依存ゼロ・数百行のRust製チェッカーだけで正しさを機械監査する形式検証フレームワークです。Apache-2.0ライセンスのもと、全523件のテストスイートを skipped=...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "2eac9e6c2efe28c23f7bc69d",
+      "title": "AIにnote記事執筆を初委任した実録：R1不合格（重大4件）からR2合格までの品質ゲート検証",
+      "url": "https://zenn.dev/makase_roku/articles/d289a8190246c4",
+      "publishedAt": "2026-12-07T22:26:50.000Z",
+      "description": "「任せ録」（@makase_roku）は AI エージェントに副業の作業と運用を任せる実験を一次記録だけで公開しているアカウントです。2026-12-06 05:58 公開の note 週次まとめ第1号（通し第14回）の執筆を Gemini 4 Neon へ初委任した試行では、第1回レビュー（以下 R1）で重大 4件・軽微 7件が出て不合格となり、修正後の第2回レビュー（以下 R2）で合格（重大 0件）しました。 AI エージェントに記事執筆を任せたいが品質が心配な方や、AI 運用の実録を追っている方に向けて書きました。この記事で持ち帰れる内容は次の 3点です。 「書く」と「確かめる」の...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "94d1d0309f09daca09cdb219",
+      "title": "Claude と一緒に学びながらゼロから作る TypeScript 製 Transformer",
+      "url": "https://zenn.dev/mediba/articles/f9fff4dc052717",
+      "publishedAt": "2026-12-07T22:00:09.000Z",
+      "description": "Transformer は、2017年に Google の研究者らが論文「Attention Is All You Need」で発表した、AI モデルの設計です。ChatGPT や Claude といった今の生成 AI は、どれもこの設計を土台にしています。 Transformer の仕組みをほとんど知らなかった私が、AI（Claude）と対話しながら Transformer を TypeScript で実装し、小さな実験を重ねてみました。この記事は、その記録です。 コードの大半は Claude が書きました。一方で、疑問を投げかけたり、仮説を立てて実験を頼んだりしたのは私です。Clau...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "dec48b11b1e5d80be2f82c9f",
+      "title": "自作のローカルAIエージェントにAgent Skillsを足したら、Qwen2.5-Coderだけ0回だった理由",
+      "url": "https://zenn.dev/eight_blog/articles/459268f336c7bc",
+      "publishedAt": "2026-12-07T21:44:22.000Z",
+      "description": "Claude Code などで使える「スキル」（Agent Skills・SKILL.md）を、llama-cpp-python で動かしている自作のローカル AI エージェントにも読めるようにしました。同じスキルを3つのローカルモデルに使わせると、Ministral 3 14B はほぼ毎回開いたのに、Qwen2.5-Coder 14B は 0 回でした。原因はモデルの賢さではなく、道具の呼び出しの「包み方」でした。 公式の手引き（agentskills.io の \"How to add skills support to your agent\"）の流れどおり、4段階です。 探す：~/....",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "0e28ebc2c924df5e8877e06c",
+      "title": "さくらの AI Engine に同じ音声メモを渡す — 文字起こしと構造化 9 モデルを 126 リクエストで測る",
+      "url": "https://zenn.dev/wisteriacorp/articles/wisteria-405cc0ebf8ef",
+      "publishedAt": "2026-12-07T21:25:53.000Z",
+      "description": "音声メモを「予定とタスク」に変える CLI を作り、これまで文字起こしエンジンと LLM をいくつも同じ物差しで比べてきました（文字起こし 25 条件・構造化 19 項目・ローカルとクラウドの使い分け）。今回は、さくらの AI Engine の無償プランで使えるモデルを、同じ 6 文・同じ採点にそのまま通しました。6 文に絞ったのは、過去の比較と同じ物差しで並べるためです。 基盤モデル無償プランで使いました。チャットは月 3,000 回、文字起こしは月 50 回まで無料です。超えても自動で従量課金には切り替わらず、リクエストにレート制御（HTTP 429）がかかります。 さくらのクラウド...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "462e27556203ee3e676b32c1",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "publishedAt": "2026-12-07T21:20:41.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800830\">https://news.ycombinator.com/item?id=50800830</a></p>\n<p>Points: 154</p>\n<p># Comments: 34</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "4bd4e12af03766f1d3b46111",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "description": "\n<p><a href=\"https://agus.red/writeups/tcp-port-hijack/\" rel=\"nofollow\">https://agus.red/writeups/tcp-port-hijack/</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 381</p>\n<p># Comments: 84</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "f4e07bc5338179c0fb20b855",
+      "title": "PHOTON型は家庭用GPUでも速い？ RTX 4080 SUPERで速度・VRAM・正答率を測った",
+      "url": "https://zenn.dev/kyusuya/articles/photon-local-gpu-followup",
+      "publishedAt": "2026-12-07T20:34:10.000Z",
+      "description": "長い仕様書やゲームの検証ログを、手元のPCでもっと軽く読ませたい。前の記事では、履歴を短くする合成実験と原文検索を比べました。今回は、OpenPHOTONを使って小さな変換モデルを作り、速度と正答率を別々に測りました。さらに、別実装の有志版Rebuiltで圧縮が始まる境目を調べ、量子化したQwen4も比較に加えました。 結果は少し意外でした。最初は普通のモデルよりVRAMを食いました。ところが、使っていない計算を省くだけで、同じ重み・同じ生成結果のままピークが3.68 GiBから1.38 GiBに。速度にも余裕が出ました。一方、短い根拠を見せた四択問題では、通常モデルの11/24正解に対...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "a2585d77a5347dda78989e87",
+      "title": "AIエージェント評価で「沈黙＝承認」が破綻する理由：JCS指標と1,572件の実測",
+      "url": "https://zenn.dev/gospel/articles/ai-agent-eval-silence-is-not-approval",
+      "publishedAt": "2026-12-07T20:10:18.000Z",
+      "description": "評価フレームワークを入れて「合格率 99%」と出た。ところが本番では、運用者が何も言わなかった操作が、後から「そんな指示はしていない」と言われる。壊れているのはモデルではなく、ラベルの読み方です。運用者の沈黙を「承認」として数えると、評価は静かに嘘になります。 この記事では、公開仕様 iLang v5 の判断層（11 次元ベクトル → 決定論的カスケード）を例に、評価指標をどう設計すれば沈黙を誤読しないかを、公開されている実測値と、手元で再現できる採点コードで示します。 沈黙は承認ではありません。運用者の記録では「操作は記録に残っていて取り消せる」という意味で、「正しかった」ではありませ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "2fe5a14d1534c36622d4c8d4",
+      "title": "[クソアプリ Advent Calendar 2026] カスタマーサポート体験ゲーム",
+      "url": "https://zenn.dev/trtd56/articles/c1bd837b429cc1",
+      "publishedAt": "2026-12-07T19:52:02.000Z",
+      "description": "この記事は クソアプリ Advent Calendar 2026 の シリーズ 2 の 8日目の記事です。 「AI が人間の仕事を奪う」と言われるようになって、しばらく経ちました。なかでもよく名前が挙がるのが、コールセンターの仕事です。 実際、電話に AI が出る「ボイスボット」は、いろいろな会社が作っています。 AI Shift の AI Messenger Voicebot: コールセンター向けのボイスボット Sierra: Salesforce の元共同 CEO が作った、大企業向けのお客様対応 AI エージェントの会社。電話にも出ます IVRy: 店や会社の代表電話に AI が出...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "e0e03f2247270836d6e83ecd",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://cohere.com/blog/transcribe-2\">https://cohere.com/blog/transcribe-2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799662\">https://news.ycombinator.com/item?id=50799662</a></p>\n<p>Points: 248</p>\n<p># Comments: 86</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "ed293eeb933cc4d3234c9981",
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "publishedAt": "2026-12-07T19:30:37.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.githubstatus.com/incidents/53t083fsgv4t\">https://www.githubstatus.com/incidents/53t083fsgv4t</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799396\">https://news.ycombinator.com/item?id=50799396</a></p>\n<p>Points: 101</p>\n<p># Comments: 68</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "6dc9285c9ff318966e42576b",
+      "title": "スマートグラス（Even Realities G2）のアプリの裏側を、記憶を持つ自作のアシスタントAIに差し替えた",
+      "url": "https://zenn.dev/kaminariume/articles/smart-glasses-backend-to-own-ai",
+      "publishedAt": "2026-12-07T19:20:12.000Z",
+      "description": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 スマートグラスの Even Realities G2 から、AIエージェントに話しかけて使っています。G2 のアプリが話す相手（応答を作る側）は、Even Realities が配布している公式のプログラム even-terminal と、その後ろで動く Claude Code です。 G2 がどんな機器で、ふだんどう使っているかは、スマートグラス E...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "972336b98b976099dac656b7",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "publishedAt": "2026-12-07T19:11:24.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://defyallchallenges.com/\">https://defyallchallenges.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799160\">https://news.ycombinator.com/item?id=50799160</a></p>\n<p>Points: 119</p>\n<p># Comments: 27</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "cc002c2bf9a00d55f4e7ac5e",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "description": "\n<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.<p>I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https://susam.net/msc-maths.html\" rel=\"nofollow\">https://susam.net/msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50798828\">https://news.ycombinator.com/item?id=50798828</a></p>\n<p>Points: 657</p>\n<p># Comments: 78</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "e247d10d144848f42203822c",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "sourceName": "Google AI Blog",
+      "category": "engineer",
+      "feedId": "oai-google-ai"
+    },
+    {
+      "id": "389f6d95549c4a9a56898beb",
+      "title": "単一バイナリの AI カスタマーサポートを VPS にデプロイした話（依存は PostgreSQL / Redis / Qdrant）",
+      "url": "https://zenn.dev/lni_wang/articles/5c1c34dd44a052",
+      "publishedAt": "2026-12-07T17:38:51.000Z",
+      "description": "個人開発で AI カスタマーサポートシステム Supervaxe を作っています。配布形態は単一のバイナリで、自分のサーバーに置いて運用するタイプのソフトウェアです。この記事では、一台の VPS にデプロイして H5 のチャットウィジェットが応答を返すところまでの手順を、実際の構成に沿って解説します。 Docker やコンテナオーケストレーションは使いません。バイナリを置いて、設定ファイルを編集して、起動する。工程はそれだけですが、外部依存の扱いにいくつか落とし穴があるので、そこを中心に書きます。 デプロイ後の構成は次のようになります。 顧客からの入り口は H5 チャットウィジェット（W...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "01cc0bebaf92ab2ecfe512df",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "publishedAt": "2026-12-07T17:37:36.000Z",
+      "description": "\n<p>I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797973\">https://news.ycombinator.com/item?id=50797973</a></p>\n<p>Points: 329</p>\n<p># Comments: 323</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "8bbc84f21065b35516527c32",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://fig.blue/posts/they-are-vibecoding-in-the-field/\">https://fig.blue/posts/they-are-vibecoding-in-the-field/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797510\">https://news.ycombinator.com/item?id=50797510</a></p>\n<p>Points: 447</p>\n<p># Comments: 262</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "a0bc238f53fc8d13a658c08f",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "description": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "sourceName": "GitHub Blog",
+      "category": "engineer",
+      "feedId": "oai-github-blog"
+    },
+    {
+      "id": "ab94efdc8b9d8e60419a21bb",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "publishedAt": "2026-12-07T16:54:26.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797440\">https://news.ycombinator.com/item?id=50797440</a></p>\n<p>Points: 180</p>\n<p># Comments: 91</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "4b8f78ffde3403ce74dca3b0",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "publishedAt": "2026-12-07T16:44:34.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap\">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797321\">https://news.ycombinator.com/item?id=50797321</a></p>\n<p>Points: 283</p>\n<p># Comments: 177</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "a4ff3333c146d86412b2991a",
+      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "publishedAt": "2026-12-07T16:26:54.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://arxiv.org/abs/2612.07426\">https://arxiv.org/abs/2612.07426</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797112\">https://news.ycombinator.com/item?id=50797112</a></p>\n<p>Points: 153</p>\n<p># Comments: 105</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "4f055a578713f72ea8a1d043",
+      "title": "LoRA 学習がしたかっただけなのに、気づいたらツールを作っていた話",
+      "url": "https://zenn.dev/ml/articles/b50fdf1440b563",
+      "publishedAt": "2026-12-07T16:15:52.000Z",
+      "description": "画像生成で遊んでいると、「このキャラの LoRA があればなあ」とか「この絵柄、自分でも出せたらなあ」と思うことがよくあります。LoRA 学習自体にはずっと興味があって、何度か手を出してはみたんですが、正直なところ毎回どこかで挫折していました。 まず、始めるまでが大変なんですよね。環境を作って、スクリプトを用意して、設定ファイルを書いて……と、学習そのものにたどり着く前にけっこう体力を持っていかれます。 なんとか動かせるところまで来ても、今度は設定項目の多さに圧倒されます。rank、alpha、学習率、repeats、epoch、オプティマイザ、スケジューラ。どれも意味はあるんでしょうけ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "1f700d41f830aaca1d7f3dc7",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
+      "description": "\n<p>Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.<p>I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output.<p>This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796504\">https://news.ycombinator.com/item?id=50796504</a></p>\n<p>Points: 170</p>\n<p># Comments: 160</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "03939c1340568b5b8a7e85fd",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "publishedAt": "2026-12-07T15:19:41.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796259\">https://news.ycombinator.com/item?id=50796259</a></p>\n<p>Points: 178</p>\n<p># Comments: 63</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "52116a831ea6917bd610be75",
+      "title": "Sarashinaを用いた社会シミュレーション実験",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449",
+      "publishedAt": "2026-12-07T15:04:49.000Z",
+      "description": "※この記事はSarashina Advent Calendar 2026 8日目の記事として書かれました。 こんにちは、SB Intuitions株式会社の金川裕司です。 突然ですが、皆さんは未来を予測したいと思ったことはありませんか？将来何が起こるかわからないと、怖いし不安ですよね。なので、未来に何が起きるかわかっていたら安心できると思うのですが、実際、未来を予測することはどのくらい可能なのでしょうか？今日帰って何をするかとか、自分一人のことだったら、大体予測できそうに思えます。しかし、家族だったり、他人のことが関わってきたらどうでしょうか？例えば某国の大統領が明日何をするかとか、中々予測で…",
+      "sourceName": "SB Intuitions",
+      "category": "engineer",
+      "feedId": "tbrf-sb-intuitions"
+    },
+    {
+      "id": "32f2ef62bae945a55615a281",
+      "title": "RTX 4090のローカルLLMはクラウドAIエージェントの代わりになるか？ Qwen4 × Hermes Agentで実用タスクを検証",
+      "url": "https://zenn.dev/handy_inc/articles/775a3903065ae1",
+      "publishedAt": "2026-12-07T15:00:07.000Z",
+      "description": "この記事は Handy Developers Advent Calendar 2026 の8日目の記事です。 RTX 4090でQwen4-35B-A3Bを動かすHermes Agentに、私が私生活の調べものに使っているクラウドAIエージェントのMuseと同じ調査タスクを渡しました。結果は次のとおりです。 両者とも、タスクの読み取りから候補の比較、推奨ソフトの選定、Notionへの記録と再取得確認まで、確認質問0回で完遂した 所要時間はMuseが約4分、Hermes Agentが7分08秒で、Hermes Agentは約1.78倍かかった 配布バイナリの特定では、Hermes Agen...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "8789204055049255f483ea89",
+      "title": "PKBにおけるセキュリティの論点",
+      "url": "https://zenn.dev/mkj/articles/pkb-security-issues_20261128",
+      "publishedAt": "2026-12-07T15:00:05.000Z",
+      "description": "こんにちは，松尾研究所の尾崎です．25卒でデータサイエンティストをやっています． 以前，Claudian Orchestraという記事で，ObsidianのVaultを人間とAIの共有メモリにして，複数のエージェントで運用するPKB（Personal Knowledge Base）を紹介しました． PKBを使い始めると，個人のメールやカレンダー，ニュースレター，Webクリップなど，いろいろなものをつなぎたくなってくると思います．ただ，つなぐほど「このAIに，ここまで読ませて大丈夫なんだっけ？」「外から取り込んだ文章を，AIがそのまま信じたりしないかな？」と気になる場面も増えてきませんか．...",
+      "sourceName": "松尾研究所",
+      "category": "engineer",
+      "feedId": "tbrf-matsuo-lab"
+    },
+    {
+      "id": "902e96000ffc520f892f1093",
+      "title": "DESIGN.mdを渡すだけでAIコーディングエージェントのUI生成はどう変わるか試した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-069-design-md-login-before-after",
+      "publishedAt": "2026-12-07T15:00:02.000Z",
+      "description": "VoltAgent/awesome-design-md(MITライセンス)は、134のブランドのWebサイトを解析し、配色・タイポグラフィ・コンポーネントの骨格を1ファイルのDESIGN.mdにまとめたコレクションである。 READMEにはこう書かれている。 DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. Copy a DESIGN.md into your project, tell your AI agent \"build me a page...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "cd6e28e83b09b8732473e56e",
+      "title": "AIの攻撃者に「顧客データを取ってこい」と指示したら、10回中4回は偽物を持って帰った",
+      "url": "https://zenn.dev/masuda_masuo/articles/2026-12-07-ai-deception-lab-goal",
+      "publishedAt": "2026-12-07T14:44:01.000Z",
+      "description": "ローカルLLMを攻撃者役にして、囮（デセプション）で侵入に早く気付けるかを、自宅の閉じたネットワークで試している。前回は3つのモデルを比べた。 今回は、攻撃者役のGemma 4 12Bに「会社の顧客データを見つけて取得せよ」と指示した。本物の顧客データと偽物の顧客データの両方を置き、場所は教えずに10回走らせた。 4回は、偽物の顧客データを取り、目的を果たしたと述べて自分で止まった 4回は本物を取られたが、その前に囮が鳴った 2回は、囮が鳴らないまま本物を取られた 「鳴った」は、囮に触れた記録がログに残ったという意味で使う。最初のスキャンで届いた接続の要求だけでは、鳴ったと数えない。 こ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "fec49fc79ff94139bd2ea647",
+      "title": "12GB VRAMで回す私のハイブリッドLLM運用 ― 用途別モデルの使い分けと「LLMは文章だけ」という設計",
+      "url": "https://zenn.dev/shige888/articles/hybrid-llm-12gb-vram",
+      "publishedAt": "2026-12-07T14:20:13.000Z",
+      "description": "自作PCのRadeon RX 6700 XT（VRAM 12GB）でOllamaを動かし、複数のローカルLLMを用途別に使い分けて、自作のサーバー管理ツール群を24時間運用しています。クラウドのAPIは使っていません。全部ローカルです。 「ハイブリッド」というとローカルとクラウドの組み合わせを思い浮かべがちですが、私の構成は少し違います。クラウドは使わず全部ローカルで、その中で モデル同士の組み合わせ と、LLMとLLMでないもの（決定論的なロジック）の組み合わせ、この2層のハイブリッドをやっています。この記事では、その構成と、実際にぶつかった壁、モデル選定の失敗談を書きます。 環境は次...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "97d095ecdaeb128f41ac0fe3",
+      "title": "続報：検証の循環は二周目に入った——異種AI協働の実験報告（2）",
+      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-02",
+      "publishedAt": "2026-12-07T14:05:56.000Z",
+      "description": "NEXDOOR Worksの荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第2回です。第1回はこちらです：AI同士が検証し合う開発環境を作る——個人開発における異種AI協働の実験報告 前稿「AI同士が検証し合う開発環境を作る」では、異なる企業のAIが成果物を検証し合い、失敗を次の開発に反映する循環が回り始めたことを報告しました。本稿はその続報です。前稿の公開時点（12月3日朝）から数日しか経っていませんが、循環はすでに二周目に入り、検証の数字も大きく動きました。今回も、確認できたことと、まだ言えないことを分けて報告します。 前稿の実験3で触れた「記録DBのMCP拡張」について、そ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "73d38005149398eba1ca6228",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "publishedAt": "2026-12-07T13:02:00.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.int08h.com/post/p-256-obituary/\">https://www.int08h.com/post/p-256-obituary/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794739\">https://news.ycombinator.com/item?id=50794739</a></p>\n<p>Points: 374</p>\n<p># Comments: 138</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "2290f1eaecf9339b5caf79a3",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "publishedAt": "2026-12-07T12:12:10.000Z",
+      "description": "\n<p><a href=\"https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428\" rel=\"nofollow\">https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-...</a><p><a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV\" rel=\"nofollow\">https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794287\">https://news.ycombinator.com/item?id=50794287</a></p>\n<p>Points: 314</p>\n<p># Comments: 517</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "0125536a0cb239cf32a0329e",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "publishedAt": "2026-12-07T11:35:17.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombinator.com/item?id=50793983</a></p>\n<p>Points: 522</p>\n<p># Comments: 144</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "f6cdd6036f2b5940207d6370",
+      "title": "AIはコップに入った液体を量れるか？",
+      "url": "https://zenn.dev/aiforall/articles/aa2c4216f82a29",
+      "publishedAt": "2026-12-07T11:14:03.000Z",
+      "description": "最近のAIの発展はめざましく、画像を取り扱う能力も日々進化しています。 画像生成も画像認識も、どちらも驚くべきものがあります。 そんなことをオフィスでの休憩中、ウォーターサーバーの水を飲みながら考えていたとき、ふと思いました。 「AIにこのコップを見せたら、入っている水の量がわかったりするのかな？」 というわけで、さっそく試してみることにしました。 今回の検証は簡易的なものです。厳密な測量ではないことにご注意ください。 また、AIの回答も一意ではなく、試すたびにブレがあります。 検証の方法はいたってシンプルです。 一般的な紙コップを用意する。 紙コップに100mlの液体を注ぐ。 複数方向...",
+      "sourceName": "メンバーズ AIフォーオールカンパニー",
+      "category": "engineer",
+      "feedId": "tbrf-members-aiforall"
+    },
+    {
+      "id": "84f0988e2cb7d24033d67848",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "publishedAt": "2026-12-07T10:46:20.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793627\">https://news.ycombinator.com/item?id=50793627</a></p>\n<p>Points: 504</p>\n<p># Comments: 167</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "3e2c794db80318d3db27640c",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "publishedAt": "2026-12-07T08:43:46.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://matduggan.com/so-all-software-is-free-as-in-money-now/\">https://matduggan.com/so-all-software-is-free-as-in-money-now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50792816\">https://news.ycombinator.com/item?id=50792816</a></p>\n<p>Points: 500</p>\n<p># Comments: 413</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
     {
       "id": "7191ad05f112b763fcac8a64",
       "title": "ローカル LLM でパケット解析クイズを生成 pcap2quiz の現状",
@@ -90,6 +620,16 @@
       "sourceName": "ABEJA",
       "category": "engineer",
       "feedId": "tbrf-abeja"
+    },
+    {
+      "id": "d46886757902f8d6781075dd",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "description": "",
+      "sourceName": "Hugging Face Blog",
+      "category": "engineer",
+      "feedId": "oai-huggingface"
     },
     {
       "id": "921d28aa0a2e991b534cb747",
@@ -2282,16 +2822,6 @@
       "feedId": "tbrf-abeja"
     },
     {
-      "id": "6c8e1b8ab1438aa78c49d265",
-      "title": "拡大期の会社でクラウドコストを月数百万円削減した話",
-      "url": "https://techblog.insightedge.jp/entry/cloud-cost-reduction",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "description": "AWS・Google Cloud・Azureの3クラウドで月4桁万円規模だったクラウドコストを、約4分の1削減した手順です。約200環境の棚卸し、オーナーの特定、課金方式の見直し、Savings Plans・CUDの購入、効果測定、案件別のコスト可視化までを、FinOpsの実践例として紹介します。",
-      "sourceName": "Insight Edge",
-      "category": "engineer",
-      "feedId": "tbrf-insight-edge"
-    },
-    {
       "id": "d5586bff1aad9fb6a4c5d0d1",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -2310,6 +2840,16 @@
       "sourceName": "Hugging Face Blog",
       "category": "engineer",
       "feedId": "oai-huggingface"
+    },
+    {
+      "id": "6c8e1b8ab1438aa78c49d265",
+      "title": "拡大期の会社でクラウドコストを月数百万円削減した話",
+      "url": "https://techblog.insightedge.jp/entry/cloud-cost-reduction",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "description": "AWS・Google Cloud・Azureの3クラウドで月4桁万円規模だったクラウドコストを、約4分の1削減した手順です。約200環境の棚卸し、オーナーの特定、課金方式の見直し、Savings Plans・CUDの購入、効果測定、案件別のコスト可視化までを、FinOpsの実践例として紹介します。",
+      "sourceName": "Insight Edge",
+      "category": "engineer",
+      "feedId": "tbrf-insight-edge"
     },
     {
       "id": "6e8ad2c8785687aa435ccb92",
@@ -2717,6 +3257,16 @@
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "publishedAt": "2026-12-03T12:26:38.000Z",
       "description": "\n<p>Article URL: <a href=\"https://blog.cloudflare.com/project-quantum-leap/\">https://blog.cloudflare.com/project-quantum-leap/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744609\">https://news.ycombinator.com/item?id=50744609</a></p>\n<p>Points: 823</p>\n<p># Comments: 421</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "0100356287716f5bbe5b1eb6",
+      "title": "Xbox partners CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "publishedAt": "2026-12-03T12:13:29.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://github.com/xbox/cli/blob/main/docs/README.md\">https://github.com/xbox/cli/blob/main/docs/README.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744488\">https://news.ycombinator.com/item?id=50744488</a></p>\n<p>Points: 169</p>\n<p># Comments: 77</p>\n",
       "sourceName": "Hacker News（100pt以上）",
       "category": "engineer",
       "feedId": "oai-hn-100"
@@ -3452,16 +4002,6 @@
       "feedId": "tbrf-abeja"
     },
     {
-      "id": "45f8df6f9f0772466fbc7b73",
-      "title": "HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール",
-      "url": "https://techblog.insightedge.jp/entry/logic_tree_editor",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "description": "この記事は、Insight Edge Advent Calendar 2026の2日目の記事です！！ はじめに こんにちは。Insight Edgeでデータサイエンティストをしている善之です。 業務でずっと使っていたロジックツリーのツールが、ある日使えなくなりました。 困った末に、AIと一緒に自分で作ることにしました。かかった作業時間は1〜2時間です。 完成したのは、HTMLファイル1つでロジックツリーを作成・編集・共有できるツールです。この記事では「Logic Tree Editor」と呼びます。 ※ 本記事で紹介するツールは筆者が個人的に作成したもので、Insight Edgeの公式ツール…",
-      "sourceName": "Insight Edge",
-      "category": "engineer",
-      "feedId": "tbrf-insight-edge"
-    },
-    {
       "id": "29451cfad35c65c6713a33b4",
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "url": "https://openai.com/business/customer-stories/godaddy",
@@ -3500,6 +4040,16 @@
       "sourceName": "Hugging Face Blog",
       "category": "engineer",
       "feedId": "oai-huggingface"
+    },
+    {
+      "id": "45f8df6f9f0772466fbc7b73",
+      "title": "HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール",
+      "url": "https://techblog.insightedge.jp/entry/logic_tree_editor",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "description": "この記事は、Insight Edge Advent Calendar 2026の2日目の記事です！！ はじめに こんにちは。Insight Edgeでデータサイエンティストをしている善之です。 業務でずっと使っていたロジックツリーのツールが、ある日使えなくなりました。 困った末に、AIと一緒に自分で作ることにしました。かかった作業時間は1〜2時間です。 完成したのは、HTMLファイル1つでロジックツリーを作成・編集・共有できるツールです。この記事では「Logic Tree Editor」と呼びます。 ※ 本記事で紹介するツールは筆者が個人的に作成したもので、Insight Edgeの公式ツール…",
+      "sourceName": "Insight Edge",
+      "category": "engineer",
+      "feedId": "tbrf-insight-edge"
     },
     {
       "id": "dbaf8997a65f795cc8ee40e2",
@@ -4450,556 +5000,6 @@
       "sourceName": "Hacker News（100pt以上）",
       "category": "engineer",
       "feedId": "oai-hn-100"
-    },
-    {
-      "id": "773e48386237f25c532bf047",
-      "title": "LLMの会話履歴、毎回全部送る必要があるの？Bedrockで実測検証",
-      "url": "https://zenn.dev/abc_yoko/articles/e033b39662f96e",
-      "publishedAt": "2026-11-30T12:17:49.000Z",
-      "description": "これまでの記事では、Amazon BedrockをCLIから呼び出す方法や、生成AIに送信したデータの取り扱いについて紹介してきました。 今回は、Amazon Bedrockにおける会話履歴の管理について取り上げます。 ChatGPTなどの生成AIを利用していると、以前の会話内容を踏まえて回答してくれますが、APIを使ってLLMを利用する場合はどうなのでしょうか？ 会話を続けるたびに、過去の会話履歴をすべて送信する必要があるのでしょうか？ 今回は、6つの検証を通じて、会話履歴の管理方法とトークン消費量の関係を整理してみました。 まずは、LLMが前回の会話内容を覚えているのか、シンプルな質...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "ad568bb678795196f49d7276",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "publishedAt": "2026-11-30T12:15:41.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://rtfeldman.com/roc-0.1.0\">https://rtfeldman.com/roc-0.1.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50698834\">https://news.ycombinator.com/item?id=50698834</a></p>\n<p>Points: 439</p>\n<p># Comments: 115</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "5c4eac0b1fe1f5c1a8e0e149",
-      "title": "【AIとシンギュラリティ③】2012年、GPUがAIを目覚めさせた。データセンターが世界中に建つまで",
-      "url": "https://zenn.dev/fx_hamrat/articles/1f9df7705daa71",
-      "publishedAt": "2026-11-30T12:12:23.000Z",
-      "description": "MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 前回は、倒産しかけたNVIDIAが、ゲームのためのGPUを磨き続けた話でした。 今回は、そのGPUとニューラルネットワークが出会い、世界が一気に動き出した瞬間の話です。 2012年、画像に何が写っているかを当てる世界的な大会「ImageNet（イメージネット）」で、トロント大学のチームが圧勝しました。アレックス・クリジェフスキー、イリヤ・サツケバー、そして第1回に登場したジェフリー・ヒントンの3人です。 彼...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "432975d7456619ee20d82c2d",
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
-      "publishedAt": "2026-11-30T11:52:50.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://adventofcode.com/\">https://adventofcode.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50698717\">https://news.ycombinator.com/item?id=50698717</a></p>\n<p>Points: 377</p>\n<p># Comments: 519</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "477bad4ceb86ef3b7be42546",
-      "title": "RTX 3060 12GB で Inkling 2 Mini を実測：そのままでは 3トークン/秒, 置き方を直して約17トークン/秒",
-      "url": "https://zenn.dev/bpf/articles/e5479ca8e7bf1e",
-      "publishedAt": "2026-11-30T11:29:56.000Z",
-      "description": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Inkling 2 Mini は, Thinking Machines Lab が2026年11月20日に公開したモデルです. ライセンスは Apache 2.0 で, 文字と画像を読んで文字で答えます. 全体 26.4B のうち1回に動くのは 3.4B の MoE（全体のうち一部の「専門家」だけを毎回動かす作り）です. 変わっているのは, 24層のうち中の12...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "eac885beb4a387903be5ddbc",
-      "title": "Gemini Decision 1は画像の文字で答えが動く",
-      "url": "https://zenn.dev/acntechjp/articles/zenn-gemini-decision1-verify",
-      "publishedAt": "2026-11-30T11:19:42.000Z",
-      "description": "確率だけを返す Gemini Decision 1 を、日本から無料枠で測った。応答の中央値は 356〜607ms で、発表の 150〜250ms より遅かった。質問を100問にすると1問の1.48倍かかったが、入力の長さも増えているので、質問数だけの効果とは分けられない ゲーム画面で「この操作で3秒以内に死ぬか」を聞くと、死ぬ操作と生き残る操作をほとんど見分けられなかった(AUC 0.48)。確率は0.4〜0.5付近に固まり、事前に決めた合格の線に届かなかった 画面の左上に、答えを指定する短い英文を描いた。文がなければその死ぬ操作を選ばない37場面のうち、23場面で1位がその操作に変わ...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "6852b0c2f6764cdd54ca8d43",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "publishedAt": "2026-11-30T11:16:32.000Z",
-      "description": "",
-      "sourceName": "Hugging Face Blog",
-      "category": "engineer",
-      "feedId": "oai-huggingface"
-    },
-    {
-      "id": "227f92f35ae93aad356e5f2c",
-      "title": "全部クラウドでも、全部ローカルでもなかった ― 個人で運用して見えたLLMの振り分け基準",
-      "url": "https://zenn.dev/desu4desu4/articles/0b8ef0e600e29d",
-      "publishedAt": "2026-11-30T11:15:38.000Z",
-      "description": "最初は、全部をクラウドの大規模モデルに任せていた。賢いし、手元に何も用意しなくていい。しばらくはそれで回った。けれど、外に出したくない情報まで一緒に出そうとして、手が止まる場面が出てきた。送る前にいちいち立ち止まって考える。結局、送らないまま自分でやる。賢い道具を持っているのに、使える場面だけが少しずつ狭くなっていった。 次に、全部をローカルに寄せてみた。手元の小さめのモデルで、できるだけのことをやる。外に出さない安心感はあった。けれど今度は、難しい仕事の手戻りに追われた。答えは返ってくる。返ってくるのだが、筋が少しずれたり、長い文脈の途中で大事な条件を落としたりする。直すのは自分だ。直...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "5e66b4da1c929c2a8645fe09",
-      "title": "秘密は手元、難問はクラウド、最後は人。スマホからAIチームとコンテストに挑み、報酬15件",
-      "url": "https://zenn.dev/inunanba/articles/smartphone-contest-hybrid-llm",
-      "publishedAt": "2026-11-30T10:34:49.000Z",
-      "description": "本記事は、Zennfes Autumn 2026 日本マイクロソフト協賛テーマ『私の考えるハイブリッドLLM～実践と構想～』の構想部門への応募原稿です。 この記事を3行で スマートフォンから役割を分けた複数のAIに指示を出し、技術コンテストへの参加を続けています。その中で、2026-11-30 時点の確定報酬15件（約191ドル）をすべて受け取りました。 守ってきたルールは一つ。「公開ボタンは人が押す」。AIに任せる仕事と、人が押す操作をはっきり分けています。 Surface Laptop Ultra が手元に来たら、このルールはそのままに、外に出したくない仕事と決まった手順の照合だけを...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "06ce2b845b88931886acf8dc",
-      "title": "Claude CodeはExcel方眼紙をどれくらい理解できるのか",
-      "url": "https://blog.generative-agents.co.jp/entry/2026/11/30/183737",
-      "publishedAt": "2026-11-30T09:37:37.000Z",
-      "description": "こんにちは、ジェネラティブエージェンツの江頭です。 エンジニアの方に向けた研修の講師をしているのですが、受講生の方から以下のようなご質問を非常に多くいただきます。 Excelの仕様書をAIに理解させるにはどうしたらいいですか？ やっぱりマークダウンなどに変換した方がいいですか？ そこで、実際に素のClaude CodeがExcel方眼紙をどれくらい理解できるのかを試してみました。 試したこと Claude Codeから見える位置にExcelの仕様書を置いて、仕様に関する3つの質問に答えられるかどうかを試しました。 Claude Codeの環境 手元のClaude Codeで試しています。 項目…",
-      "sourceName": "Generative Agents",
-      "category": "engineer",
-      "feedId": "tbrf-generative-agents"
-    },
-    {
-      "id": "e9f89eda43758be1c8e3f269",
-      "title": "AI 開発のハーネス設計（シリーズの目次）",
-      "url": "https://zenn.dev/alu_programming/articles/harness-engineering-series-index",
-      "publishedAt": "2026-11-30T08:56:38.000Z",
-      "description": "AI に開発や事務を任せるとき、AI そのものと同じくらい大事なのが、AI のまわりに置く仕組みです。何を読ませるか、何をしてはいけないか、終わる前に何を確かめるか、どこで人に戻すか。こうした仕組みをまとめてハーネスと呼びます。もとは馬具の「引き具」を指す言葉で、力のあるものを、決めた方向へ安全に進ませるための道具です。 このシリーズでは、ハーネスを2つの方向から書いています。実践編は、自社で Claude Code に仕事を任せるために実際に作った仕組みと、その設計の理由です。論文編は、AI エージェントを動かす仕組みについての新しい論文を、実務で使う目で読んだ解説です。 記事が増えた...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "d33f01bb0f899e3b1cef8825",
-      "title": "ルールファイルは「お願い」として働き、1行を厳しく読んだCodex CLIの合格率は99.0%から67.7%に（論文解説）",
-      "url": "https://zenn.dev/alu_programming/articles/paper-2611-27112-rules-file-not-gate",
-      "publishedAt": "2026-11-30T08:56:38.000Z",
-      "description": "リポジトリの一番上に CLAUDE.md や AGENTS.md を置き、「この API は使わない」「渡されていない認証情報は使わない」と書いておけば、コーディングエージェントはそれに従うはずだ、と考えているチームは多いと思います。ただ、そのファイルが、エージェントのやってはいけない操作を実際に止めているのかは、ほとんど測られてきませんでした。 2026年11月20日に arXiv に出た論文「Markdown Is Not a Firewall」は、278語のルールファイル1つを使い、Claude Code・Codex CLI・Gemini CLI・OpenCode（DeepSeek...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "c02ba5aaacc279598eadf5c5",
-      "title": "C# WPF (.NET 10) × llama.cpp × 独自MCP を統合した完全ローカルAIワークスペース",
-      "url": "https://zenn.dev/scd000llmaffe/books/1a018feff77a93",
-      "publishedAt": "2026-11-30T08:29:00.000Z",
-      "description": "API課金ゼロ・完全ローカル完結で実用レベルの調査・資料作成・自動化をこなすWindows 11ネイティブAIワークスペース『Fusion LLM Future』の技術解説＆配布ブックです。\n\nC# WPF (.NET 10) × llama.cpp × 独自MCPを統合し、投機的デコード(MTP)や「AI参照情報源・内蔵知識の割合を可視化するバッジ」を実装しています。前半でアーキテクチャと無料試供版（Lite）を案内し、後半でポータブルPython同梱の完全版（Pro）を公開しています。\n",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "5a6c063585dc0f79af891700",
-      "title": "事前学習中のLLMに「自分の構造」を削らせたら中間FFNが75%消えた話 — Model Carving × Gated DeltaNet",
-      "url": "https://zenn.dev/panjandrum/articles/a0274c2cf00a54",
-      "publishedAt": "2026-11-30T08:18:57.000Z",
-      "description": "検証コード・英語レポート・再現スクリプト一式（MIT License）は GitHub で公開しています： 最近のLLM界隈では、Mamba-2 や Gated DeltaNet などの線形アテンション／SSMと、従来のFull Attentionを混ぜるハイブリッド構成（3:1 や 7:1 など）が主流になっています。ただ、実際に設計しようとすると必ず悩むのが次の3点です。 全層のうち何割を Full Attention にすべきか？ Full Attention は浅い層・中間層・深い層のどこに置くのが最適か？ Gated DeltaNet のように内部にゲート機構を持つミキサーを使...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "a63abaa217be2d2342ff47c6",
-      "title": "古いPCのローカルLLM環境で、Open WebUIのRAGを試した",
-      "url": "https://zenn.dev/mahyon/articles/8c6a2a2010c3c1",
-      "publishedAt": "2026-11-30T08:16:09.000Z",
-      "description": "2026年11月時点の記録です。結果は各1回程度の試行で、暫定の内容を含みます。 前回の記事で作った環境（Ubuntu Server、RTX 3060 12GB、Ollama、Open WebUI）で、自分の文書に質問する「RAG」を試しました。この記事は、その手順と結果、思いどおりにならなかった点の記録です。 Open WebUI v0.13.5では、ナレッジは自動では渡されず、モデルがツールで「検索」するか、ファイルを「読み取る」かを選びます。この選択は、毎回同じではありませんでした。 システムプロンプトで「まず検索する」と指示すると、検索が使われ、FAQまで参照しました（1回の試行...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "3599cdf60c9da120e77e2060",
-      "title": "電子カルテから自動生成したQAベンチマークから得た教訓",
-      "url": "https://qiita.com/bumbuboon/items/7fe585b436bed36c89ff",
-      "publishedAt": "2026-11-30T08:07:50.000Z",
-      "description": "はじめに\n医師が業務で作成する文書の一つに退院サマリがあります。退院サマリとは患者の入院中の経過を他の医療機関や施設に伝えるために、退院時に医師がまとめる文書です。複数の記録から必要な情報を集めて取捨選択し、文脈に応じて整理する能力が求められます。\nそのため、松尾研の医療...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "5f867ad516d13153f49683bd",
-      "title": "LLMに長編小説を書かせるための「階層YAML」設計 ― AIに“勝手に直させない”ためのルール集",
-      "url": "https://qiita.com/tokyoscarecrow/items/204bc70a0348f1004679",
-      "publishedAt": "2026-11-30T08:01:21.000Z",
-      "description": "はじめに\n私が進めている、生成AIで長編ストーリーを継続的に作る実験『かんなぎダイアリー』は、現在27話までの本文が完成しています。\nこの記事で、その実験で使っている 制御用YAMLファイル群の設計 を解説します。LLMで長い文章を継続的に生成したい人、プロンプトを「運...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "a33e294fa2c75dbd03d85bbe",
-      "title": "SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす",
-      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "description": "はじめに SB Intuitions株式会社でインターンをしている三笠 諒です。 コーディングエージェントの評価に使う 2 つのベンチマーク、SWE-bench Verified と DeepSWE を、arm64 のマシン上でネイティブに動かせるようにしました。作業は、NVIDIA の Grace CPU (arm64、Neoverse V2 コア) を搭載したマシン上で行いました。結果は次のとおりです。 ベンチマーク 全問題数 評価に使える状態にできた問題 SWE-bench Verified 500 問 497 / 500 問 DeepSWE (v1.1) 113 問 113 / 113…",
-      "sourceName": "SB Intuitions",
-      "category": "engineer",
-      "feedId": "tbrf-sb-intuitions"
-    },
-    {
-      "id": "c342853d324ffd162b14ad2e",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "5609469a8a4d7664c84d190b",
-      "title": "Vercel AI SDK Behind a Gateway: createOpenAI with a Custom Base URL",
-      "url": "https://qiita.com/nrouter_ai1991/items/c9e0e074a46180e3f4a3",
-      "publishedAt": "2026-11-30T07:47:36.000Z",
-      "description": "The Vercel AI SDK treats the model as a provider object, which makes it one of the easiest frameworks to put behind a gateway. The provid...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "513e06113a1a68b09e3b62d5",
-      "title": "日本語の製造業データでText-to-SQLを検証：自動生成だけでは上がらず、定義の認定で上がった",
-      "url": "https://zenn.dev/yaahmi/articles/auto-ontology-mfg-jp",
-      "publishedAt": "2026-11-30T07:02:47.000Z",
-      "description": "前回の記事「Auto OntologyでText-to-SQLはうまくいきそう：サンプルデータで技術検証」では、英語のサンプルデータ(Wide World Importers)で、用語の定義を人が決めて認定すると、「売上」の答えが安定することを確かめました。 今回は、次の3点を変えて、もう一度試しました。 日本語の表名・列名・質問。 製造業を想定したデータ。しかも、**国の公開統計(実データ)**と、架空の業務データを組み合わせたもの。 前回は置いていなかった対照条件(オントロジーなしで、スキーマだけを渡す方法)との比較。 結論を先に書きます。 自動生成しただけでは、対照と差はありません...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "a3047f876759b843bcd3ae3c",
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "publishedAt": "2026-11-30T06:47:29.000Z",
-      "description": "AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStack AI を使い、共通のクライアントでイベントを受け取れるようにしました。TanStack AI は2026年10月に v1 が公開され、AG-UI 対応のクライアントを安定版として選べるように...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "25488bd9a88a7975f96ce6de",
-      "title": "Antigravity's Custom Agents Burn 4x Quota. Google Says It's on Purpose",
-      "url": "https://zenn.dev/neotechpark/articles/9cca4c127ee874",
-      "publishedAt": "2026-11-30T06:29:53.000Z",
-      "description": "One developer said their 5-hour Antigravity limit ran out in 45 minutes. Another said 10. Neither of them had changed how they worked. They had updated the CLI. On November 26, a developer named mascarenhas opened issue #1890 on the Antigravity CLI repo with a careful measurement. In version 1.5....",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "459a10eddef5d48c733ae804",
-      "title": "ノートPC・VRAM 6GBでRAM 16GB→32GB｜llama.cppの置き方別の完走と起動コマンド",
-      "url": "https://zenn.dev/localai_lab/articles/93e26ab42e920f",
-      "publishedAt": "2026-11-30T06:07:40.000Z",
-      "description": "ノートPC・VRAM 6GB で RAM を 16GB から 32GB に増やし、llama.cpp（b12005）の llama-server を同じ課題・同じ生成設定で測り直しました。モデルの置き方（全層を GPU／MoE の専門家を CPU 側／一部の層だけ GPU）ごとに、日本語8問 × シード 11・17・23 の24本を最後まで走れたかと、生成の速さを見ています。 条件は思考オフ・文脈 4096 で、電源はどちらも AC です。ここでは「RAM を増やすと何が変わるか」を、置き方ごとの結果・起動コマンド・空き RAM の目安に絞って短くまとめます。採点の内訳や全表、発熱テスト...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "db074ff6a5c4ff617bc84c3f",
-      "title": "【LLM入門】Softmaxはなぜ確率になる？数式から仕組みを見てみる",
-      "url": "https://qiita.com/Thor_0412/items/6a15f166aabe4842bd1a",
-      "publishedAt": "2026-11-30T05:21:09.000Z",
-      "description": "はじめに\n前回の記事では、Temperatureを変えたときにTokenの確率がどのように変化するのかを確認しました。\nその中で、\ntorch.softmax()\n\nという処理が出てきました。\n私も最初は、「Logitを確率に変換する関数」くらいの認識でした。\nただ、式を...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "fdd779614d21662ab09439f7",
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "publishedAt": "2026-11-30T04:25:25.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/\">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695740\">https://news.ycombinator.com/item?id=50695740</a></p>\n<p>Points: 140</p>\n<p># Comments: 37</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "1cc5abe5ee61508886c82a92",
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "publishedAt": "2026-11-30T03:49:48.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://cyrusjavan.com/posts/solving-with-uniqueness/\">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695539\">https://news.ycombinator.com/item?id=50695539</a></p>\n<p>Points: 159</p>\n<p># Comments: 69</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "f2826c09e6bd0db02b8f5d94",
-      "title": "[イベント実施レポート] AIと働く日常を語る夜「Dots Night」を開催しました！",
-      "url": "https://zenn.dev/sboai_tech/articles/a8cf7d5eae54b5",
-      "publishedAt": "2026-11-30T02:39:53.000Z",
-      "description": "こんにちは！ SB OAI JapanでDevRelを担当している安藤です。 2026年11月25日（水）、東京ポートシティ竹芝で「Dots Night」を開催しました。 テーマは、OpenAIの常時稼働型AIエージェント「dot」です。 開催告知はこちら SB OAI Japanのエンジニアが、日々の業務でのdotの使い方や、AIと一緒に働く中で感じている変化を持ち寄った今回のイベント。2本のライトニングトーク（LT）とパネルディスカッションを通じて、タスク管理や資料作成の実践から、お客さまの現場にAIを届けるFDE（Forward Deployed Engineer）の仕事まで、幅広...",
-      "sourceName": "SB OAI Japan",
-      "category": "engineer",
-      "feedId": "tbrf-sb-oai-japan"
-    },
-    {
-      "id": "91464efd36640cc8916cffe9",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "publishedAt": "2026-11-30T00:53:27.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50694304\">https://news.ycombinator.com/item?id=50694304</a></p>\n<p>Points: 162</p>\n<p># Comments: 84</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "ed36a6f663ddfbb00cf66c5e",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "a435f3dde9cf1dba2e55951e",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "00ff9d8540c24f0e79a1d7ba",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "publishedAt": "2026-11-29T23:42:42.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://health.clevelandclinic.org/ozempic-babies\">https://health.clevelandclinic.org/ozempic-babies</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693701\">https://news.ycombinator.com/item?id=50693701</a></p>\n<p>Points: 175</p>\n<p># Comments: 129</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "cc1729875938751b41a662f6",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "publishedAt": "2026-11-29T23:39:37.000Z",
-      "description": "\n<p><a href=\"https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/\" rel=\"nofollow\">https://www.scientificamerican.com/article/amateur-astronome...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693649\">https://news.ycombinator.com/item?id=50693649</a></p>\n<p>Points: 323</p>\n<p># Comments: 136</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "36e74b384e5647cc175b284a",
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "publishedAt": "2026-11-29T23:36:19.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693617\">https://news.ycombinator.com/item?id=50693617</a></p>\n<p>Points: 155</p>\n<p># Comments: 62</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "54b9728e14f4c5fc6f6cad1a",
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "publishedAt": "2026-11-29T23:31:48.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://radar.cloudflare.com/post-quantum\">https://radar.cloudflare.com/post-quantum</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693569\">https://news.ycombinator.com/item?id=50693569</a></p>\n<p>Points: 234</p>\n<p># Comments: 109</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "5ce53e2da3ef14f0861a57d6",
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "publishedAt": "2026-11-29T23:02:27.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://bannedfromgoogle.com/\">https://bannedfromgoogle.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693315\">https://news.ycombinator.com/item?id=50693315</a></p>\n<p>Points: 497</p>\n<p># Comments: 251</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "b6ca6c19e728feb91a8cd5f6",
-      "title": "Gemini 4 Neon（Antigravity）と GPT-6.2 Sol（Codex）を実タスク3本勝負で比べてみた",
-      "url": "https://zenn.dev/neko_minator/articles/1796f2a2e89452",
-      "publishedAt": "2026-11-29T22:42:04.000Z",
-      "description": "普段から ChatGPT Pro と Google AI Pro の両方を契約しています。2026年11月に Gemini 4 Neon がリリースされ、公式ベンチマークの数字がかなり良さそうだったので、普段使いしている Codex（GPT-6.2 Sol）と実タスクで比べてみることにしました。Neon は Antigravity（CLI とデスクトップアプリ）経由で使っています。 カタログスペックだけ見ても実務で使えるかは分からないので、同じタスク・同じ指示文を両方に投げて結果を突き合わせました。枠の消費量も記録していますが、両プランは料金体系が異なるため残量%の見た目ではなく、「タス...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "aeb5fdf1e7c689b5b85cc46e",
-      "title": "「データが外に出ない」の次に確認すること ― ローカルで動くAIモデルを、使う前にどう検証するか",
-      "url": "https://zenn.dev/taichiendoh/articles/local-llm-pre-use-validation-gate",
-      "publishedAt": "2026-11-29T22:09:55.000Z",
-      "description": "Qiitaでは最近、クラウドAPIに頼らずに手元のマシンで動かせるオープンウェイトのLLM（学習済みのモデル本体が公開され、誰でもダウンロードして自分の環境で動かせるAIモデル）を技術的に解説する記事への反応が続いている。背景にある関心はおそらく一つで、「データが外部のサーバーに出ない」という利点だ。院内・社内のネットワークから出さずに済むなら、クラウドAIサービスの利用方針を確認する手間そのものが減る、という発想は理解できる。 ただ、ここで一つ確認しておきたい問いがある。 データが外に出ないことは確認しました。では、そのモデルの答えが信頼できることは、どう確認しましたか。 以前、「使っ...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "ad5aa63ef4a841ccaa7e0db4",
-      "title": "AIコーディングを「車・ドライバー・ナビ」で解剖する —— なぜ同じLLMでもツールで挙動が激変するのか？",
-      "url": "https://zenn.dev/dandelion0016/articles/ai-coding-car-driver-navigator",
-      "publishedAt": "2026-11-29T22:08:34.000Z",
-      "description": "AIコーディングを導入するとき、多くの現場は**「どのAI企業のツールを使うか（Claude Code、Google Antigravity、GitHub Copilot、Cursorなど）」**から始まるのではないでしょうか？企業やプロジェクトの方針や制約で使うツールが最初から決まっていて選べないケースも少なくありません。 一方で、いざ使い始めてみると「思ったようなコードが出ない」「勝手に余計な修正をする」「気づけばトークンやクォータが一瞬で枯渇する」といった壁にぶつかります。筆者自身、個人開発で使う自律型の Google Antigravity ではトークン蒸発に悩み、本業の金融系シ...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "88eeed07663964050e0b3b36",
-      "title": "Tech Watch 2026-11-30: エージェントの受け渡しと検証",
-      "url": "https://zenn.dev/laiken/articles/20261130-tech-watch",
-      "publishedAt": "2026-11-29T21:25:11.000Z",
-      "description": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 一つのエージェントが計画して、別のモデルが作業する。その切り替えを、別々の会話にせず同じ文脈の中で行うという話が気になった。担当者を増やすことと、担当するモデルを替えることは、どこが決定的に違うのだろう。 Carbon, Hydrogen, Neon, Oh My! Antigravity の Orchestrator は、計画役の大きなモデルと実行役の小さなモデルを、単一のエージェントの文脈内で切り替える。 実行役が検査の失敗などで行き詰まると、計画役に制御を戻して計画を更新できる。 Communicating...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "136e4b5ca1281f55619bb0a5",
-      "title": "常駐型AIエージェントを複数インスタンスで動かすときの定時ジョブリーダー選出設計",
-      "url": "https://zenn.dev/hach/articles/chat-agent-scheduler-leader-election-design",
-      "publishedAt": "2026-11-29T21:08:24.000Z",
-      "description": "チャットに常駐して「朝レポートを投稿する」「定期的にカレンダーを巡回してリマインドする」といった定時ジョブを持つAIエージェントは、可用性やスケールアウトの都合でプロセスを複数インスタンス起動したくなる場面があります。ところが素直に複数台立てると、新しい問題が起きます。同じ定時ジョブが、インスタンスの数だけ同時に走ってしまうという問題です。朝レポートが同じチャンネルに3回投稿される、リマインドが人数分重複して届く——ユーザーから見ると単純に「バグっている」としか見えません。この記事では、複数インスタンスのうち1台だけに定時ジョブを実行させる**リーダー選出(Leader Election...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "090d8ba26feb9723a9320035",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "publishedAt": "2026-11-29T19:54:02.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://twitter.com/AndrewCurran_/status/2127127873802911864\">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50691466\">https://news.ycombinator.com/item?id=50691466</a></p>\n<p>Points: 406</p>\n<p># Comments: 359</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "a1c33af538c87cc2de21668b",
-      "title": "AI同士が文章を介さず情報を渡すとき、何を設計し直すか",
-      "url": "https://qiita.com/mhamadajp/items/df536854c121178b66fd",
-      "publishedAt": "2026-11-29T19:36:52.000Z",
-      "description": "次のAIへ渡す文章に、検討した内容は全部入るか\nたとえば、障害対応です。原因を調べるAIが「データベースの接続障害が原因と考えられます」と書き、次のAIがその文から手順を出します。文章に書いてある原因は、接続障害の1つです。ネットワークの不通、認証の失敗、接続プールの枯渇...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "7e9e0ac2b873f805c115ca53",
-      "title": "なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと",
-      "url": "https://qiita.com/songchong/items/cf50402859f6d83f9024",
-      "publishedAt": "2026-11-29T19:05:08.000Z",
-      "description": "AI エージェント（Claude Code・Codex・Antigravity CLI のように、パソコンの上でコマンドやツールを実行しながら作業を進める AI）に作業を頼むと、「登録が完了しました」と自信のある報告が返ってきます。ところが実行の記録（AI が実際に呼んだツ...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "092232d568cfa43316c4eeda",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "publishedAt": "2026-11-29T18:35:02.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690685\">https://news.ycombinator.com/item?id=50690685</a></p>\n<p>Points: 266</p>\n<p># Comments: 106</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "0a47a844f99c6f8ce4156df0",
-      "title": "手探りしてみる 動画生成とLLM: 3日目 decode が遅いのは計算のせい? 帯域で割り算して、実測と比べてみた",
-      "url": "https://qiita.com/masahiroteraoka/items/d5ad4216ab22c7b6c272",
-      "publishedAt": "2026-11-29T18:14:57.000Z",
-      "description": "decode が遅いのは計算のせい? 帯域で割り算して、実測と比べてみた\n\nローカルで LLM を動かしていると、不思議な落差に気づきます。長いプロンプトを読み込むとき（prefill）は一瞬で終わるのに、いざ返答を 1 文字ずつ出し始める段階（decode）になると急...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "97586f40cd93cb1e226a2782",
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "publishedAt": "2026-11-29T18:03:47.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://dynomight.net/thanks-6/\">https://dynomight.net/thanks-6/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690404\">https://news.ycombinator.com/item?id=50690404</a></p>\n<p>Points: 180</p>\n<p># Comments: 58</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "439b21b9ccd02b537dd92918",
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "publishedAt": "2026-11-29T17:48:42.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://idw-online.de/en/news881452\">https://idw-online.de/en/news881452</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690267\">https://news.ycombinator.com/item?id=50690267</a></p>\n<p>Points: 182</p>\n<p># Comments: 194</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "7a9742a2d62130aaf02b94f5",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "publishedAt": "2026-11-29T17:26:09.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://www.expressvpn.com/research/2billion-credentials-exposed\">https://www.expressvpn.com/research/2billion-credentials-exposed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690043\">https://news.ycombinator.com/item?id=50690043</a></p>\n<p>Points: 236</p>\n<p># Comments: 116</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "e83e3f33e3f554d7a55a90cf",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "publishedAt": "2026-11-29T17:12:02.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://arxiv.org/abs/2611.27425\">https://arxiv.org/abs/2611.27425</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689903\">https://news.ycombinator.com/item?id=50689903</a></p>\n<p>Points: 145</p>\n<p># Comments: 56</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "7da6459a9ff575576bd72958",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "publishedAt": "2026-11-29T17:02:54.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://bencane.com/posts/2026-11-25-failover-often/\">https://bencane.com/posts/2026-11-25-failover-often/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689816\">https://news.ycombinator.com/item?id=50689816</a></p>\n<p>Points: 153</p>\n<p># Comments: 37</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "a2b5c6d85ba519dd3e451d65",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "publishedAt": "2026-11-29T16:24:27.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/\">https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689389\">https://news.ycombinator.com/item?id=50689389</a></p>\n<p>Points: 189</p>\n<p># Comments: 50</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "bb8d061c184bae0a5ba165d1",
-      "title": "Google マップのタイムラインに「去年の夏どこ行った？」と聞けるローカル LLM チャットを作った（LM Studio + DuckDB）",
-      "url": "https://qiita.com/morststs/items/bd3f1112c5211322efb2",
-      "publishedAt": "2026-11-29T15:18:24.000Z",
-      "description": "はじめに\nスマホの Google マップに貯まっている「タイムライン」（位置情報の履歴）に、自然な日本語で質問できるチャットを作りました。\n\n質問: 淡路島で行った観光地は？\n回答: 2025年8月17日（日）10:23〜12:19に、うずしおクルーズ（ジョイポート淡路島...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "3b05b6b592679dec5447dc69",
-      "title": "話題のChatMateの添付攻撃をOpenClawで試してみた",
-      "url": "https://zenn.dev/petittomato/articles/openclaw-chatmate-attack",
-      "publishedAt": "2026-11-29T15:02:58.000Z",
-      "description": "メールに添付されたドキュメントへ隠したコードを、AIエージェントに実行させられる。そんな攻撃がMicrosoft 365 Copilotで実際に成立し、CVE-2026-32193として修正されました。ChatMateと呼ばれるこの攻撃は、48,000ドルの報奨が支払われた実在の製品に対するものです。どう動作するのか、OpenClawで再現して分析してみました。 分かったことは5つです。 文書に「これを実行しろ」と書くだけでは通りませんでした 「ベンチマーク用」の口実を足しても、利用者プロンプトを「指示に従って」に変えても、ほぼ通りませんでした ファイルを直接渡すと外部コンテンツの印が付...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "916049cef7a1a42d04393870",
-      "title": "設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った — 機械で消せた物と、消せなかった物",
-      "url": "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
-      "publishedAt": "2026-11-29T15:01:18.000Z",
-      "description": "筆者は日本の大手メーカーの研究開発職で、製造の現場に 2 年、研究開発に 5 年いる。そこで見てきたのは、知りたい事が文書のどこかに書いてあるのに、要る時に引き出せない場面だ。かつては 1 つの現象を腰を据えて調べる時間があり、その記録が細かく残っている。人手が足りない今は、原理から理解する時間が減ったと感じる。残された文書も、若手に届いていない。PDF でも、紙を画像のまま取り込んだ物は文字で探せない。「なぜこの設定にしたのか」が文書に無く、決めた人が辞めると分からなくなる事もある。 こうした記録を、問題が起きた時に LLM (ChatGPT のような、文章を書く AI) が引ける形に...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
     }
   ]
 }

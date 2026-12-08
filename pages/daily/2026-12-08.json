@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-08",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Gemini APIで会話の途中から指示と関数ツールを切り替える（system_input／プレビュー）",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/sin-aiagent/items/76069affe06e4814a103",
+              "source_date": "2026-12-08"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Google が Gemini API のレート制限を 3 倍に引き上げなど、12/8 の AI ニュース",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/xdaily/items/fff22bb0bcc6a847909e",
+              "source_date": "2026-12-08"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "文章の矛盾を AI が指摘する執筆支援ツール Sarashina Editor を試験公開しました",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/sarashina-editor",
+              "source_date": "2026-12-08"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Google Cloud でデータレイクハウスはどう実現する？── 中核となる「レイクハウス」を簡単にご紹介",
+          "facts": [
+            {
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/acb752b9b3ec5d",
+              "source_date": "2026-12-08"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "わたしは、十分覚えている ― 毎晩 9 分遅れる通知と、VPC ファイアウォール",
+          "facts": [
+            {
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/vpc-firewall-9min-delay",
+              "source_date": "2026-12-08"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
