@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Nano Banana 3",
+          "headline": "カーネルを速くしても全体は速くならないことがある ― Strataの設計知見を他モデルへ",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/keithval/articles/strata-design-knowledge",
               "source_date": "2026-12-09"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "facts": [
-            {
-              "text": "Google AI Blog が公開",
-              "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-              "source_date": "2026-12-09"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "facts": [
-            {
-              "text": "Google AI Blog が公開",
-              "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-              "source_date": "2026-12-09"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-              "source_date": "2026-12-09"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "いつから「効いて」いるの？",
+          "headline": "Z.ai「GLM-5.4」を RouterBase 経由で 20% オフ利用する：Loop Transformer の仕組みと Coding Agent 設定メモ",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/uduki-oh-yeah/items/bdae6a077dccaa554cff",
+              "source_url": "https://qiita.com/routerbase/items/482c626eb755c75f0881",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIによる小説の改稿を「変更ブロック単位」でレビュー可能にする設計：Diff・ターン単位Undo・競合保護",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/maliangwriter/articles/d9d9b9dc67ba12",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIエージェントの記憶を\"ファイル1個\"にした話 — 殺しても忘れない長期記憶の設計と実測",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/metro_pg/items/ba44110134a3197cb2cf",
+              "source_date": "2026-12-09"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "「AIエージェントキャッチアップ #101 - shirudo」を開催しました",
+          "facts": [
+            {
+              "text": "Generative Agents が公開",
+              "source_url": "https://blog.generative-agents.co.jp/entry/2026/12/09/145414",
               "source_date": "2026-12-09"
             }
           ],
