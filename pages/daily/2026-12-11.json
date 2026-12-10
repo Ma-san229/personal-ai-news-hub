@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-11",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "日本語向け「Qwen4-28B-A3B-ja-clean」公開 — 英単語の混入を22%→0.3%に、GGUFはGPU 15GBで動く",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/nakanokensetsu/items/b0e2e977022e81aa7fe0",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIはなぜ大量のデータを必要とするのか？ ～ LLMの正体を知る25日間・11日目 ～",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/lowgain/items/95754a28a01cd339a20b",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "2026/12/11 #765 - 今日の技術情報ダイジェスト",
+          "facts": [
+            {
+              "text": "Engineer's Digest（ponkotsu.dev） が公開",
+              "source_url": "https://www.ponkotsu.dev/entry/20261211/1796940672",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Update on the May 2026 GitHub security incident",
+          "facts": [
+            {
+              "text": "GitHub Blog が公開",
+              "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "GitLab Pushes a Prompt Injection to Every Instance",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
