@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-10",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "エージェントを組み立てる部品を見直す：MCP、マルチエージェント設計、Parlant、PocketFlow のトレース、Claude Agent SDK、Skill、OpenSpec 2.3 をめぐる9本",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/redreamality/items/2599c38cce087a7eed08",
+              "source_date": "2026-12-10"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "L40S GPUでいろんなLLMを動かしてみた（Qwen4, Muse Glimmer, Gemma4, Mistral Small 4, GLM-4.7-Flash等）",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/yuji_hashimoto/items/aab705146cf83dc90680",
+              "source_date": "2026-12-10"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "GitHub availability report: November 2026",
+          "facts": [
+            {
+              "text": "GitHub Blog が公開",
+              "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+              "source_date": "2026-12-10"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ChatGPTのdotで依頼のタスク化からCloseまでを自動化する",
+          "facts": [
+            {
+              "text": "SB OAI Japan が公開",
+              "source_url": "https://zenn.dev/sboai_tech/articles/2ddab151dbfddc",
+              "source_date": "2026-12-10"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ピックルボール×AI、134時間。「使う」と「回す」の差。",
+          "facts": [
+            {
+              "text": "Insight Edge が公開",
+              "source_url": "https://techblog.insightedge.jp/entry/ai-feedback-loop",
+              "source_date": "2026-12-10"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
