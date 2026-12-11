@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-12",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Jev・Gemini・OpenAIの「判断API」を使ったポーカーAIを1,000回対戦させたら、打ち筋の違いがハッキリ見えた話",
+          "facts": [
+            {
+              "text": "松尾研究所 が公開",
+              "source_url": "https://zenn.dev/mkj/articles/08a17f6c382482",
+              "source_date": "2026-12-12"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【文献メモ】LayerNorm Scaling: Pre-LN の正規化層の出力を何層目かの平方根で割って出力側の層を学習に寄与させる (NeurIPS 2025)",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/CookieBox26/items/0efbd7816e90ca64025c",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "SGLang で「Prompt has N image placeholders but M image inputs were provided」が出る原因と回避パッチ — 会話中の <image> が画像として数えられる",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/engchina/items/44c5c82b84d1cddee023",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Whoops We All Relied on Microsoft and Got Burned Again",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+              "source_date": "2026-12-11"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
