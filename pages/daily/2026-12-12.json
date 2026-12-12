@@ -13,56 +13,56 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Jev・Gemini・OpenAIの「判断API」を使ったポーカーAIを1,000回対戦させたら、打ち筋の違いがハッキリ見えた話",
+          "headline": "AIエージェントの「ハーネス」を本当に理解するなら、作りながら学ぶのが近道――だれでも簡単に作れる、たった190行からはじめるミニハーネス入門",
           "facts": [
             {
-              "text": "松尾研究所 が公開",
-              "source_url": "https://zenn.dev/mkj/articles/08a17f6c382482",
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/nogataka/items/b33809ce10fd5af60cac",
               "source_date": "2026-12-12"
             }
           ],
           "implications": []
         },
         {
-          "headline": "【文献メモ】LayerNorm Scaling: Pre-LN の正規化層の出力を何層目かの平方根で割って出力側の層を学習に寄与させる (NeurIPS 2025)",
+          "headline": "LLMの答えを直すとき、「どこから直すか」と「直すかどうか」が大事だった——GUIDE論文を読んで",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/CookieBox26/items/0efbd7816e90ca64025c",
-              "source_date": "2026-12-11"
+              "source_url": "https://qiita.com/nebourocket/items/fb0d982d373144a2208c",
+              "source_date": "2026-12-12"
             }
           ],
           "implications": []
         },
         {
-          "headline": "SGLang で「Prompt has N image placeholders but M image inputs were provided」が出る原因と回避パッチ — 会話中の <image> が画像として数えられる",
-          "facts": [
-            {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/engchina/items/44c5c82b84d1cddee023",
-              "source_date": "2026-12-11"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+          "headline": "Humans Have Rights. Machines Do Not",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-              "source_date": "2026-12-11"
+              "source_url": "https://spectrum.ieee.org/human-vs-machine-rights",
+              "source_date": "2026-12-12"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Whoops We All Relied on Microsoft and Got Burned Again",
+          "headline": "How Diplomats See the World",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-              "source_date": "2026-12-11"
+              "source_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+              "source_date": "2026-12-12"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "定例会議の自動文字起こしでコンテキストレイヤーを整備できるのか・会議駆動コンテキスト整備への挑戦",
+          "facts": [
+            {
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-meet-transcript-kpi",
+              "source_date": "2026-12-12"
             }
           ],
           "implications": []
