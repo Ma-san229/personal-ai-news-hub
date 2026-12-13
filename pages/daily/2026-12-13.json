@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-13",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "vLLM でマルチモーダル視覚言語モデル（VLM）を動かす際の VRAM 計算：画像トークン数と RTX 4090 / L40S / H100 選定",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/cloudgpuapp/items/a1c0b228d0298235e331",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
+          "facts": [
+            {
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AI文章の「機械っぽさ」をローカルで定量分析するゼロ依存MCPサーバーを作ってみた（Burstiness・語彙多様性・定型句検出）",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/destinywxc/items/fbfa3e0483dda03748b8",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "2026/12/13 #767 - 今日の技術情報ダイジェスト",
+          "facts": [
+            {
+              "text": "Engineer's Digest（ponkotsu.dev） が公開",
+              "source_url": "https://www.ponkotsu.dev/entry/20261213/1797121201",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "実験だったLLMルーターを、毎日使うアプリにした（4）—— 判定役は、大きさより性格で選ぶ",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/7thcode/articles/0484db93a728bb",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
