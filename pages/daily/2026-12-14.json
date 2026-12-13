@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-14",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "AIエージェントは過去の経験をどこまで信用してよいのか",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/mhamadajp/items/8ce5dffaf4c53d1c512e",
+              "source_date": "2026-12-14"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【アドベントカレンダー13日目】声だけで、スライドを操作する！？voice-slidesを作成した話",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/haruto-kamijo/items/b34ebc409c2f8fe144f4",
+              "source_date": "2026-12-14"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
+          "facts": [
+            {
+              "text": "松尾研究所 が公開",
+              "source_url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
+              "source_date": "2026-12-14"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "分類をやめて解釈から始める ― 常駐AI執事のルーティングをエージェント型に変えた話",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/ferretbites/articles/7211aba804b1d4",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Muse Ember 1.1 実測 — 最安モデルの推論の癖と仕掛け誤り検出 10/15（厳しく読むと 6/15）【Muse交換ノート】",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/mii_mii/articles/muse-ember-1-1-jissoku",
+              "source_date": "2026-12-13"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
