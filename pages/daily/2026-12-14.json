@@ -13,56 +13,56 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "AIエージェントは過去の経験をどこまで信用してよいのか",
+          "headline": "Meta の PSIVal は、エージェントの記憶の何を測っているのか",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/mhamadajp/items/8ce5dffaf4c53d1c512e",
+              "source_url": "https://qiita.com/hisashi-ito/items/0a545114fb547eee2695",
               "source_date": "2026-12-14"
             }
           ],
           "implications": []
         },
         {
-          "headline": "【アドベントカレンダー13日目】声だけで、スライドを操作する！？voice-slidesを作成した話",
+          "headline": "【文献メモ】Gated Attention: 各ヘッドの softmax(QK^T/√d_k)V にシグモイドゲートをかけると学習が安定する (NeurIPS 2025)",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/haruto-kamijo/items/b34ebc409c2f8fe144f4",
+              "source_url": "https://qiita.com/CookieBox26/items/f2bd6f8583a7e7770b43",
               "source_date": "2026-12-14"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
+          "headline": "DeepSeek-v4.1-Flash-1214",
           "facts": [
             {
-              "text": "松尾研究所 が公開",
-              "source_url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
               "source_date": "2026-12-14"
             }
           ],
           "implications": []
         },
         {
-          "headline": "分類をやめて解釈から始める ― 常駐AI執事のルーティングをエージェント型に変えた話",
+          "headline": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
           "facts": [
             {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/ferretbites/articles/7211aba804b1d4",
-              "source_date": "2026-12-13"
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+              "source_date": "2026-12-14"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Muse Ember 1.1 実測 — 最安モデルの推論の癖と仕掛け誤り検出 10/15（厳しく読むと 6/15）【Muse交換ノート】",
+          "headline": "1800億パラメータのLLMが32GBのMacで動くってホント？",
           "facts": [
             {
               "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/mii_mii/articles/muse-ember-1-1-jissoku",
-              "source_date": "2026-12-13"
+              "source_url": "https://zenn.dev/nislab/articles/8d54a1f34cafc8",
+              "source_date": "2026-12-14"
             }
           ],
           "implications": []
