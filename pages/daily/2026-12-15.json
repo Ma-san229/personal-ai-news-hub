@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-15",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "vLLM の Guided Choice / Regex 制約付き生成をクラウド GPU で大量分類バッチに使う実践ガイド",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/cloudgpuapp/items/ff28e1b019c450d18484",
+              "source_date": "2026-12-15"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "API 中継先の DeepSeek V4.1 Flash 1214 を確認する方法",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/folkbench/items/d6c281076815ac22ec5f",
+              "source_date": "2026-12-15"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Principles of Loop Engineering",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://jonathannen.com/principles-of-loop-engineering/",
+              "source_date": "2026-12-15"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "すべてAI任せにしない仕組みの作り方",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/610birth/articles/e5202c02b52f46",
+              "source_date": "2026-12-15"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ローカルLLMを使っていたら、PCが勝手に落ちるようになった件",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/610birth/articles/46883f7aa2a1a4",
+              "source_date": "2026-12-15"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
