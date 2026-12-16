@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-17",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "SillyTavernの導入が難しくて挫折した人へ｜Windowsで起きやすい3つのエラー対処法と、コマンド不要の乗り換え選択肢",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/apollox_ai/items/61dc0d5bc9f6038204a7",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Gemini Live 1 と Live Duplex 1 を試すか様子見か｜公式発表を3分で整理",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/kinamocchi_tech/items/b6acd024644e68a9fb28",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+          "facts": [
+            {
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "The End of Anna's Archive",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://annas-archive.gl/",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
