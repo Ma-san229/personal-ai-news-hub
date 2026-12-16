@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-16",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "【対話でわかる】機械学習って、そもそも何を「学習」してるの？ ファインチューニングとの違いも ―― 新人くんと電脳博士",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/tasekino/items/aeacbf06118b460bf5c9",
+              "source_date": "2026-12-16"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
+              "source_date": "2026-12-16"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Sarashina3.2 TTS: 正確に読み、自然に話す日本語音声合成モデル",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/160000",
+              "source_date": "2026-12-16"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Gecko・ADK・Decisions API で作る、画像生成 AI ガチャ自動評価・改善ループの仕組み",
+          "facts": [
+            {
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/ccd3b3e843ebfa",
+              "source_date": "2026-12-16"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【EdgeDBとLLM】画像を特徴文にして、似た画像同士をリンクしてみる",
+          "facts": [
+            {
+              "text": "メンバーズ AIフォーオールカンパニー が公開",
+              "source_url": "https://zenn.dev/aiforall/articles/bcd24b8c669d8c",
+              "source_date": "2026-12-16"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}

@@ -6,7 +6,7 @@
       "url": "https://www.ponkotsu.dev/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:37.251Z",
+      "lastFetchedAt": "2026-12-16T08:34:19.462Z",
       "lastStatus": "success"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://tech-blog.abeja.asia/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:38.064Z",
+      "lastFetchedAt": "2026-12-16T08:34:21.122Z",
       "lastStatus": "success"
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://tech.acesinc.co.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:38.746Z",
+      "lastFetchedAt": "2026-12-16T08:34:22.787Z",
       "lastStatus": "success"
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.ai-shift.co.jp/techblog/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:39.189Z",
+      "lastFetchedAt": "2026-12-16T08:34:23.497Z",
       "lastStatus": "error: HTTP 404"
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://note.com/aiinside_tech/rss",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:39.540Z",
+      "lastFetchedAt": "2026-12-16T08:34:23.773Z",
       "lastStatus": "success"
     },
     {
@@ -60,7 +60,7 @@
       "url": "https://zenn.dev/airev/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:39.963Z",
+      "lastFetchedAt": "2026-12-16T08:34:23.899Z",
       "lastStatus": "success"
     },
     {
@@ -69,7 +69,7 @@
       "url": "https://tech.algomatic.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:40.798Z",
+      "lastFetchedAt": "2026-12-16T08:34:25.501Z",
       "lastStatus": "success"
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://elyza-inc.hatenablog.com/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:41.131Z",
+      "lastFetchedAt": "2026-12-16T08:34:26.186Z",
       "lastStatus": "success"
     },
     {
@@ -87,7 +87,7 @@
       "url": "https://blog.generative-agents.co.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:41.776Z",
+      "lastFetchedAt": "2026-12-16T08:34:27.670Z",
       "lastStatus": "success"
     },
     {
@@ -96,8 +96,8 @@
       "url": "https://tech.preferred.jp/ja/blog/llm-plamo/feed/",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:43.024Z",
-      "lastStatus": "error: HTTP 404"
+      "lastFetchedAt": "2026-12-16T08:34:38.145Z",
+      "lastStatus": "error: fetch failed"
     },
     {
       "id": "tbrf-sb-intuitions",
@@ -105,7 +105,7 @@
       "url": "https://www.sbintuitions.co.jp/blog/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:43.931Z",
+      "lastFetchedAt": "2026-12-16T08:34:39.847Z",
       "lastStatus": "success"
     },
     {
@@ -114,7 +114,7 @@
       "url": "https://stockmark-tech.hatenablog.com/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:44.671Z",
+      "lastFetchedAt": "2026-12-16T08:34:41.300Z",
       "lastStatus": "success"
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://tech.stockmark.co.jp/index.xml",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:45.952Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.383Z",
       "lastStatus": "success"
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://zenn.dev/turing/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:46.183Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.464Z",
       "lastStatus": "success"
     },
     {
@@ -141,7 +141,7 @@
       "url": "https://zenn.dev/p/turing_motors/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:46.472Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.904Z",
       "lastStatus": "success"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://zenn.dev/p/retrieva_tech/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:46.490Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.936Z",
       "lastStatus": "success"
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://zenn.dev/p/pksha/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:46.835Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.968Z",
       "lastStatus": "success"
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://zenn.dev/p/mkj/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:47.157Z",
+      "lastFetchedAt": "2026-12-16T08:34:42.998Z",
       "lastStatus": "success"
     },
     {
@@ -177,7 +177,7 @@
       "url": "https://zenn.dev/p/exwzd/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:47.523Z",
+      "lastFetchedAt": "2026-12-16T08:34:43.026Z",
       "lastStatus": "success"
     },
     {
@@ -186,8 +186,8 @@
       "url": "https://iblog.ridge-i.com/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:48.447Z",
-      "lastStatus": "success"
+      "lastFetchedAt": "2026-12-16T08:34:43.911Z",
+      "lastStatus": "error: HTTP 403"
     },
     {
       "id": "tbrf-datafluct",
@@ -195,8 +195,8 @@
       "url": "https://tech.datafluct.com/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:49.211Z",
-      "lastStatus": "success"
+      "lastFetchedAt": "2026-12-16T08:34:44.465Z",
+      "lastStatus": "error: HTTP 403"
     },
     {
       "id": "tbrf-coefont",
@@ -204,7 +204,7 @@
       "url": "https://zenn.dev/p/coefont/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:49.489Z",
+      "lastFetchedAt": "2026-12-16T08:34:44.495Z",
       "lastStatus": "success"
     },
     {
@@ -213,7 +213,7 @@
       "url": "https://medium.com/feed/karakuri",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:49.699Z",
+      "lastFetchedAt": "2026-12-16T08:34:44.911Z",
       "lastStatus": "success"
     },
     {
@@ -222,7 +222,7 @@
       "url": "https://zenn.dev/p/spiralai/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:49.982Z",
+      "lastFetchedAt": "2026-12-16T08:34:44.938Z",
       "lastStatus": "success"
     },
     {
@@ -231,8 +231,8 @@
       "url": "https://techblog.insightedge.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:50.961Z",
-      "lastStatus": "success"
+      "lastFetchedAt": "2026-12-16T08:34:45.767Z",
+      "lastStatus": "error: HTTP 403"
     },
     {
       "id": "tbrf-heroz",
@@ -240,8 +240,8 @@
       "url": "https://heroz-tech.hatenablog.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:52.189Z",
-      "lastStatus": "success"
+      "lastFetchedAt": "2026-12-16T08:34:46.451Z",
+      "lastStatus": "error: HTTP 403"
     },
     {
       "id": "tbrf-retail-ai",
@@ -249,7 +249,7 @@
       "url": "https://note.com/retail_ai/rss",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:52.378Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.758Z",
       "lastStatus": "success"
     },
     {
@@ -258,7 +258,7 @@
       "url": "https://zenn.dev/p/kikagaku/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:52.689Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.797Z",
       "lastStatus": "success"
     },
     {
@@ -267,7 +267,7 @@
       "url": "https://zenn.dev/p/google_cloud_jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:52.927Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.831Z",
       "lastStatus": "success"
     },
     {
@@ -276,7 +276,7 @@
       "url": "https://zenn.dev/p/team_nishika/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:53.250Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.863Z",
       "lastStatus": "success"
     },
     {
@@ -285,7 +285,7 @@
       "url": "https://zenn.dev/p/sboai_tech/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:53.566Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.898Z",
       "lastStatus": "success"
     },
     {
@@ -294,7 +294,7 @@
       "url": "https://zenn.dev/p/aiforall/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:53.928Z",
+      "lastFetchedAt": "2026-12-16T08:34:46.927Z",
       "lastStatus": "success"
     },
     {
@@ -303,8 +303,8 @@
       "url": "https://blog.brainpad.co.jp/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:54.698Z",
-      "lastStatus": "success"
+      "lastFetchedAt": "2026-12-16T08:34:47.705Z",
+      "lastStatus": "error: HTTP 403"
     },
     {
       "id": "oai-openai",
@@ -312,7 +312,7 @@
       "url": "https://openai.com/news/rss.xml",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:54.791Z",
+      "lastFetchedAt": "2026-12-16T08:34:47.907Z",
       "lastStatus": "success"
     },
     {
@@ -321,7 +321,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:55.228Z",
+      "lastFetchedAt": "2026-12-16T08:34:48.224Z",
       "lastStatus": "success"
     },
     {
@@ -330,7 +330,7 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:55.374Z",
+      "lastFetchedAt": "2026-12-16T08:34:48.431Z",
       "lastStatus": "success"
     },
     {
@@ -339,7 +339,7 @@
       "url": "https://github.blog/feed/",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:55.452Z",
+      "lastFetchedAt": "2026-12-16T08:34:48.787Z",
       "lastStatus": "success"
     },
     {
@@ -348,7 +348,7 @@
       "url": "https://blog.langchain.com/rss/",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:55.843Z",
+      "lastFetchedAt": "2026-12-16T08:34:49.311Z",
       "lastStatus": "success"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://zenn.dev/topics/llm/feed",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:55.867Z",
+      "lastFetchedAt": "2026-12-16T08:34:49.340Z",
       "lastStatus": "success"
     },
     {
@@ -366,7 +366,7 @@
       "url": "https://qiita.com/tags/llm/feed.atom",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:56.239Z",
+      "lastFetchedAt": "2026-12-16T08:34:49.705Z",
       "lastStatus": "success"
     },
     {
@@ -375,7 +375,7 @@
       "url": "https://hnrss.org/frontpage?points=100",
       "category": "engineer",
       "enabled": true,
-      "lastFetchedAt": "2026-12-15T13:56:56.703Z",
+      "lastFetchedAt": "2026-12-16T08:34:50.040Z",
       "lastStatus": "success"
     },
     {
