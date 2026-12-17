@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "SillyTavernの導入が難しくて挫折した人へ｜Windowsで起きやすい3つのエラー対処法と、コマンド不要の乗り換え選択肢",
+          "headline": "Muse あれこれ 第3回: ATEM 形式と Gradio で話しかけてみた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/apollox_ai/items/61dc0d5bc9f6038204a7",
+              "source_url": "https://qiita.com/hiyoko1729/items/530880150e19eba74532",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Gemini Live 1 と Live Duplex 1 を試すか様子見か｜公式発表を3分で整理",
+          "headline": "Muse あれこれ 第4回: なんか小さくてかわいい LLM",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/kinamocchi_tech/items/b6acd024644e68a9fb28",
+              "source_url": "https://qiita.com/hiyoko1729/items/a739f2325189f3bbad03",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+          "headline": "日本語に強い国産LLMなら記憶力で丸ごと辞書を作れる説?!",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/17/115944",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ヘルプ記事のスクリーンショットを、きれいに自動で撮り続ける工夫",
           "facts": [
             {
               "text": "エクサウィザーズ が公開",
-              "source_url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+              "source_url": "https://zenn.dev/exwzd/articles/20261217_help_screenshots",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "headline": "「制限したのに」起きるAIエージェント事故に共通する盲点",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-              "source_date": "2026-12-17"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "The End of Anna's Archive",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://annas-archive.gl/",
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/yx/articles/2ccd79ff638acc",
               "source_date": "2026-12-17"
             }
           ],
