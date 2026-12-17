@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Muse あれこれ 第3回: ATEM 形式と Gradio で話しかけてみた",
+          "headline": "テストは全部通るのに、両方まちがえるとログインできた ― テスト仕様書にディシジョンテーブルを入れる理由",
+          "facts": [
+            {
+              "text": "Algomatic が公開",
+              "source_url": "https://tech.algomatic.jp/entry/2026/12/17/213802",
+              "source_date": "2026-12-17"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIエージェントにBot自身の機能をツールとして渡す設計 〜discord.pyでの拡張と安全策〜",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/hiyoko1729/items/530880150e19eba74532",
+              "source_url": "https://qiita.com/mkmkdesu/items/d1def2da669c47f496e1",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Muse あれこれ 第4回: なんか小さくてかわいい LLM",
+          "headline": "serdes-ai入門、Rust版pydantic-aiをAPIキーなしで動かした落とし穴",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/hiyoko1729/items/a739f2325189f3bbad03",
+              "source_url": "https://qiita.com/kai_kou/items/d65df103d52524ab0d46",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "日本語に強い国産LLMなら記憶力で丸ごと辞書を作れる説?!",
+          "headline": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
           "facts": [
             {
-              "text": "SB Intuitions が公開",
-              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/17/115944",
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://news.ycombinator.com/item?id=50933107",
               "source_date": "2026-12-17"
             }
           ],
           "implications": []
         },
         {
-          "headline": "ヘルプ記事のスクリーンショットを、きれいに自動で撮り続ける工夫",
-          "facts": [
-            {
-              "text": "エクサウィザーズ が公開",
-              "source_url": "https://zenn.dev/exwzd/articles/20261217_help_screenshots",
-              "source_date": "2026-12-17"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "「制限したのに」起きるAIエージェント事故に共通する盲点",
+          "headline": "JSONモードと構造化出力は、何が違うのか（OpenAI APIで3つの方法を比べる）",
           "facts": [
             {
               "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/yx/articles/2ccd79ff638acc",
+              "source_url": "https://zenn.dev/salesanalytics/articles/538ece6da20816",
               "source_date": "2026-12-17"
             }
           ],
