@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-19",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "従量課金で国内処理できるLLMはBedrockだけだった。54モデルに「1+1=」を実行した記録",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/SatoshiGachiFujimoto/items/aba70f533f81a3ebf08f",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【12/19速報】Antigravityに新モデル「Gemini Helium」登場！出力トークン40%減の新主力と元素4モデル＋Orchestrator使い分け完全ガイド",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/Pulsar-K/items/52cc42d71d2f4fbe796e",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "M 7.1 – East of Hokkaido, Japan",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "facts": [
+            {
+              "text": "Google AI Blog が公開",
+              "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
