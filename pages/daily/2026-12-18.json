@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "ChatGPTで15本のQiita記事を生成したら、固定URLが6本だけ間違っていた話",
+          "headline": "【Strands Agents】LLMDecisionModel の metadata が None だらけ？モデルのせいではありません",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/TheOkachanPG/items/f21505bcc6bd102ec652",
+              "source_url": "https://qiita.com/kotenpan7255/items/a45a60798419bb588792",
               "source_date": "2026-12-18"
             }
           ],
           "implications": []
         },
         {
-          "headline": "GBNF文法を自作してSQLやMermaid図を構文エラー率0%で出力させる",
+          "headline": "常時稼働エージェントを内製したら公開初週で PR 数が 2 倍になった",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/dinii/articles/labor-is-done",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "facts": [
+            {
+              "text": "Hugging Face Blog が公開",
+              "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIの記憶をGitHubリポ1つにまとめる話",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/oe_shota/books/ai-memory-context-hub",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "TypeSafe AI の Jev 1.16 を日本語のベンチマークで 1.14 と比べた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/yam_dev/items/0e1e9bdbb40481a39694",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "facts": [
-            {
-              "text": "Hugging Face Blog が公開",
-              "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Mistral 5 Nano and Flash",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://mistral.ai/news/mistral-5/",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "facts": [
-            {
-              "text": "Hugging Face Blog が公開",
-              "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "source_url": "https://qiita.com/hisashi-ito/items/1f48b643cfefb020f2a3",
               "source_date": "2026-12-18"
             }
           ],
