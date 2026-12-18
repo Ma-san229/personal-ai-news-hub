@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "【Strands Agents】LLMDecisionModel の metadata が None だらけ？モデルのせいではありません",
+          "headline": "Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか──4×RTX 4090 の Strata で同じ 109 問を解かせて比べた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/kotenpan7255/items/a45a60798419bb588792",
+              "source_url": "https://qiita.com/engchina/items/2771818b7139b9af16a4",
               "source_date": "2026-12-18"
             }
           ],
           "implications": []
         },
         {
-          "headline": "常時稼働エージェントを内製したら公開初週で PR 数が 2 倍になった",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/dinii/articles/labor-is-done",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "facts": [
-            {
-              "text": "Hugging Face Blog が公開",
-              "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "AIの記憶をGitHubリポ1つにまとめる話",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/oe_shota/books/ai-memory-context-hub",
-              "source_date": "2026-12-18"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "TypeSafe AI の Jev 1.16 を日本語のベンチマークで 1.14 と比べた",
+          "headline": "プロンプトインジェクションは防ぎきれない。Claude Codeで最初に塞ぐ4つの入口",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/hisashi-ito/items/1f48b643cfefb020f2a3",
+              "source_url": "https://qiita.com/Xim2jp/items/ab463fea5aa9361fe729",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "IP address retention by ISPs approved in Germany",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "0.86Mの超小型Looped Transformerで未知の多段推論35%→93%にした話（と既存135Mモデルへの後付け実験）",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/shakebenn/articles/509de5ca07b914",
+              "source_date": "2026-12-18"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AIの文章がクソ長いので、色んなスキルを試したがダメで、素朴な方法に行き着いた話",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/hiraly/articles/fde059fe628c10",
               "source_date": "2026-12-18"
             }
           ],
