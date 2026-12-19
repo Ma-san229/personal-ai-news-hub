@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "ローカルLLM選びで迷子にならないために。llmfitで「自分のPCで何が動くか」を先に測ってみました",
+          "headline": "AI時代のボトルネックは人間 ── 対策その1：人の返事の高速化",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/nebourocket/items/67e064555cc01ae398a5",
+              "source_url": "https://qiita.com/meccha__eeyan/items/ad0a91c0fdbb9ab4e398",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "PDFもWordもExcelも、まずMarkdownに。MicrosoftのMarkItDownを実際に触って、RAGの入口としてどこまで使えるか確かめた",
+          "headline": "Bonsai2.5をコーディングエージェントにしてシューティングゲームを作ってみたら",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/nebourocket/items/4546176ed4919970e7c2",
+              "source_url": "https://qiita.com/niisan-tokyo/items/2be338092e0e519f54d4",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Expanding our safeguards on AI research",
+          "headline": "Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "headline": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "LLMを包むPython設計の技術書4選",
+          "headline": "Nishikaに入社しました～なんで入社したの編～",
           "facts": [
             {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/komatsu_ops/articles/20261219_book_ref",
+              "text": "Nishika が公開",
+              "source_url": "https://zenn.dev/team_nishika/articles/530ec64e1300d2",
               "source_date": "2026-12-19"
             }
           ],

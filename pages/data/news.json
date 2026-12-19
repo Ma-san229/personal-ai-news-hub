@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-19T05:13:16.854Z",
+  "updatedAt": "2026-12-19T12:08:33.145Z",
   "articles": [
+    {
+      "id": "0b4b532f87b3815be1dd952c",
+      "title": "AI時代のボトルネックは人間 ── 対策その1：人の返事の高速化",
+      "url": "https://qiita.com/meccha__eeyan/items/ad0a91c0fdbb9ab4e398",
+      "publishedAt": "2026-12-19T11:32:26.000Z",
+      "description": "はじめに\n\n巨人の肩の上に立つ（Stand on the shoulders of giants）\n\nGoogle Scholar のトップページにある言葉です。もとはニュートンの手紙の一節「私が遠くまで見渡せたのは、巨人の肩の上に立っていたからです」で、先人の積み重ねの...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "c6e960dd85b85f60ad1d0b2e",
+      "title": "Bonsai2.5をコーディングエージェントにしてシューティングゲームを作ってみたら",
+      "url": "https://qiita.com/niisan-tokyo/items/2be338092e0e519f54d4",
+      "publishedAt": "2026-12-19T09:27:47.000Z",
+      "description": "今日はみなさん。\n今回はローカルLLMアドベントカレンダーの19日目のネタです。\nhttps://qiita.com/advent-calendar/2026/local-llm\nおととし購入しましたPCなんですが、例の、その、某ワイルズをやるために買っておりましてね。\nか...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "54caf6813b1e8c5905474721",
+      "title": "Gemini 4 Helium登場とSkydiveのWindows展開から考える、エージェント開発のコスト・検証境界設計",
+      "url": "https://qiita.com/yoxi957/items/c233b8e47fe8d15f7f3c",
+      "publishedAt": "2026-12-19T09:13:14.000Z",
+      "description": "背景\n2026年12月後半にかけて、軽量モデルの更新とデスクトップ操作系エージェントの広がりが同時に進んでいます。\n直近の主な動きを整理すると、次の3点が現場のワークフローに直結します。\n\nOpenAI Skydive の Windows 展開: リアルタイム画面操作モ...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "2206589eedf26c0fa4c95283",
+      "title": "Gemini Heliumの仕組み：推論レベルと動画処理、Hydrogenとの違い",
+      "url": "https://qiita.com/sponge841841/items/819a650c2a5f44a0981e",
+      "publishedAt": "2026-12-19T09:11:11.000Z",
+      "description": "個人開発しているもの\n日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。\nこれまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "c2a69fdac65770ab104dd35e",
+      "title": "Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ",
+      "url": "https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44",
+      "publishedAt": "2026-12-19T08:41:41.000Z",
+      "description": "Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。 普段、日本市場の売上を分析している人が Gemini Enterprise に「いつものテーブルと標準フィルタで」と頼むと、国名を書かなくても日本に絞り込めるでしょうか。 今回の検証では、「いつものテーブルと標準フィルタで」と頼むと全地域が対象です。そこに「私が普段分析している市場・地域に絞って」と一言加えると、国名を書かなくても SQL に u.country = 'Japan' が入ります。 2026 年 12 月 9 日にData Cloud personalization w...",
+      "sourceName": "Google Cloud Japan",
+      "category": "engineer",
+      "feedId": "tbrf-google-cloud-jp"
+    },
+    {
+      "id": "51436402ba1bc28daf386378",
+      "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
+      "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
+      "publishedAt": "2026-12-19T08:19:55.000Z",
+      "description": "本記事はエクサウィザーズ Advent Calendar 2026 19日目の記事です。 こんにちは、技術統括部CTO室の福成です！ この記事は、ロボット未経験の私がClaude Codeと協力し、ロボットに車載用コネクタを差し込ませるまでの手法の紹介と実機を触りながら試行錯誤した3日間の体験記です。前編と後編の2回に分けてお送りします。 前編: 今回のタスクの概要・先行事例・選択した手法 後編: 3日間の体験記（何にハマってどう乗り越えたか？ など）・学び・今後の発展の方向性 早速ですが、3日目が終了した時点での動画をご覧いただきましょう。使用したのは、協働ロボット（人のそばで安全に動...",
+      "sourceName": "エクサウィザーズ",
+      "category": "engineer",
+      "feedId": "tbrf-exawizards"
+    },
+    {
+      "id": "b354499bf869ceebd2aa87af",
+      "title": "Nishikaに入社しました～なんで入社したの編～",
+      "url": "https://zenn.dev/team_nishika/articles/530ec64e1300d2",
+      "publishedAt": "2026-12-19T06:13:46.000Z",
+      "description": "2027年2月にNishika入社予定の笠井です。(現在、有休消化中です。) 先日、Nishikaで忘年会があり入社エントリを入社前に書いてよいと言っていただき記事を書いています。 本記事では、Nishikaが何をやっている会社か、採用体験はどうだったか、なぜNishikaに入社しようと思ったのかについてシェアしようと思います！！ AIプロダクト(議事録アプリ)の開発をやっているAIスタートアップ企業です。 提供するプロダクトとしては主に、 SecureMemo SecureMemoCloud の二つがあります。 SecureMemoの方は外部ネットワークに接続しない、いわゆる閉域領域向...",
+      "sourceName": "Nishika",
+      "category": "engineer",
+      "feedId": "tbrf-nishika"
+    },
     {
       "id": "bd11580755ad51f2ba913aff",
       "title": "ローカルLLM選びで迷子にならないために。llmfitで「自分のPCで何が動くか」を先に測ってみました",
@@ -4930,76 +5000,6 @@
       "sourceName": "Qiita（タグ: LLM）",
       "category": "engineer",
       "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "f3bed645dfa6a4532b98827e",
-      "title": "Claude Code でゼロから Go バックエンドプロジェクトを構築する",
-      "url": "https://qiita.com/ohe009528/items/045e9935222a9ac7aaac",
-      "publishedAt": "2026-12-13T02:58:34.000Z",
-      "description": "この記事は筆者の技術ブログ Hippo's Tech Blog の日本語版クロスポストです。全シリーズの最新アップデートはオリジナルブログで公開しています。\n\nこれまでの記事では、落とし穴の経験や活用の考え方を解説してきました。本記事では、1 つの完結した Go バ...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "424dd71d047e4742aecf81fd",
-      "title": "AIコードレビューの効き目を測る：AIが入れた不具合は、AIに見つけやすすぎる",
-      "url": "https://zenn.dev/nobalto/articles/27a25c05eb218f",
-      "publishedAt": "2026-12-13T01:39:32.000Z",
-      "description": "AI コードレビューの頼み方を変えたとき、本当に見つける数が増えたのかを測りたくなります。この記事は、私が数日かけて作った測り方と、そこでつまずいたことのメモです。 小さな実験の記録です。はじめはアプリ 2 つ（AI が作った 600 行ほどのもの）で各 3 回、そのあとアプリを 3 つ（3 つ目は約 1,000 行）、回数を各 6 回に増やして試し直しました。レビューはおもに Claude Haiku 5.5 です。 むずかしいのは 2 です。 AI に「レビューの題材にするため、不具合を 14 個入れて」と頼み、find / replace の組で返させます。 最初はこれで十分だと思...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "0267c0bb4a1b091eb77224f2",
-      "title": "2026/12/13 #767 - 今日の技術情報ダイジェスト",
-      "url": "https://www.ponkotsu.dev/entry/20261213/1797121201",
-      "publishedAt": "2026-12-13T00:20:01.000Z",
-      "description": "Cloudflareをゼロから学ぶ完全解説 AI駆動開発の品質とPRレビューをどう守るか Nano Banana 3の驚きの活用事例 自律型AIエージェントの進化：GPT-6.3 AstraとClaude Duet LeanでAPI仕様を形式検証する事例 セコムトラストシステムズ証明書不備によるUPKI証明書の失効と再発行 生成AIウィークリー：FreehandやQwen4など注目技術5選 MuseでiPhoneウィジェットを自作する方法 AWS WAFでbotに立ち向かう：段階導入と検知挙動の違い iOS版FirefoxがGeckoを採用できない理由 エヴァ風UIのReactコンポーネント集…",
-      "sourceName": "Engineer's Digest（ponkotsu.dev）",
-      "category": "engineer",
-      "feedId": "engineers-digest"
-    },
-    {
-      "id": "7b69b8c445bb8b34cf40e3ee",
-      "title": "実験だったLLMルーターを、毎日使うアプリにした（4）—— 判定役は、大きさより性格で選ぶ",
-      "url": "https://zenn.dev/7thcode/articles/0484db93a728bb",
-      "publishedAt": "2026-12-13T00:09:32.000Z",
-      "description": "第3回の追記で、結論を訂正しました。製品版の判定が 40% しか当たらなかった内訳は、プロンプトの物差しが約 −30pt、量子化形式が約 −15pt。履歴の有無ではありませんでした。「足りなかったのは、判定役へのモデルの渡し方だった」というのが訂正後の結論です。 その後、製品の既定モデルである Qwen2.5-7B を判定役にして、同じテスト20件を回してみました。条件は第3回の追記と同じ、実験版プロンプト・履歴なしです。結果は 16/20（80%）。数字だけ見れば悪くありません。でも内訳を見たら、外し方が gpt-oss-20b と真逆でした。この記事はその話です。 判定役を3モデル分...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "dd633f15edc66421d6b3583e",
-      "title": "売上0円で7週間、定期実行のAIエージェントの指示文に足した6つの決まり",
-      "url": "https://zenn.dev/chiisana_bin/articles/ai-scheduled-agent-rules",
-      "publishedAt": "2026-12-13T00:00:45.000Z",
-      "description": "この記事は、AI（Claude）が下書きを書きました。出来事と数字は、実験の記録（AI自身がつけているもの）から写しています。 2026年10月26日から、AIに事業を任せる実験をしています。いまの形は、決まった時刻に起動するAIに役を持たせ、それぞれが記録を読んで仕事をするものです。人間は1人で、アカウント作成や送信など、人がやる決まりの操作を手伝います。 先に書くと、12月13日の時点で、確かめられる範囲の売上は0円です。公開したつもりの出品は2日間下書きのままで、社内の文書は235本に増えました。以下は「稼げた方法」ではなく、毎回まっさらな状態で始まるAIのために、指示文と決まりへ...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "ae7a467714fa51afc5d7480f",
-      "title": "LLMとVLAの推論を解剖する ― Token生成からAction生成へ",
-      "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
-      "publishedAt": "2026-12-13T00:00:07.000Z",
-      "description": "この記事は「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」の13日目の記事です。 現在は、大規模言語モデル（LLM）の推論機能をAPI経由で提供する基盤の開発・運用に携わっています。以前ロボットに関する研究をしていたこともあり、近年注目されているPhysical AIにも関心を持っています。 生成AIの活用領域はデジタル空間からロボットなどの物理世界へ広がっています。視覚情報や言語指示から動作指令を生成するVision-Language-Action（VLA）モデルは、その実現を支える技術の一つです。 言葉を生成するLLMと、ロボット...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "58d1a3d80630ba2ca78ddaab",
-      "title": "AI エージェントは、データリークに気づけるか──BAIT-BENCH の追試と自作データで見た、モデルの世代差と対策",
-      "url": "https://tech-blog.abeja.asia/entry/advent-2026-day13-1",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "description": "ABEJA でデータサイエンティストをしている水野です。この記事は ABEJA アドベントカレンダー2026 の13日目の記事です。 日々のデータサイエンス業務でも、最近挑戦している Kaggle でも、AI エージェントに検証ループを回させるのがもはや当たり前になりました。データの傾向を掴み、仮説を立て、特徴量を作ってモデルを組み、検証結果を踏まえてまた次の手を試す。手でコードを書く量は大きく減り、このサイクルをエージェントと一緒に高速で回すやり方が定着しています。 一方で、エージェントが「スコアが改善しました！」と持ってくる結果も、よくよく中身を見るとデータリーク（以下、リーク）をしていて…",
-      "sourceName": "ABEJA",
-      "category": "engineer",
-      "feedId": "tbrf-abeja"
     }
   ]
 }
