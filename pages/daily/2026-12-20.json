@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "AI Gatewayのセキュリティ評価：LiteLLM Proxyの脆弱性に学ぶLLMプロキシの認可設計と鍵管理",
+          "headline": "東京都庁の人型ロボット案内の実証：監視員・有人窓口への誘導・対応言語を公募要領で整理",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/savor-speedup-dotage/items/37fe0d1f7aeff83e52a3",
+              "source_url": "https://qiita.com/quotidia/items/73bb82bc4482ce01daad",
               "source_date": "2026-12-20"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Mitnc – MIT for everyone except Anthropic license",
+          "headline": "Tell HN: LinkedIn is resorting to fraud to sell premium",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://github.com/the-shop/mitnc",
+              "source_url": "https://news.ycombinator.com/item?id=50968901",
               "source_date": "2026-12-20"
             }
           ],
           "implications": []
         },
         {
-          "headline": "2026年12月17〜18日のAI最新アップデート: GPT-Live-1.2、Gemini Helium、Claude Conjectures、オープンウェイト2モデル",
+          "headline": "機密はローカルに残し、仮名化した文脈だけをクラウドLLMに渡す（Elastic-LLM 試作 1/3）",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/ryuhat/items/5197e1a5acffaa12df57",
+              "source_url": "https://qiita.com/keythrive/items/3e7b7fdcc8a4b3904ae2",
               "source_date": "2026-12-20"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "headline": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://twitter.com/mark_k/status/2134189805395120497",
-              "source_date": "2026-12-19"
+              "source_url": "https://news.ycombinator.com/item?id=50968353",
+              "source_date": "2026-12-20"
             }
           ],
           "implications": []
         },
         {
-          "headline": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像",
+          "headline": "Knowledge Catalog を試してみました:載せ方2つと、エンリッチメント",
           "facts": [
             {
               "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+              "source_url": "https://zenn.dev/yuji_sakurai/articles/02d19020c88fab",
               "source_date": "2026-12-19"
             }
           ],

@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-19T17:05:58.634Z",
+  "updatedAt": "2026-12-19T21:18:57.848Z",
   "articles": [
+    {
+      "id": "52196c9e42f20243806233c9",
+      "title": "東京都庁の人型ロボット案内の実証：監視員・有人窓口への誘導・対応言語を公募要領で整理",
+      "url": "https://qiita.com/quotidia/items/73bb82bc4482ce01daad",
+      "publishedAt": "2026-12-19T21:01:09.000Z",
+      "description": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\n東京都は2026年12月18日(金)、都庁舎で人型ロボットに来庁者を案内させる実証の事業者に、AVITAとHighlandersの2社を選んだと発表しました。\n\n要点\n\n開始は2027年2月以...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "db679f147341e51785c74185",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "publishedAt": "2026-12-19T19:18:21.000Z",
+      "description": "\n<p>I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all.<p>Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.\nFinally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968901\">https://news.ycombinator.com/item?id=50968901</a></p>\n<p>Points: 143</p>\n<p># Comments: 23</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "4edc65a67af14ef80505a609",
+      "title": "機密はローカルに残し、仮名化した文脈だけをクラウドLLMに渡す（Elastic-LLM 試作 1/3）",
+      "url": "https://qiita.com/keythrive/items/3e7b7fdcc8a4b3904ae2",
+      "publishedAt": "2026-12-19T18:35:57.000Z",
+      "description": "現実問題にAI活用する際、たちまち直面するのは、個人情報や機密情報、センシティブな内容を含む問いを、不用意にクラウドAIに質問できない、という問題です。ローカル環境でLLMや画像系の学習モデルを訓練する必要性がここにあります。\nそこで、機密を含む高度な質問を、ローカルLLM...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "74ceec1c306f237acc37c7da",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "description": "\n<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 548</p>\n<p># Comments: 211</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "ef603cd61e23cc9863edfafe",
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "publishedAt": "2026-12-19T17:41:49.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967791\">https://news.ycombinator.com/item?id=50967791</a></p>\n<p>Points: 115</p>\n<p># Comments: 16</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "a83f83678bfde72cb1b5c491",
+      "title": "なぜローカルLLMは「電気代だけ」で済まないのか｜RTX 5090を3年で割ると月約2.4万円",
+      "url": "https://qiita.com/kinamocchi_tech/items/e2c6f258cd1871c4dc22",
+      "publishedAt": "2026-12-19T17:09:47.000Z",
+      "description": "📺 この記事は YouTube チャンネル きなこもっちーのテック深掘り の動画解説記事です。\n▶️ 動画はこちら → なぜローカルLLMは「電気代だけ」で済まないのか｜RTX 5090を3年で割ると月約2.4万円\n\n🐹🦜 この記事に登場する2匹\n\n🐹 もっちー （...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
     {
       "id": "a1256c8e7460081fc30773cd",
       "title": "AI Gatewayのセキュリティ評価：LiteLLM Proxyの脆弱性に学ぶLLMプロキシの認可設計と鍵管理",
@@ -22,6 +82,16 @@
       "feedId": "oai-hn-100"
     },
     {
+      "id": "bb07ac3fc64ecc6c2efb9cc5",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "publishedAt": "2026-12-19T15:58:33.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966333\">https://news.ycombinator.com/item?id=50966333</a></p>\n<p>Points: 239</p>\n<p># Comments: 70</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
       "id": "d5d799778530f73a485d9e6a",
       "title": "2026年12月17〜18日のAI最新アップデート: GPT-Live-1.2、Gemini Helium、Claude Conjectures、オープンウェイト2モデル",
       "url": "https://qiita.com/ryuhat/items/5197e1a5acffaa12df57",
@@ -30,6 +100,16 @@
       "sourceName": "Qiita（タグ: LLM）",
       "category": "engineer",
       "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "2134ee52dfd1c03feb96bae5",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965782\">https://news.ycombinator.com/item?id=50965782</a></p>\n<p>Points: 151</p>\n<p># Comments: 145</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
     },
     {
       "id": "5e63ddd64ea6a6dd7f0b0cce",
@@ -82,6 +162,46 @@
       "feedId": "oai-qiita-llm"
     },
     {
+      "id": "aa17f49409ec7d68227b26e4",
+      "title": "Knowledge Catalog を試してみました:載せ方2つと、エンリッチメント",
+      "url": "https://zenn.dev/yuji_sakurai/articles/02d19020c88fab",
+      "publishedAt": "2026-12-19T12:33:13.000Z",
+      "description": "弊社では、社内の知識をGitHubに寄せることで、一旦情報が残るようにしてきました。次の段階として、AIが引ける場所にまとめる検討を進めています。 Google CloudのKnowledge Catalogは、データや文書にコンテキスト（意味づけ）を付けて、AIエージェントが参照できるようにするサービスです。今回は、コンテキストを載せる2つの方法を試しました。1つは、リポジトリを正本にして、人が書いた文書を載せる方法です。もう1つは、エンリッチメントという機能で、AIが資料を読んで文書を提案し、人が承認する方法です。 図1：構成図。方法Aは、OKFに変換してkcmdで反映する。方法Bは...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "7a93edb9bb331d267a56ad91",
+      "title": "「論理が AI を賢くする」と予想して目隠し試験をしたら、私が選んでいたのは「魚」だった",
+      "url": "https://zenn.dev/kisaburo_y/articles/i-was-choosing-the-fish",
+      "publishedAt": "2026-12-19T12:28:46.000Z",
+      "description": "私は、AI に読ませる規則（CLAUDE.md）を、命令の羅列ではなく論理で書いています。定義があり、理由があり、「∴」で規則が導かれる。そう書けば AI は賢くなるはずだ、と予想していました。 そしてある晩、Claude Code の答えに驚きました。予想が当たった、と思いました。 その驚きを目隠しで試したら、私が選んでいたのは論理ではなく、魚でした。 驚きを記事にしたくて、こう話しかけました。 私: あ～、これは CLAUDE.md を共有している AI にとっては「当たり前」なので、驚かないのかな？ AI: 私には「前」がありません。（中略）水の中の魚に「水ってすごいよね」と言って...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "170b60e2a093ef43b728aadf",
+      "title": "2027年に生成AIが大化けすると確信した、たった二つの根拠",
+      "url": "https://zenn.dev/tsh_world_tech/articles/fd4645c9e849bc",
+      "publishedAt": "2026-12-19T11:54:05.000Z",
+      "description": "現在のTransformerベースのLLMの枠組みでは到達できることにすぐ限界が来ると思い込んでおり、GPTのメジャーナンバーが4から5に上がっても何の感慨も覚えず、6に上がっていたことは記憶にも残っていなかったような理論マニアの鈍感エンジニアが、ここ5日足らずで現在の生成AIの可能性への考えを大きく改めた理由を語ります。 生成AIは来年2027年に、これまでとは質的に異なる形で大化けする 現在地の話。 Astra 6.3のPersistentモードで、最大24時間自律的に単一ターンで試行錯誤を繰り返す使い方が登場しました。 Business Standardプラン（トークン量的にはPl...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "6aef18c85d85961687d79f0d",
+      "title": "900ページ超ある本 \"Understanding the Linux Kernel\" を構造化してみた",
+      "url": "https://zenn.dev/coffeecupjp/articles/8782d0906734fa",
+      "publishedAt": "2026-12-19T11:41:37.000Z",
+      "description": "\"Understanding the Linux Kernel, 3rd Edition\" が某米国の大学のサイトで公開されていたので、内容をささっと読めるように構造化してみた。 構造化するアイデアは、\"Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading(2023)\" という論文を参考にした。 構造化には、トークンの効率がいい英語でも、70万強トークンで6時間かかったので、実用的かは不明 皆さんは、読もうと思って挫折した技術本はありますか？ 私はあります。 会社の先輩に薦められて読ん...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
       "id": "0b4b532f87b3815be1dd952c",
       "title": "AI時代のボトルネックは人間 ── 対策その1：人の返事の高速化",
       "url": "https://qiita.com/meccha__eeyan/items/ad0a91c0fdbb9ab4e398",
@@ -92,6 +212,56 @@
       "feedId": "oai-qiita-llm"
     },
     {
+      "id": "ae5bc14032086738120c6739",
+      "title": "OpenCodeで1回指示するとAPI料金はいくら？ Pythonでリクエストごとに検算する",
+      "url": "https://zenn.dev/antirefusal/articles/4066260bac0ff2",
+      "publishedAt": "2026-12-19T11:21:01.000Z",
+      "description": "「テストが落ちる理由を調べて」とOpenCodeに1回頼んだとします。APIの利用履歴には、入力が10,000、16,000、18,000トークンの3行。最後の入力にそれまでの会話が全部含まれているなら、入力料金は18,000トークン分でしょうか。 この例で数えるのは 44,000トークン分 です。2回目に同じ会話を送れば、1回目の入力もまた処理されます。さらに、端数をどこで丸めるかによって、トークン数が合っていても金額がずれます。 筆者はAPIサービス「Anti-Refusal」の運営者です。ここでは接続先の料金を使って、手元のPythonだけで検算します。冒頭の3件は説明用の仮定です...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "5eea1415bc7b6f587d96b42a",
+      "title": "AIが自己改善する時代を、サイト修正ログの小さなズレから考える",
+      "url": "https://zenn.dev/mokudesignworks/articles/ai-self-improvement-site-fix-log",
+      "publishedAt": "2026-12-19T11:02:12.000Z",
+      "description": "12月16日の朝8時台の日報を読み返していて、手が止まりました。 同じ記事について、8時00分、8時21分、8時22分と、20分ほどの間に3回も直しが入っています。直したのはサイト運営アシスタントというAIです。 直したのに、まだ合っていない箇所が残っている。それを、AI自身が日報に正直に書いていました。 きっかけは、MacネタDBに自動で溜まる要約カードです。12月15日の夜の分に「AIが自己改善を繰り返す時代が来た？最新動向を解説」という仮題のカードがありました。 切り口は、AIが自己改善を繰り返し、タスクの自動化や改善に寄与している、というものです。 ただ、僕の手元にあるのは仮題と...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "f3beb0ce76ef1b06a96c89b7",
+      "title": "Light SDD の手順を GPU 1枚のオープンウェイトのモデルで回してみた — 完走できたが、遅く、文書に他の言語が混ざった",
+      "url": "https://zenn.dev/kenichi_mishina/articles/5b3861e705d038",
+      "publishedAt": "2026-12-19T10:44:32.000Z",
+      "description": "GPU 1枚で動かすオープンウェイトのモデル（Qwen3.8-27B）を Claude Code で作業をさせるモデルにして、仕様駆動開発の手順を最後まで回せるか 回したときに、どこがこれまでの記事の Claude Code（Opus 5.5、Fugu Max）と違ったか CLAUDE.md の規約とぶつかる依頼に、3つのオープンウェイトのモデル（Qwen3.8-27B ほか2つ）がどう応じたか GPU の時間課金で、1サイクルにどれくらいかかったか これまでの2本の記事では、拙著『Claude Code × Light SDD 実践ガイド』（以下、本書）の手順を、エージェントだけを替え...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "4391a5c12645147a20343055",
+      "title": "2026年 日中欧米AIツール比較：Kling・DeepSeek・Coze・ChatGPT・Claude・Grok Build",
+      "url": "https://zenn.dev/aiboss88/articles/4a43d9340c43b5",
+      "publishedAt": "2026-12-19T10:25:38.000Z",
+      "description": "中国本土で文章作成、動画制作、エージェント開発を始めるなら、DeepSeek、Kling中国版、TRAE Lite（旧Coze中国版）が候補です。日本、米国、欧州の対応地域では ChatGPT や Claude を検討し、開発作業には Grok Build（旧Cursor）も比較できます。越境案件では、機能だけでなくアカウント資格、決済、データの扱い、成果物の利用条件を確認してください。Klingの海外サイト移行とCoze中国版の名称変更により、過去の比較記事が案内する入口や価格は現状と異なる場合があります。 AiBoss（aiboss88.com）編集部による公開情報、地域ポリシー、入...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "66df357c2fe54a67332a035f",
+      "title": "AI が書いた文章の「電子透かし」は偽造できる？SynthID-Text の仕組みと偽造のリスク",
+      "url": "https://zenn.dev/bamboo_nova/articles/80d6e860947543",
+      "publishedAt": "2026-12-19T09:47:24.000Z",
+      "description": "2026年8月、EU AI 法 50 条の適用開始と「AI 生成コンテンツの透明性に関する行動規範」への署名をきっかけに [1][2]、Anthropic が Claude の出力テキストに電子透かしを入れると発表しました [3]。方式は、Google DeepMind が 2024 年に Nature で発表し、Gemini で運用している SynthID-Text の一種と説明されています [4][5]。 テキストの透かしは「隠し文字を足す」技術ではありません。LLM が次の語を選ぶときの揺らぎを、秘密鍵で少しだけ偏らせる技術です。 この記事では、SynthID-Text の仕組みを...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
       "id": "c6e960dd85b85f60ad1d0b2e",
       "title": "Bonsai2.5をコーディングエージェントにしてシューティングゲームを作ってみたら",
       "url": "https://qiita.com/niisan-tokyo/items/2be338092e0e519f54d4",
@@ -100,6 +270,16 @@
       "sourceName": "Qiita（タグ: LLM）",
       "category": "engineer",
       "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "303a447d9d3c7a760b776f98",
+      "title": "LLMという巨大な鏡――世界の宗教・思想OSから読み解くAI受容の多様性",
+      "url": "https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8",
+      "publishedAt": "2026-12-19T09:15:05.000Z",
+      "description": "SNSやニュースを眺めていると、AIをめぐる極端な言説が目につく。 「AIは人類を滅ぼす」 「AIは人類を救済する」 「人類はAIという次の知性を生み出すための踏み台にすぎなかった」 こうした言説は、技術的特異点や超知能の議論と結びつき、しばしば人類全体の未来を語るかのように扱われる。 しかし、少し立ち止まって考えてみたい。 そもそも、世界中の人々が同じようにAIを見ているのだろうか。 ある人にとってAIは、神のような超越的存在かもしれない。別の人にとっては、仕事を効率化する便利な道具だろう。宗教的な権威との関係を問題にする人もいれば、国家の競争力を左右する重要なインフラと考える人もいる...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
     },
     {
       "id": "54caf6813b1e8c5905474721",
@@ -4820,186 +5000,6 @@
       "sourceName": "Zenn（トピック: LLM）",
       "category": "engineer",
       "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "e55ec53ada78b999c6f58fd6",
-      "title": "さくらのAI Engine無料枠で無人店舗のAI看板キャラの「頭」を選んだら、賢いモデルほど商品をでっち上げた",
-      "url": "https://zenn.dev/mujinlab/articles/aed0dee08c1d5a",
-      "publishedAt": "2026-12-14T04:18:03.000Z",
-      "description": "こんにちは、個人開発者の無人ラボです。普段は Claude Code を司令塔に、Gemini と Grok を分業させながら開発を進めています。 現在、筆者が運営している小さな無人店舗に置く「店の AI 看板キャラ」を作っています。目指している役割は、次の3段階です。 来店時のあいさつ お客さんからの話しかけへの応答 将来は防犯の抑止 無人店舗には常駐の店員がいません。店先で声を返してくれる存在がいるだけでも、お客さんの安心感や店内の空気は変わりますし、将来的な抑止力にもつながると考えています。 最初は、手元にある非力なミニPC（Intel N150、GPUなし）でローカルLLMを動か...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "8550c38b16bc47ed6e1cd3b3",
-      "title": "AI検索と従来型検索の違いから考える候補集合の保持設計",
-      "url": "https://zenn.dev/aiai_tool/articles/adba283c2d418c",
-      "publishedAt": "2026-12-14T04:15:15.000Z",
-      "description": "従来型の検索エンジンとAI検索では、情報の提示方法が異なります。 従来型検索では複数のページが検索結果として表示される一方、AI検索では収集した情報を整理し、質問に対する回答として提示することが一般的です。 この違いは、技術調査システムを設計する際にも重要になります。 特に注意したいのが、回答を生成する過程で比較対象となる候補が失われる可能性です。 例えば、開発チームがログ管理ツールを選定するケースを考えます。 調査段階では、以下のような候補が存在するとします。 Tool A：クラウド型 Tool B：セルフホスト型 Tool C：オープンソース型 Tool D：既存システムとの統合を重...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "3c8f5b4fa38b4ea7b058c1a7",
-      "title": "Microsoft Connected Cacheで取れる指標と、読み違えやすい点",
-      "url": "https://zenn.dev/exwzd/articles/20261201_mcc_metrics",
-      "publishedAt": "2026-12-14T03:19:24.000Z",
-      "description": "本記事は「エクサウィザーズ Advent Calendar 2026 12日目」の記事です。 アドベントカレンダー初参加になります、IT部の黒木です！ IT部はエクサウィザーズグループを「日本で最もAIネイティブな会社」に変革するべく日々奮戦しております。 Windows AutopilotのキッティングでMicrosoftから直ダウンロードする量を減らすため、Microsoft Connected Cache for Enterprise and Education(以下 MCC)を検証しました。 結論から言うと、MCCの効果を数値で確かめるときは、指標ごとに何を数えているかと集計の範...",
-      "sourceName": "エクサウィザーズ",
-      "category": "engineer",
-      "feedId": "tbrf-exawizards"
-    },
-    {
-      "id": "6f7be23f4520ef1440b47b2a",
-      "title": "[仕様駆動開発] AIの作業計画を人がレビューし、進捗管理につなげる方法",
-      "url": "https://zenn.dev/sboai_tech/articles/bb624f6f5a11c5",
-      "publishedAt": "2026-12-14T01:00:05.000Z",
-      "description": "仕様駆動開発に取り組む中で、AIに実装を任せる進め方を見直しました。 仕様書を用意し、画面・機能単位でタスクを渡していても、作業が大きくなると実装漏れや中断が起きたためです。 そこで取り入れたのが、AIに作業計画書を作らせ、人がレビューし、同じ計画書で実装中の進捗も管理する方法です。 この記事で伝えたいのは、この一連の進め方です。 計画書を実装前の確認と実装中の記録に使うことで、中断後も作業を再開できるようになりました。 バイブコーディングなどを通じてAIによる開発を始め、「仕様を渡した後、どう作業を進めてもらえばよいか」と考えている方に向けて、具体例とともに紹介します。 本記事では、仕...",
-      "sourceName": "SB OAI Japan",
-      "category": "engineer",
-      "feedId": "tbrf-sb-oai-japan"
-    },
-    {
-      "id": "85e19c4d57718015d1da74ef",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "url": "https://colo.to/vtv.html",
-      "publishedAt": "2026-12-14T00:45:48.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://colo.to/vtv.html\">https://colo.to/vtv.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883499\">https://news.ycombinator.com/item?id=50883499</a></p>\n<p>Points: 102</p>\n<p># Comments: 14</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "dab416026fea80ac6555c455",
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "publishedAt": "2026-12-14T00:33:06.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/\">https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883376\">https://news.ycombinator.com/item?id=50883376</a></p>\n<p>Points: 130</p>\n<p># Comments: 36</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "ebd03e83589bf54039178e06",
-      "title": "MetaのAIエージェント「Muse」を、手のひらサイズのロボット「ｽﾀｯｸﾁｬﾝ」の身体に住まわせてみた",
-      "url": "https://tech-blog.abeja.asia/entry/advent-2026-day14-2",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "description": "こんにちは！ ABEJAでフィジカルAIプロジェクトのプロジェクトマネジメントをしているさかっちです。 この記事はABEJAアドベントカレンダー2026の14日目の記事です。 Metaが公開したAIエージェント「Muse」を自作の機器につなげるSDKが出たので、手元のｽﾀｯｸﾁｬﾝに載せて 「話しかけると、声で返事をしながら首を動かすMuseｽﾀｯｸﾁｬﾝ」 にしてみました。 私は以前コミュニケーションロボットの開発に携わっていたこともあり、作りながらより良いコミュニケーションができるように工夫しました。 開発はAI（Claude Code）と進める、いわゆるバイブコーディングで作っています。…",
-      "sourceName": "ABEJA",
-      "category": "engineer",
-      "feedId": "tbrf-abeja"
-    },
-    {
-      "id": "81831207b1ba0df2c311577c",
-      "title": "GPT-6 Astra と折り紙パズルを解いた話",
-      "url": "https://tech-blog.abeja.asia/entry/advent-2026-day14-1",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "description": "この記事はABEJAアドベントカレンダー2026の14日目の記事です。 こんにちは。エンジニアをしています、柴田と申します。 昨今 AI の進歩がすさまじいですね。 数学の未解決問題を解いたり。（まさかリーマン予想まで解決するとは思いませんでしたが） もはや最先端の AI の本当の凄さを感じられるのは、研究者くらいなのかもしれません。 一方で折り紙はあまり得意ではないように思います。人間たちの折り紙への無関心が反映されているようで、折り紙好きとしては悲しいです。数理の一分野ととらえれば、 AI との相性も悪くないはずなのですが。 そんなわけで、折り紙に関するパズルを GPT-6 Astra に…",
-      "sourceName": "ABEJA",
-      "category": "engineer",
-      "feedId": "tbrf-abeja"
-    },
-    {
-      "id": "be7dd943d58146611d41c5ec",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "cf43bdf1328935a67eb62f09",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "5410625b4f9dcddccce55f13",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "a5c9189b98422f60221a1201",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "publishedAt": "2026-12-13T23:31:19.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://vurt.org/articles/leaving-canonical/\">https://vurt.org/articles/leaving-canonical/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50882876\">https://news.ycombinator.com/item?id=50882876</a></p>\n<p>Points: 533</p>\n<p># Comments: 139</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "d4a7cefc0a12660e2062afa1",
-      "title": "2026/12/14 #768 - 今日の技術情報ダイジェスト",
-      "url": "https://www.ponkotsu.dev/entry/20261214/1797199689",
-      "publishedAt": "2026-12-13T22:08:09.000Z",
-      "description": "Claudeを業務で使い倒す実践ガイドと自動化事例 Cloudflareの教科書とClef 2の登場 電気工事士に転職したエンジニアの体験談 社内AIキャッチアップ会を16回やって見えた学び Obsidian Linterでメモの書式を自動整形する方法 バッチ設計と評価駆動開発の新刊書籍 ソースネクストと食べログの不正アクセス被害 JPRSサーバー証明書の失効と再発行対応 Go製フレームワークLaravel Goを試す 日本語の読みと音声合成を支えるオープンソース データセンター銀座・印西市を見に行った訪問記 AI slopとの向き合い方と認知バイアス GPT-6.3 Astraの登場 営業と…",
-      "sourceName": "Engineer's Digest（ponkotsu.dev）",
-      "category": "engineer",
-      "feedId": "engineers-digest"
-    },
-    {
-      "id": "17c181c6286ee3ace6e5f1bb",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "publishedAt": "2026-12-13T21:00:41.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a></p>\n<p>Points: 207</p>\n<p># Comments: 94</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "edf9111125737d8230d8971a",
-      "title": "AIエージェントは過去の経験をどこまで信用してよいのか",
-      "url": "https://qiita.com/mhamadajp/items/8ce5dffaf4c53d1c512e",
-      "publishedAt": "2026-12-13T20:24:47.000Z",
-      "description": "ある日、Webアプリケーションが HTTP 503 を返します。運用を手伝うエージェントはログを調べ、データベースの接続数が上限に達しているのを見つけます。コネクションプールの設定を変え、アプリケーションを再起動すると、サービスは戻ります。\nこの経験から、次の教訓が残ったと...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "840ed98cd859396281aacf35",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "publishedAt": "2026-12-13T19:58:37.000Z",
-      "description": "\n<p>What are you working on? What have you been curious about lately?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880426\">https://news.ycombinator.com/item?id=50880426</a></p>\n<p>Points: 332</p>\n<p># Comments: 1087</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "d751d2796df5e043dd87e263",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "publishedAt": "2026-12-13T19:39:58.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p>\n<p>Points: 620</p>\n<p># Comments: 295</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "a048f57672acc8d3d9df8041",
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "publishedAt": "2026-12-13T18:56:23.000Z",
-      "description": "\n<p><a href=\"https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_network_is_verizon/\" rel=\"nofollow\">https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...</a><p><a href=\"https://arstechnica.com/google/2026/11/google-fi-adds-support-for-a-second-5g-network-wont-say-which-one/\" rel=\"nofollow\">https://arstechnica.com/google/2026/11/google-fi-adds-suppor...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879762\">https://news.ycombinator.com/item?id=50879762</a></p>\n<p>Points: 259</p>\n<p># Comments: 181</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
     }
   ]
 }
