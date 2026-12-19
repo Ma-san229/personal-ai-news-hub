@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-20",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "AI Gatewayのセキュリティ評価：LiteLLM Proxyの脆弱性に学ぶLLMプロキシの認可設計と鍵管理",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/savor-speedup-dotage/items/37fe0d1f7aeff83e52a3",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Mitnc – MIT for everyone except Anthropic license",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://github.com/the-shop/mitnc",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "2026年12月17〜18日のAI最新アップデート: GPT-Live-1.2、Gemini Helium、Claude Conjectures、オープンウェイト2モデル",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/ryuhat/items/5197e1a5acffaa12df57",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://twitter.com/mark_k/status/2134189805395120497",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+              "source_date": "2026-12-19"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
