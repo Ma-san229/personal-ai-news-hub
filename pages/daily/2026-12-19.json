@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "従量課金で国内処理できるLLMはBedrockだけだった。54モデルに「1+1=」を実行した記録",
+          "headline": "ローカルLLM選びで迷子にならないために。llmfitで「自分のPCで何が動くか」を先に測ってみました",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/SatoshiGachiFujimoto/items/aba70f533f81a3ebf08f",
+              "source_url": "https://qiita.com/nebourocket/items/67e064555cc01ae398a5",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "【12/19速報】Antigravityに新モデル「Gemini Helium」登場！出力トークン40%減の新主力と元素4モデル＋Orchestrator使い分け完全ガイド",
+          "headline": "PDFもWordもExcelも、まずMarkdownに。MicrosoftのMarkItDownを実際に触って、RAGの入口としてどこまで使えるか確かめた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/Pulsar-K/items/52cc42d71d2f4fbe796e",
+              "source_url": "https://qiita.com/nebourocket/items/4546176ed4919970e7c2",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "M 7.1 – East of Hokkaido, Japan",
+          "headline": "Expanding our safeguards on AI research",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+              "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "headline": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+              "source_url": "https://weirdware.io/aurora/cyberpunk-performance.html",
               "source_date": "2026-12-19"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "headline": "LLMを包むPython設計の技術書4選",
           "facts": [
             {
-              "text": "Google AI Blog が公開",
-              "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/komatsu_ops/articles/20261219_book_ref",
               "source_date": "2026-12-19"
             }
           ],
