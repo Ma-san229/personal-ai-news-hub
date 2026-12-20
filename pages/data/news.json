@@ -1,6 +1,106 @@
 {
-  "updatedAt": "2026-12-20T17:24:49.682Z",
+  "updatedAt": "2026-12-20T21:37:32.953Z",
   "articles": [
+    {
+      "id": "947034c1238d3ded716d7a30",
+      "title": "ChatGPTのライブ映像と画面共有がGPT-Live-1.2に：対象プラン・始め方・苦手なことを整理",
+      "url": "https://qiita.com/quotidia/items/a13586801ea6a2eb8fe0",
+      "publishedAt": "2026-12-20T21:01:17.000Z",
+      "description": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\nOpenAIは2026年12月18日(金) (米国時間)、見る・聞く・話すを同時に処理するモデル「GPT-Live-1.2」を発表し、ChatGPTのライブ映像と画面共有をこのモデルに切り替え...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "57c68171528a049527fe64ea",
+      "title": "KVキャッシュとは？LLMの推論が速くなる仕組みをやさしく解説",
+      "url": "https://zenn.dev/yoshinn/articles/kv_cache_llm",
+      "publishedAt": "2026-12-20T20:41:12.000Z",
+      "description": "ChatGPTのようなLLMは、文章を一気に全部作るのではなく、1トークンずつ順番に生成します。 このとき、裏側で効いている重要な高速化テクニックが KVキャッシュ（KV Cache） です。 この記事では、初めてKVキャッシュを見る人向けに、 なぜ必要なのか 何を保存しているのか どれくらい速くなるのか を、できるだけ直感的に解説します。 LLMの生成は、基本的に次の繰り返しです。 これまでの文章を入力する 次のトークンを1つ予測する そのトークンを文章の末尾に追加する もう一度1に戻る たとえば「私は猫が」で始めると、 1回目: 「私は猫が」 → 「好き」 2回目: 「私は猫が好き」...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "5941583564ba95bfd3fb0b11",
+      "title": "万能な推論エフォートは存在しない：6大公開ベンチマーク横断の Reasoning Effort 経済学",
+      "url": "https://qiita.com/folkbench/items/17d2c3d321ba41a59fa3",
+      "publishedAt": "2026-12-20T19:24:41.000Z",
+      "description": "本記事は Folkbench Research 公式日本語版論文の全文転載です。原文: https://folkbench.com/ja/research/qiita/reasoning-effort-by-workload\n\nUT Austin 220 回統制実験、Slo...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "37f8633761fdf6d021d153e7",
+      "title": "LLM に渡す前に HTML を Markdown へ：トークンを実測 62〜93% 削減し、PDF 帳票の生成・解析までつなぐ",
+      "url": "https://zenn.dev/crawlslim_dev/articles/0effdfa0bb7497",
+      "publishedAt": "2026-12-20T19:09:45.000Z",
+      "description": "RAG や LLM エージェントに Web ページを読ませるとき、入力トークンの多くは本文ではなく HTML のノイズです。<script>、インライン SVG、ナビゲーション、Cookie バナー、フッター、深くネストしたレイアウト用 <div>。これらもすべてトークン化されて課金対象になります。 この記事では、次の 3 つをひとつのパイプラインとして整理します。 URL → クリーンな Markdown（LLM / RAG への入力用） PDF → Markdown / JSON（受け取った請求書・仕様書の解析用） HTML / Markdown / URL → PDF（請求書・レポ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "5471331d9c4fafaf38525f74",
+      "title": "full-duplex-speech-to-speechのリリースが多すぎる",
+      "url": "https://qiita.com/Ayutaso_/items/a1d6430e4e17959e4f8d",
+      "publishedAt": "2026-12-20T19:02:33.000Z",
+      "description": "この記事は生成AIアドベントカレンダー2026 の10日目の記事です。 担当日は12/10だったのですが、盛大に遅刻して12/21に書いています。すみません。\nFull-Duplex Speech-to-Speech モデルについて書きます。Full-Duplex Spee...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "d8b4469e497228e16b7de5e6",
+      "title": "HXBotで始める自律型マルチエージェント開発入門：5分セットアップからチーム編成・ChatGPT MCP連携まで",
+      "url": "https://zenn.dev/hxbot_mercywang/articles/07d6f785c48e46",
+      "publishedAt": "2026-12-20T18:45:50.000Z",
+      "description": "「AIに調査から資料作成まで任せたいけれど、1つのチャット欄で延々とプロンプトを打ち直すのは限界がある」——そんな開発者・研究者向けに、自分の Mac や Windows PC 上で複数の AI エージェントをチーム運用できる HXBot（Research Edition）の具体的な始め方と活用パターンをまとめました。 アカウント作成：ポータル（ ）からメールアドレスで登録します（パスワードは英字・数字・記号を含む 8〜32 文字）。※SMS認証は現在中国本土番号向けのため、日本など海外からの初回利用は bot@hxallai.com へ連絡すると案内を受けられます。 デスクトップアプリ...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "4ce5bddd1be80d6902e3c96c",
+      "title": "ローカル完結型マルチエージェントの設計パターン：クラッシュ耐性キュー・シークレット隔離・GUI排他制御の実装メモ",
+      "url": "https://qiita.com/hxbot-mercywang/items/11822d36703e7073921a",
+      "publishedAt": "2026-12-20T18:41:06.000Z",
+      "description": "はじめに\n単一のチャットウィンドウで長時間の調査・コード生成・ドキュメント編集を行うと、コンテキストの肥大化やプロセス中断による状態喪失が頻繁に発生します。近年、ローカル環境（macOS / Windows）をサーバーとして複数の専門エージェントを協調させる「ローカルファ...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "f5ecb07ded87ffb7adbf0288",
+      "title": "JibunDev の全体像 ―― AI に「指示」ではなく「憲法」を渡す",
+      "url": "https://zenn.dev/kisaburo_y/articles/jibundev-overview",
+      "publishedAt": "2026-12-20T18:37:57.000Z",
+      "description": "JibunDev は、あなたの相棒です。暮らしの「段差」を減らします。 困りごとを Claude Code に話して、自分の道具を自分で作っていく環境です。2026 年 12 月に公開しました。 これまで、部品ごとの話をいくつか記事にしてきました。この記事は、その全体の地図です。できないことも書きます。 AI に頼めば、プログラムは手に入ります。でも、多くは「一般的に正しい」もので、あなたの仕事のやり方に合ったものではありません。言わなかった前提は、世間の平均で埋められるからです。 前提を毎回書くのは面倒です。そこで、考え方・規則・過去の判断をファイルにして、AI に最初に読ませます。J...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "99f1a62b562e376381870afe",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://github.com/deepseek-ai/3fs\">https://github.com/deepseek-ai/3fs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979897\">https://news.ycombinator.com/item?id=50979897</a></p>\n<p>Points: 176</p>\n<p># Comments: 40</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "eb435c69242a06a70adcb9a6",
+      "title": "SGLang の KV キャッシュの大きさはどう決まるか",
+      "url": "https://zenn.dev/tosshi/articles/50a4d925b18465",
+      "publishedAt": "2026-12-20T17:50:42.000Z",
+      "description": "ワイの脳のメモリは 28 MiB だにゃ、にゃ(28)ーーーん！ prefill と decode を別々の GPU に分ける PD 分離を決まった台数だけで動かすなら、GPU メモリの割り振りは一度手で決めて固定すれば済みます。ところが実際には、PD 分離と統合の両方を動かし、TP=4 と TP=8 を使い分け、台数も増やしたり減らしたりします。構成が変わるたびに必要なメモリも変わるので、構成ごとに固定の値を作り込むより、SGLang 自身の計算に任せたほうが筋が良いはずです。 そう考えて SGLang に任せ、さらに起動後の実測で大きさを決め直す任意の機能も有効にしたところ、その計算...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
     {
       "id": "81cbe5e894f8b3c22f5d7054",
       "title": "Meta-Harness によるパズルステージ生成",
@@ -12,6 +112,16 @@
       "feedId": "oai-qiita-llm"
     },
     {
+      "id": "38fe17c9ec9c9e82db2ad82b",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "publishedAt": "2026-12-20T16:57:50.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html\">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978800\">https://news.ycombinator.com/item?id=50978800</a></p>\n<p>Points: 138</p>\n<p># Comments: 54</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
       "id": "7bd2cee11a39f7122128d6f6",
       "title": "構造化出力するとAIの安全防御が落ちる？ 14モデル検証で見えた「0.2ミリ秒の決定論的ゲートウェイ」と「384トークンの罠」",
       "url": "https://qiita.com/TOAI/items/13cb4ba81de7a20ccad2",
@@ -20,6 +130,16 @@
       "sourceName": "Qiita（タグ: LLM）",
       "category": "engineer",
       "feedId": "oai-qiita-llm"
+    },
+    {
+      "id": "b214ddde3253864e401cca5a",
+      "title": "LLMにピクセルアートをコードで描かせる設計 ── 笑顔は4画素、色違いは132画素",
+      "url": "https://zenn.dev/volcane/articles/52e5ab8a69902f",
+      "publishedAt": "2026-12-20T15:51:40.000Z",
+      "description": "冒頭は生成AIによるイメージです。本文の画像はStudioの実画面です。 AIにドット絵を頼むとき、難しいのは「かわいいスライム」という注文より、「さっきのスライムの目と輪郭はそのまま、口だけ変えて」 という注文かもしれません。 画像生成AIがドット絵らしい絵を描けても、見かけ上の1ドットの幅が揃っているか、修正前と同じ座標に同じ色が残っているかは別々に確かめる必要があります。 そこで、LLMに絵をコードで書いてもらうフレームワーク VOLC Pixel Code を作りました。最初の造形はLLMに任せて、人はローカルのStudioで表情や色を仕上げます。 この分担にすると、人が見て「ち...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
     },
     {
       "id": "29a43417c93e670fca798d62",
@@ -42,6 +162,96 @@
       "feedId": "oai-qiita-llm"
     },
     {
+      "id": "69472541b2f070bd6d3ee494",
+      "title": "/goal入門：完了条件は「会話で証明できる形」で書く",
+      "url": "https://zenn.dev/miyan/articles/claude-code-goal-completion-loop",
+      "publishedAt": "2026-12-20T15:09:55.000Z",
+      "description": "Claude Code に大きな仕事を頼むと、「途中までやって『完了しました』と止まる」「様子を見て『続けて』と打ち続ける」という場面に当たります。/goal は、この「終わりの判定」を仕組み化するコマンドです。完了条件を1つ渡すと、Claude は条件を満たすまで自分でターンを重ね、各ターンの終わりに、作業しているモデルとは別の小型モデル（以下、評価モデル）が「条件を満たしたか」を判定します。未達なら理由つきで次のターンが始まり、達成か不可能と判定されるまで終わりません。 この機能自体は12月の新機能ではありません。ただ、2026年12月上旬に SNS（Advent of Claude...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "fdee3fd67833330c2b255a18",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "publishedAt": "2026-12-20T15:06:01.000Z",
+      "description": "\n<p>- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https://news.ycombinator.com/item?id=46297348\">https://news.ycombinator.com/item?id=46297348</a><p>2025: <a href=\"https://news.ycombinator.com/item?id=42490343\">https://news.ycombinator.com/item?id=42490343</a><p>2024: <a href=\"https://news.ycombinator.com/item?id=38777115\">https://news.ycombinator.com/item?id=38777115</a><p>2023: <a href=\"https://news.ycombinator.com/item?id=34125628\">https://news.ycombinator.com/item?id=34125628</a><p>2022: <a href=\"https://news.ycombinator.com/item?id=29746236\">https://news.ycombinator.com/item?id=29746236</a><p>2021: <a href=\"https://news.ycombinator.com/item?id=25594068\">https://news.ycombinator.com/item?id=25594068</a><p>2020: <a href=\"https://news.ycombinator.com/item?id=21802596\">https://news.ycombinator.com/item?id=21802596</a><p>2019: <a href=\"https://news.ycombinator.com/item?id=18753859\">https://news.ycombinator.com/item?id=18753859</a><p>2018: <a href=\"https://news.ycombinator.com/item?id=16007988\">https://news.ycombinator.com/item?id=16007988</a><p>2017: none?<p>2016: <a href=\"https://news.ycombinator.com/item?id=10809767\">https://news.ycombinator.com/item?id=10809767</a><p>2015: <a href=\"https://news.ycombinator.com/item?id=8822723\">https://news.ycombinator.com/item?id=8822723</a><p>2014: <a href=\"https://news.ycombinator.com/item?id=6994370\">https://news.ycombinator.com/item?id=6994370</a><p>2013: none?<p>2012: <a href=\"https://news.ycombinator.com/item?id=3395201\">https://news.ycombinator.com/item?id=3395201</a><p>2011: <a href=\"https://news.ycombinator.com/item?id=1970023\">https://news.ycombinator.com/item?id=1970023</a><p>2010: <a href=\"https://news.ycombinator.com/item?id=1025681\">https://news.ycombinator.com/item?id=1025681</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977627\">https://news.ycombinator.com/item?id=50977627</a></p>\n<p>Points: 213</p>\n<p># Comments: 481</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "7f18090ae87acf344da27053",
+      "title": "Muse Glimmer 1.5 を16GBのGPUで動かして、Claudeと同じ採点にかけた",
+      "url": "https://zenn.dev/cruizlab/articles/2e873e69a67bee",
+      "publishedAt": "2026-12-20T14:50:29.000Z",
+      "description": "Meta が12月18日に出した Muse Glimmer 1.5（30B）を、VRAM 16GB のゲーム用 GPU で動かした。やらせたのは、小学校のお便りなどの画像から行事を拾う仕事。同じお便りを Claude とほかのローカルのモデルにも読ませて、同じ採点で比べた。 行事の見落としは、3回で123件中1件。測ったローカルのモデルの中で一番少なかった。でも、間違いが1つも無かったお便りの割合は68%で、ふだん使っている Sonnet 5.5 の92%とは差がある。 それと、この比較は一度やり直している。最初は小さな Gemma 4 12B が、見落としの数で Opus 4.5 に圧...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "d4e4d7da9d7615354186eed0",
+      "title": "Claude Code・Codex・Gemini 利用者向け：LLM API の料金比較と OSS 4層検証の実践ガイド",
+      "url": "https://zenn.dev/xiuai/articles/7b1aaad84b58e3",
+      "publishedAt": "2026-12-20T14:47:31.000Z",
+      "description": "Claude Code や Codex、Gemini CLI などのコーディング Agent を日常的に回すようになると、API 運用で必ずぶつかる課題が 2 つあります。 同一モデル・同一トークン量で比較しにくい：公式直結とマルチモデル対応ゲートウェイでは、入力・出力・キャッシュ読み取り単価やプラットフォーム手数料、対応プロトコル（Anthropic /v1/messages・OpenAI /v1/responses・Google Gemini /v1beta）の条件がバラバラで、月額の着地が見えにくい。 外部エンドポイントへ切り替えたあとの挙動確認が曖昧になりがち：モデルに「あなたは...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "5665cf93ed4088dae36ec055",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "publishedAt": "2026-12-20T14:40:15.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://github.com/hitxueliang/cancel-without-pain\">https://github.com/hitxueliang/cancel-without-pain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977377\">https://news.ycombinator.com/item?id=50977377</a></p>\n<p>Points: 119</p>\n<p># Comments: 11</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "89737bb337b12ece85595b04",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "publishedAt": "2026-12-20T14:12:38.000Z",
+      "description": "\n<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977135\">https://news.ycombinator.com/item?id=50977135</a></p>\n<p>Points: 130</p>\n<p># Comments: 257</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "ed123b95d6732b92d509b63c",
+      "title": "自律レッドチームAIエージェント「Decepticon」のRoEスコープエンジンをコードレベルで検証した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-081-decepticon-roe-fail-closed-check",
+      "publishedAt": "2026-12-20T13:36:38.000Z",
+      "description": "本記事は、GitHub Trendingで急伸していた自律レッドチームAIエージェント BitterSecurity/Decepticon(Apache-2.0)を扱う。 Decepticonは、Kali Linuxサンドボックス内で偵察からC2(コマンド&コントロール)までの攻撃チェーンを16種の専門エージェントで自律実行するツールで、READMEには次の免責事項が明記されている。 Do not use this project on any system or network without explicit written authorization from the system...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "564ba92d3e0d03dba7dda416",
+      "title": "【AIの仕組みと未来の着地点③】学習とは、数千億個の「つまみ」を少しずつ回すこと",
+      "url": "https://zenn.dev/fx_hamrat/articles/5901f610ed4872",
+      "publishedAt": "2026-12-20T13:21:48.000Z",
+      "description": "MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 前回、AIは次の言葉を当てる練習をくり返して、文章を書けるようになったと書きました。今回は、その練習、つまり「学習」で、AIの中で何が変わっているのかを見ます。 この回のポイント AIの中には、数千億個ほどの数字（重み）があります。学習とは、次の言葉を当て損ねるたびに、その数字をほんの少しずつ直していく作業です。人が1つずつ教えているわけではありません。 この回に出てくる言葉 重み（パラメーター）：AIの中にある、たくさんの調整用の...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "b83d3fa8447969d58d091a16",
+      "title": "AI の回答に「結局どうすれば？」が残る。結論と次の行動を先に返すスキルを作った",
+      "url": "https://zenn.dev/53able/articles/3f0b5c784f229c",
+      "publishedAt": "2026-12-20T13:17:50.000Z",
+      "description": "この記事は、Claude Code と Codex 用のスキル answer-first の紹介です。機能は6つです。 障害の原因。転職の判断。どの案に投資するか。 こういう相談を AI にすると、論点が長々と並びます。読み終えても、何から手をつければいいのかがわかりません。 これを直すスキルを作りました。answer-first です。Claude Code と Codex で使えます。 相談すると、先に結論と次の行動を答えてくれます。 この記事は、そのスキルが何をするかの説明です。機能は6つあります。 スキルは、次のリポジトリで公開しています。 考える手順は、Charles Conn...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
+    },
+    {
       "id": "882e4cfb72ee3317914f6ec6",
       "title": "生成AIによる住宅モデルの作成の試み",
       "url": "https://zenn.dev/exwzd/articles/20261220_bim_generation",
@@ -60,6 +270,16 @@
       "sourceName": "Hacker News（100pt以上）",
       "category": "engineer",
       "feedId": "oai-hn-100"
+    },
+    {
+      "id": "ed32c1667435529b91756583",
+      "title": "AttentionとTransformerの理論と実装：因果マスク付きSelf-Attention",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-08",
+      "publishedAt": "2026-12-20T12:28:52.000Z",
+      "description": "LogicKitの第8回です。前回はPyTorchで多層ニューラルネットワークを実装しました。今回は大規模言語モデルの基礎となるTransformerを理解するため、Scaled Dot-Product AttentionをPyTorchの基本演算から実装します。 実装：learning/attention.py 自然言語では、ある語の役割が前後の語によって変化します。各トークンを独立に処理するだけでは文脈依存の関係を十分に表現できません。 Attentionは、系列中の要素が他の要素の情報を重み付きで取り込む計算です。あるトークンを表すベクトルから、関連するトークンの情報を集約した新し...",
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm"
     },
     {
       "id": "bdfda7e99f5b1efbfdac8c2e",
@@ -830,6 +1050,16 @@
       "sourceName": "Zenn（トピック: LLM）",
       "category": "engineer",
       "feedId": "oai-zenn-llm"
+    },
+    {
+      "id": "2b22f3eb30e3d4c8a68e3218",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "publishedAt": "2026-12-19T14:15:53.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://www.youtube.com/watch?v=t78lDbjub_c\">https://www.youtube.com/watch?v=t78lDbjub_c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965179\">https://news.ycombinator.com/item?id=50965179</a></p>\n<p>Points: 105</p>\n<p># Comments: 12</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
     },
     {
       "id": "652ec890b5badd90d8cf6bc4",
@@ -1797,6 +2027,16 @@
       "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
       "publishedAt": "2026-12-18T14:57:47.000Z",
       "description": "\n<p>Article URL: <a href=\"https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952346\">https://news.ycombinator.com/item?id=50952346</a></p>\n<p>Points: 131</p>\n<p># Comments: 34</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
+    },
+    {
+      "id": "a618081ed92c5b7c498419d8",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "publishedAt": "2026-12-18T14:51:24.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\">https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952276\">https://news.ycombinator.com/item?id=50952276</a></p>\n<p>Points: 221</p>\n<p># Comments: 22</p>\n",
       "sourceName": "Hacker News（100pt以上）",
       "category": "engineer",
       "feedId": "oai-hn-100"
@@ -2770,6 +3010,16 @@
       "sourceName": "Google AI Blog",
       "category": "engineer",
       "feedId": "oai-google-ai"
+    },
+    {
+      "id": "bc58681e9d19bb4dc5d33455",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "publishedAt": "2026-12-17T15:51:17.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://windigoproductions.itch.io/rome-rise-and-fall\">https://windigoproductions.itch.io/rome-rise-and-fall</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50937697\">https://news.ycombinator.com/item?id=50937697</a></p>\n<p>Points: 159</p>\n<p># Comments: 51</p>\n",
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100"
     },
     {
       "id": "fffab87673621b44bfa44713",
@@ -4750,256 +5000,6 @@
       "sourceName": "OpenAI News",
       "category": "engineer",
       "feedId": "oai-openai"
-    },
-    {
-      "id": "4e15380ee7ce05b52ce0f9e5",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "sourceName": "OpenAI News",
-      "category": "engineer",
-      "feedId": "oai-openai"
-    },
-    {
-      "id": "472a13cd5b8ace52619ddef5",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "sourceName": "Google AI Blog",
-      "category": "engineer",
-      "feedId": "oai-google-ai"
-    },
-    {
-      "id": "ec8e6281d6da34e4c8115f5d",
-      "title": "Ollama の Llama 3.2 3B が同じトゲで69回連続で死んだ ― AIエージェントが同じ失敗を繰り返すときの見方",
-      "url": "https://zenn.dev/shacikku3/articles/local-ai-3b-died-69-times-same-spike",
-      "publishedAt": "2026-12-15T17:47:43.000Z",
-      "description": "自作のアクションゲームを、自宅PCのローカルAI（Ollama で動かす Llama 3.2 3B）に遊ばせました。AIは同じトゲの前で 69回連続で死に、「右へ40マス進む」と言いながら「左へ7マス」と手順を出しました。この記事は、ライブ配信で実際に起きたことの記録です。 AIに何をさせたか（人は操作していません） 実際に起きた2つの出来事（数字つき） AIに仕事を任せるとき、同じ失敗の繰り返しに早く気づくための見方 先に断っておくと、これは配信での観察です。「Llama 3.2 3B は使えない」と言いたい記事ではありません。なぜそうなったか、理由は分かっていません。 遊ばせたのは、...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "d479c9a88cf521215d7ca156",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\">See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "sourceName": "Google AI Blog",
-      "category": "engineer",
-      "feedId": "oai-google-ai"
-    },
-    {
-      "id": "f39a9c171755042202673982",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "publishedAt": "2026-12-15T17:26:23.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://github.com/rfgplk/fibmalloc\">https://github.com/rfgplk/fibmalloc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50907779\">https://news.ycombinator.com/item?id=50907779</a></p>\n<p>Points: 171</p>\n<p># Comments: 50</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "0103ca728980186e04c4ea18",
-      "title": "Orca Botsのコンテキスト肥大化への自前対策 #2 毎回読み込むユーザー設定を減らす",
-      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context-2",
-      "publishedAt": "2026-12-15T16:39:39.000Z",
-      "description": "前回の記事ではOrca BotsのHome Chatが膨らみ続ける問題を調べ、コンテキスト量を監視するhookを自前で足しました。その後も対策は続いています。 この記事はシリーズの2本目です。Orca Botsの仕組みは「Orca Botsをざっくり紹介」で、最初の対策は「Orca Botsのコンテキスト肥大化への自前対策」で説明しています。 この記事ではまず、前回の記事で入れた対策に残っていた問題への修正を3つ書きます。そのあと、今回新しく入れた対策として、Botの会話に毎回読み込むユーザー設定そのものを減らした話と定期実行の整理を書きます。 前回の記事で入れた対策に、考慮が漏れていた...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "2e2535ae3c5e38df0c4e9ba6",
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "publishedAt": "2026-12-15T16:32:53.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://docs.fly.io/sprites/sprites-2/overview\">https://docs.fly.io/sprites/sprites-2/overview</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906969\">https://news.ycombinator.com/item?id=50906969</a></p>\n<p>Points: 141</p>\n<p># Comments: 88</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "f3745232613f149d52846034",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "publishedAt": "2026-12-15T16:19:24.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://jo3-l.dev/posts/chonky-sdk/\">https://jo3-l.dev/posts/chonky-sdk/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906767\">https://news.ycombinator.com/item?id=50906767</a></p>\n<p>Points: 210</p>\n<p># Comments: 115</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "924706e51d050e7819a9be02",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "publishedAt": "2026-12-15T16:03:32.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://github.com/lostfnm/hotd0g\">https://github.com/lostfnm/hotd0g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906571\">https://news.ycombinator.com/item?id=50906571</a></p>\n<p>Points: 2122</p>\n<p># Comments: 1067</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "e1430ad15c8a9c939c943a2f",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "description": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "sourceName": "GitHub Blog",
-      "category": "engineer",
-      "feedId": "oai-github-blog"
-    },
-    {
-      "id": "b0322f4778df8572a9539599",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "description": "",
-      "sourceName": "Hugging Face Blog",
-      "category": "engineer",
-      "feedId": "oai-huggingface"
-    },
-    {
-      "id": "aa7f32cd1dfc7f22d70b84f9",
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "publishedAt": "2026-12-15T15:31:05.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://github.com/tenderlove/zruby\">https://github.com/tenderlove/zruby</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906148\">https://news.ycombinator.com/item?id=50906148</a></p>\n<p>Points: 251</p>\n<p># Comments: 41</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "186f727486d615ea38333a13",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "publishedAt": "2026-12-15T15:21:50.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://github.com/cleett/amda\">https://github.com/cleett/amda</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906026\">https://news.ycombinator.com/item?id=50906026</a></p>\n<p>Points: 165</p>\n<p># Comments: 42</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "a83e276b86e03943633c2af1",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "publishedAt": "2026-12-15T15:13:08.000Z",
-      "description": "",
-      "sourceName": "Hugging Face Blog",
-      "category": "engineer",
-      "feedId": "oai-huggingface"
-    },
-    {
-      "id": "01d3261e1aeab97f6be40338",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "publishedAt": "2026-12-15T15:10:39.000Z",
-      "description": "\n<p>When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<p>No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way...<p>So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum.<p>Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn't. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go.<p>And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what's actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can't be Multi-AZ, which launched the same day. WTF!?<p>So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it's not usable until TWO FUCKING MINUTES after I make the API call.<p>Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.<p>What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.<p>When I'm not using it, it should cost nothing. When I'm using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that's still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification.<p>We're in the cloud for cryin' out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic.<p>Surprisingly, this primitive I wanted didn't exist. So I built it.<p>I'm calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM.<p>Here's how it works...<p>I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking.\nSun Micro used to say \"The network is the computer\" (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern).<p>To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right.<p>When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn't welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that's yet again another story for another day.<p>Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage.<p>Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and /dev/kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM.<p>I got 99 problems, but the E ain't one. Now my only problem is agents sliding into my DMs.<p>Take one for a spin at <a href=\"https://dedaluslabs.ai\">https://dedaluslabs.ai</a>. Docs at <a href=\"https://docs.dedaluslabs.ai\">https://docs.dedaluslabs.ai</a>.<p>Let me know what you think!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905886\">https://news.ycombinator.com/item?id=50905886</a></p>\n<p>Points: 122</p>\n<p># Comments: 54</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "63e54b719660674225adeef5",
-      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
-      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
-      "publishedAt": "2026-12-15T15:00:08.000Z",
-      "description": "こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考えていました。 関連する調査を見ると、こうした違和感は、私だけのものでもなさそうでした。BCGの「AI at Work 2026」では、日常的なAI利用者の3分の2超が仕事への満足度の向上を報告...",
-      "sourceName": "松尾研究所",
-      "category": "engineer",
-      "feedId": "tbrf-matsuo-lab"
-    },
-    {
-      "id": "3681d10be0013ba113feb00d",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "sourceName": "Google AI Blog",
-      "category": "engineer",
-      "feedId": "oai-google-ai"
-    },
-    {
-      "id": "c5aed2515ead2fc7092c451c",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "sourceName": "Google AI Blog",
-      "category": "engineer",
-      "feedId": "oai-google-ai"
-    },
-    {
-      "id": "135d6e307c7900917dde5966",
-      "title": "vLLM の Guided Choice / Regex 制約付き生成をクラウド GPU で大量分類バッチに使う実践ガイド",
-      "url": "https://qiita.com/cloudgpuapp/items/ff28e1b019c450d18484",
-      "publishedAt": "2026-12-15T13:43:45.000Z",
-      "description": "開示：本記事は CloudGPU チームによって執筆されています。記載の vLLM 設定と分類スクリプトは、CUDA 対応の一般的な Linux GPU インスタンスで利用できます。\n問い合わせチケットの自動振り分け、レビューの感情分類、社内ログのカテゴリ付与などを LLM...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "e124fd834334ad71c7a2df89",
-      "title": "API 中継先の DeepSeek V4.1 Flash 1214 を確認する方法",
-      "url": "https://qiita.com/folkbench/items/d6c281076815ac22ec5f",
-      "publishedAt": "2026-12-15T13:15:02.000Z",
-      "description": "本記事は Folkbench 公式ブログの日本語版全文転載です。原文: https://folkbench.com/ja/blog/deepseek-v4-1-flash-1214-relay-version\n\nログに deepseek-v4-flash と deepsee...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "32245a913637c4dffd726ea4",
-      "title": "LoRA マージ済みモデルを FP8 量子化して vLLM でクラウド GPU 配信する手順と VRAM 削減メモ",
-      "url": "https://qiita.com/cloudgpuapp/items/99920a8c7f2cda8b5b36",
-      "publishedAt": "2026-12-15T11:43:43.000Z",
-      "description": "開示：本記事は CloudGPU チームによって執筆されています。記載のマージ・量子化スクリプトと vLLM 配信設定は、CUDA 対応の一般的な Linux GPU インスタンスで利用できます。\n業務データで学習した LoRA アダプタを本番配信するとき、単一ドメイン向け...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "3acaee064f26dab6de7eccb8",
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "publishedAt": "2026-12-15T11:35:41.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://jonathannen.com/principles-of-loop-engineering/\">https://jonathannen.com/principles-of-loop-engineering/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50903585\">https://news.ycombinator.com/item?id=50903585</a></p>\n<p>Points: 140</p>\n<p># Comments: 75</p>\n",
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100"
-    },
-    {
-      "id": "f8b91a5a5665e0d84ecf865a",
-      "title": "DeepSeek-V4.1-Flash-1214をGB300 1台で動かした",
-      "url": "https://qiita.com/TT-Resolver/items/ba1496952d49891d61c0",
-      "publishedAt": "2026-12-15T11:35:02.000Z",
-      "description": "763Bのオープンウェイトを、ローカルLLMとして検証する\nDeepSeek-V4.1-Flash の新しいチェックポイント\n「1214」が公開された。\n総パラメータ763B、重みは約510GB。\n普通のマシンでは置く場所すらない規模だが、\nGB300 1台（HBM約25...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm"
-    },
-    {
-      "id": "27e7e1797689856a65f6c648",
-      "title": "すべてAI任せにしない仕組みの作り方",
-      "url": "https://zenn.dev/610birth/articles/e5202c02b52f46",
-      "publishedAt": "2026-12-15T11:20:05.000Z",
-      "description": "「承認済み」なのに、公開されない。 当時の実装メモには、自作の投稿ツールで、承認したのに公開されなかった投稿が5件あったと記録しています。 エラーの表示はなく、「承認済み」という表示だけでは、なぜ公開されないのか分かりませんでした。 毎週、翌週のSNS投稿をゼロから考える手間を減らしたく、私は自作の投稿ツールを使っています。 AIに任せたかったのは下書きづくりで、「これを外に出していいか」まで任せたかったわけではありません。 でも、公開を人の承認に任せるだけでは足りませんでした。 何を承認したのか、なぜまだ公開されていないのかも、人が分かるようにする必要がありました。 私が使っているのは...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
-    },
-    {
-      "id": "0e3273d172ffc4ba51b5a8a7",
-      "title": "ローカルLLMを使っていたら、PCが勝手に落ちるようになった件",
-      "url": "https://zenn.dev/610birth/articles/46883f7aa2a1a4",
-      "publishedAt": "2026-12-15T11:10:05.000Z",
-      "description": "ローカルLLMは、一度動いたからといって、毎日の開発で使えるとは限りませんでした。 画像生成ツールで使うモデルをあれこれ切り替えていたら、突然Windowsが落ちるようになったんです。 最初は「どのモデルならメモリに載るか」ばかり気にしていました。 でも本当に困ったのは、落ちたあとに「何が原因だったのか」を絞れなかったことでした。 CPUが98℃まで上がった測定でも、PCは落ちませんでした。 グリスを塗り直して掃除したあとのテストでは50.2℃。ところがその夜、重い処理をしていないときに、また電源が切れました。 熱が原因だったのか、関係なかったのか。 正直、どちらとも言えません。50.2...",
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm"
     }
   ]
 }

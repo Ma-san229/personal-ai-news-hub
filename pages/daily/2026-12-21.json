@@ -13,56 +13,56 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Meta-Harness によるパズルステージ生成",
+          "headline": "ChatGPTのライブ映像と画面共有がGPT-Live-1.2に：対象プラン・始め方・苦手なことを整理",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/bakanaouji/items/3fa48832f9793817d10e",
+              "source_url": "https://qiita.com/quotidia/items/a13586801ea6a2eb8fe0",
               "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "構造化出力するとAIの安全防御が落ちる？ 14モデル検証で見えた「0.2ミリ秒の決定論的ゲートウェイ」と「384トークンの罠」",
+          "headline": "KVキャッシュとは？LLMの推論が速くなる仕組みをやさしく解説",
           "facts": [
             {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/TOAI/items/13cb4ba81de7a20ccad2",
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/yoshinn/articles/kv_cache_llm",
               "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "生成AIによる住宅モデルの作成の試み",
+          "headline": "万能な推論エフォートは存在しない：6大公開ベンチマーク横断の Reasoning Effort 経済学",
           "facts": [
             {
-              "text": "エクサウィザーズ が公開",
-              "source_url": "https://zenn.dev/exwzd/articles/20261220_bim_generation",
-              "source_date": "2026-12-20"
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/folkbench/items/17d2c3d321ba41a59fa3",
+              "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Block Anthropic traffic from your websites",
+          "headline": "LLM に渡す前に HTML を Markdown へ：トークンを実測 62〜93% 削減し、PDF 帳票の生成・解析までつなぐ",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://github.com/LEXUGE/robotic",
-              "source_date": "2026-12-20"
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/crawlslim_dev/articles/0effdfa0bb7497",
+              "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "headline": "3FS: High Performance Distributed Filesystem",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-              "source_date": "2026-12-20"
+              "source_url": "https://github.com/deepseek-ai/3fs",
+              "source_date": "2026-12-21"
             }
           ],
           "implications": []
