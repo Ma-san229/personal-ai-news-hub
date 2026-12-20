@@ -13,11 +13,44 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "1つのリモート MCP サーバーで複数モデル・画像/動画生成・Web 検索を統合する：Claude Code / Cursor / Codex 設定ガイド",
+          "headline": "MuJoCo 上の双腕ロボット D1 にローカル LLM (Qwen3 / Llama 3.1) で台車を押させるシミュレーションをしてみた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/xujfcn/items/5a9c9b0545e647c76a20",
+              "source_url": "https://qiita.com/bebebefu/items/21fca0a2af183fd47fdc",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Python で SSE の text/event-stream を解析してストリーミング応答を受け取る",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/hono_ai_labho/items/df686cec12e2bf5fb139",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "TypeScript's new Content Mapper API is a big deal",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://colinhacks.com/essays/typescript-content-mappers",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "ド忘れ検索と Sarashina3 の活用【NTCIR-19 参加報告】",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
               "source_date": "2026-12-20"
             }
           ],
@@ -29,39 +62,6 @@
             {
               "text": "Zenn（トピック: LLM） が公開",
               "source_url": "https://zenn.dev/m4h0x/articles/4673034eb2ad4e",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Agent Arena で見る AI の誤った完了報告",
-          "facts": [
-            {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/folkbench/items/6e6a236e7c2841ee99f4",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "GPUを借りられなかった話",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/m4h0x/articles/799c04c53f20b2",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Universal Manipulation Interface（UMI）による学習データ収集をプラットフォームに組み込む際の工夫",
-          "facts": [
-            {
-              "text": "ABEJA が公開",
-              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day20-1",
               "source_date": "2026-12-20"
             }
           ],
