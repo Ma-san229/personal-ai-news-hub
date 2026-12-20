@@ -13,56 +13,56 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "東京都庁の人型ロボット案内の実証：監視員・有人窓口への誘導・対応言語を公募要領で整理",
+          "headline": "1つのリモート MCP サーバーで複数モデル・画像/動画生成・Web 検索を統合する：Claude Code / Cursor / Codex 設定ガイド",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/quotidia/items/73bb82bc4482ce01daad",
+              "source_url": "https://qiita.com/xujfcn/items/5a9c9b0545e647c76a20",
               "source_date": "2026-12-20"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://news.ycombinator.com/item?id=50968901",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "機密はローカルに残し、仮名化した文脈だけをクラウドLLMに渡す（Elastic-LLM 試作 1/3）",
-          "facts": [
-            {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/keythrive/items/3e7b7fdcc8a4b3904ae2",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-          "facts": [
-            {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://news.ycombinator.com/item?id=50968353",
-              "source_date": "2026-12-20"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "Knowledge Catalog を試してみました:載せ方2つと、エンリッチメント",
+          "headline": "GPUを購入した話",
           "facts": [
             {
               "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/yuji_sakurai/articles/02d19020c88fab",
-              "source_date": "2026-12-19"
+              "source_url": "https://zenn.dev/m4h0x/articles/4673034eb2ad4e",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Agent Arena で見る AI の誤った完了報告",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/folkbench/items/6e6a236e7c2841ee99f4",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "GPUを借りられなかった話",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/m4h0x/articles/799c04c53f20b2",
+              "source_date": "2026-12-20"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Universal Manipulation Interface（UMI）による学習データ収集をプラットフォームに組み込む際の工夫",
+          "facts": [
+            {
+              "text": "ABEJA が公開",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day20-1",
+              "source_date": "2026-12-20"
             }
           ],
           "implications": []
