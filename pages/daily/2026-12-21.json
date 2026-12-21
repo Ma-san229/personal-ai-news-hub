@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "ChatGPTのライブ映像と画面共有がGPT-Live-1.2に：対象プラン・始め方・苦手なことを整理",
+          "headline": "環境を予測させるほどエージェントが下手になる？損失の正規化とターゲット整合が決める多ターンLLMの制御",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/quotidia/items/a13586801ea6a2eb8fe0",
+              "source_url": "https://qiita.com/nebourocket/items/807e3c74b09ba197df58",
               "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "KVキャッシュとは？LLMの推論が速くなる仕組みをやさしく解説",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/yoshinn/articles/kv_cache_llm",
-              "source_date": "2026-12-21"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "万能な推論エフォートは存在しない：6大公開ベンチマーク横断の Reasoning Effort 経済学",
+          "headline": "エージェントを増やすと何が買えるのか——最適化した単一エージェントとマルチエージェントの統制比較を読んで考えたこと",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/folkbench/items/17d2c3d321ba41a59fa3",
+              "source_url": "https://qiita.com/nebourocket/items/44e0b27734dd129c04b5",
               "source_date": "2026-12-21"
             }
           ],
           "implications": []
         },
         {
-          "headline": "LLM に渡す前に HTML を Markdown へ：トークンを実測 62〜93% 削減し、PDF 帳票の生成・解析までつなぐ",
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/crawlslim_dev/articles/0effdfa0bb7497",
-              "source_date": "2026-12-21"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "3FS: High Performance Distributed Filesystem",
+          "headline": "Anthropic designed Rattle to prevent ML research",
           "facts": [
             {
               "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://github.com/deepseek-ai/3fs",
+              "source_url": "https://twitter.com/macintogdev/status/2134722652149358923",
+              "source_date": "2026-12-21"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Raspberry Pi × Sarashina でスマートスピーカーを自作する: 命令しなくても、察してくれるのか",
+          "facts": [
+            {
+              "text": "SB Intuitions が公開",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533",
+              "source_date": "2026-12-21"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "形式検証は最適化に使える？AIの『線形緩和』で試してみた",
+          "facts": [
+            {
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261217_z3_speed_limit_milp",
               "source_date": "2026-12-21"
             }
           ],
