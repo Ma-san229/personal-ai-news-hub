@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-23",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Amicalでアプリごとに音声入力の書式を切り替える",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/Haradasn/items/2b2f6ae17bb0cd7b31bd",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "3値版で掛け算を半分間違えたGlimmer 1.5 30Bを、EXL3 3.0bitに替えてvLLM 0.35で動かした（12GB×2）",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/nakanokensetsu/items/491cfdd80552a1329298",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "50代、文系の私がエンジニアチームの管理職に。dotsを使い始めた話",
+          "facts": [
+            {
+              "text": "SB OAI Japan が公開",
+              "source_url": "https://zenn.dev/sboai_tech/articles/9da72ddb205836",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "facts": [
+            {
+              "text": "OpenAI News が公開",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "What if your data analytics agent can learn in between requests?",
+          "facts": [
+            {
+              "text": "GitHub Blog が公開",
+              "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
