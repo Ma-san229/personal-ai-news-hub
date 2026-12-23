@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Amicalでアプリごとに音声入力の書式を切り替える",
+          "headline": "LLMを組み込んだペネトレーションテストCLIを作って分かったこと",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/Haradasn/items/2b2f6ae17bb0cd7b31bd",
+              "source_url": "https://qiita.com/morisita_sinya0214/items/da680ee2a959c22f1805",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "3値版で掛け算を半分間違えたGlimmer 1.5 30Bを、EXL3 3.0bitに替えてvLLM 0.35で動かした（12GB×2）",
+          "headline": "エラー画面の画像の文字起こしをローカルLLMとWindows標準OCRで比較する",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/nakanokensetsu/items/491cfdd80552a1329298",
+              "source_url": "https://qiita.com/yam_dev/items/58fd6d972fd1c65446a6",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "50代、文系の私がエンジニアチームの管理職に。dotsを使い始めた話",
+          "headline": "Google Cloud の FDE について紹介",
           "facts": [
             {
-              "text": "SB OAI Japan が公開",
-              "source_url": "https://zenn.dev/sboai_tech/articles/9da72ddb205836",
+              "text": "Google Cloud Japan が公開",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
           "facts": [
             {
-              "text": "OpenAI News が公開",
-              "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "text": "エクサウィザーズ が公開",
+              "source_url": "https://zenn.dev/exwzd/articles/20261215_aws_jr_champions_2026",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "What if your data analytics agent can learn in between requests?",
+          "headline": "AIエージェントを「信頼できないプログラム」として扱う。AaOSというOSカーネルの発想",
           "facts": [
             {
-              "text": "GitHub Blog が公開",
-              "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/lonebula/articles/aaos-llm-agent-os-kernel",
               "source_date": "2026-12-23"
             }
           ],
