@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 日次｜2026-12-24",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Gemini Decisions API:分類を確率で返す決定モデルと、しきい値の決め方",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/Yushi88/items/90361bb338db60a5a837",
+              "source_date": "2026-12-24"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Claude Code の使用量を日ごとに表にした。換算は前の週の146Mから、4割強減った",
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） が公開",
+              "source_url": "https://qiita.com/oaoage/items/c905221de5dd3e4c2d67",
+              "source_date": "2026-12-24"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://news.ycombinator.com/item?id=51027707",
+              "source_date": "2026-12-24"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "What happened to SkyMall's IP addresses?",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://quin.fyi/posts/skymall.html",
+              "source_date": "2026-12-24"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/kotarotechmemo/articles/torifuda-clef2-rtx3060",
+              "source_date": "2026-12-24"
+            }
+          ],
+          "implications": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 直近36時間に該当記事なし"
+  ]
+}
