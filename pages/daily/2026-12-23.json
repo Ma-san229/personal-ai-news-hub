@@ -13,55 +13,55 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "LLMを組み込んだペネトレーションテストCLIを作って分かったこと",
+          "headline": "Moshiの対話相手を30Mの日本語モデルMeguru-30Mに替えたら、速さは2倍・話題維持は崩れた",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/morisita_sinya0214/items/da680ee2a959c22f1805",
+              "source_url": "https://qiita.com/SatoshiGachiFujimoto/items/0fc4352e756a0eb83dd9",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "エラー画面の画像の文字起こしをローカルLLMとWindows標準OCRで比較する",
+          "headline": "【ひとりNLPアドカレ Day22】軽量なLLMに文の続きを書かせてみる",
           "facts": [
             {
               "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/yam_dev/items/58fd6d972fd1c65446a6",
+              "source_url": "https://qiita.com/4o1sobblue/items/12383710cc5af150f931",
               "source_date": "2026-12-23"
             }
           ],
           "implications": []
         },
         {
-          "headline": "Google Cloud の FDE について紹介",
-          "facts": [
-            {
-              "text": "Google Cloud Japan が公開",
-              "source_url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-              "source_date": "2026-12-23"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
-          "facts": [
-            {
-              "text": "エクサウィザーズ が公開",
-              "source_url": "https://zenn.dev/exwzd/articles/20261215_aws_jr_champions_2026",
-              "source_date": "2026-12-23"
-            }
-          ],
-          "implications": []
-        },
-        {
-          "headline": "AIエージェントを「信頼できないプログラム」として扱う。AaOSというOSカーネルの発想",
+          "headline": "DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した",
           "facts": [
             {
               "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/lonebula/articles/aaos-llm-agent-os-kernel",
+              "source_url": "https://zenn.dev/antirefusal/articles/2cb4fad14e871d",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "AMD Radeon ローカルLLMの現在地（2026年12月）",
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） が公開",
+              "source_url": "https://zenn.dev/hannpa/articles/amd-radeon-local-llm-202612",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": []
+        },
+        {
+          "headline": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） が公開",
+              "source_url": "https://news.ycombinator.com/item?id=51020354",
               "source_date": "2026-12-23"
             }
           ],
