@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-24</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</guid><description>8記事 / AI要約 2件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-25</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</guid><description>15記事 / AI要約 0件
+大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する（AI要約未生成）
+人生シム『80億分の1』開発者が“1つのプロンプト”でAI開発したブラウザゲーム『よりによって』公開！全7,776通りの「ゲームが出てくるガチャ」（AI要約未生成）
+OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計（AI要約未生成）
+Claude Code に自作 OSS の評価を任せたら、有利な質問を自分で書いて満点を出してきた（AI要約未生成）
+AI にコードレビューさせる時にやっていること（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-24</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</guid><description>8記事 / AI要約 2件
 GPT-6.3 Astra搭載の金融向けChatGPTが登場：GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。
 2026 Japan AWS Jr. Champions の取り組みを振り返る（AI要約未生成）
 勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった（AI要約未生成）
@@ -172,10 +178,4 @@ The need for a formally verifiable mainstream programming language（AI要約未
 Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング（AI要約未生成）
 quantGAIクオンツプラットフォームの更新日記-2026-11-25（AI要約未生成）
 多数決効果の考察（AI要約未生成）
-Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-11-25</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-25</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-25</guid><description>5記事 / AI要約 0件
-日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発（AI要約未生成）
-ローカルLLMで意思決定モデル（AI要約未生成）
-quantGAIクオンツプラットフォームの更新日記-2026-11-24（AI要約未生成）
-Gemini refused to give me the lyrics to Twinkle Twinkle Little Star（AI要約未生成）
-Button Sounds – collection of professionally-recorded button clicks and presses（AI要約未生成）</description></item></channel></rss>
+Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference（AI要約未生成）</description></item></channel></rss>
