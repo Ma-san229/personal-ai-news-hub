@@ -30,9 +30,12 @@ const carried = new Map();
 for (const s of previous?.sections || []) {
   for (const it of s.items || []) {
     const url = it.facts?.[0]?.source_url;
-    if (url && it.summary)
+    if (url && it.summary && it.why_it_matters)
       carried.set(url, {
+        headline: it.headline,
         summary: it.summary,
+        reportedFact: it.reportedFact,
+        why_it_matters: it.why_it_matters,
         implications: it.implications || [],
       });
   }
@@ -48,6 +51,14 @@ const pick = (category) =>
   ).map((a) => ({
     headline: a.title.slice(0, 160),
     rankScore: a.rankScore,
+    importance:
+      a.rankScore >= 80
+        ? "S"
+        : a.rankScore >= 65
+          ? "A"
+          : a.rankScore >= 45
+            ? "B"
+            : "C",
     rankReasons: a.rankReasons,
     facts: [a, ...a.related].map((x) => ({
       text: x.sourceName + " で確認",
