@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "Asia/Tokyo",
-  "title": "Signal Shelf 日次｜2026-12-24",
+  "title": "Signal Shelf 前日までの注目記事｜2026-12-24",
   "sections": [
     {
       "id": "ai_seitaishi",
@@ -13,64 +13,203 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Gemini Decisions API:分類を確率で返す決定モデルと、しきい値の決め方",
+          "headline": "GPT-6.3 Astra搭載の金融向けChatGPTが登場",
+          "rankScore": 67,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "公式"
+          ],
+          "sourceExcerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
           "facts": [
             {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/Yushi88/items/90361bb338db60a5a837",
-              "source_date": "2026-12-24"
+              "text": "OpenAI News で確認",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "source_date": "2026-12-23"
             }
           ],
-          "implications": []
+          "implications": [
+            {
+              "text": "金融領域のシステムや分析機能を構築する開発者は、高度な財務モデルを活用した新たな機能開発を検討できる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。",
+          "reportedFact": "GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesでは、財務推論や財務検索の強化、企業スクリーニングツール、財務データの拡張が提供されている。",
+          "why_it_matters": "金融向けに特化したAIモデルの機能拡充や提供されるツールの詳細を把握できるため。"
         },
         {
-          "headline": "Claude Code の使用量を日ごとに表にした。換算は前の週の146Mから、4割強減った",
+          "headline": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
+          "rankScore": 64,
+          "importance": "B",
+          "rankReasons": [
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "はじめに 皆さん、AI使ってますかー！！？ AI を業務で使う上で、入力と出力が学習に使われないこと、保持されないことは重要です。 最近 Amazon Bedrock を使っていて、1つ気になったことがありました。 Bedrock でモデルを呼ぶときに入出力が渡りうる先は...",
           "facts": [
             {
-              "text": "Qiita（タグ: LLM） が公開",
-              "source_url": "https://qiita.com/oaoage/items/c905221de5dd3e4c2d67",
-              "source_date": "2026-12-24"
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-23"
             }
           ],
-          "implications": []
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
         },
         {
-          "headline": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
+          "rankScore": 63,
+          "importance": "B",
+          "rankReasons": [
+            "基盤"
+          ],
+          "sourceExcerpt": "こんにちは！ 株式会社エクサウィザーズ CTO 室の堺です。 本記事は エクサウィザーズ Advent Calendar 2026 23日目の記事です。 2026年6月に「2026 Japan AWS Jr. Champions」に選出していただき、半年ほどが経ちました。本記事では、この半年間に参加してきた活動を振り返り、それぞれの場で何をして、何を学んだのかを紹介します。これから Jr. Champions を目指す方や、活動の中身が",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://news.ycombinator.com/item?id=51027707",
-              "source_date": "2026-12-24"
+              "text": "エクサウィザーズ で確認",
+              "source_url": "https://zenn.dev/exwzd/articles/20261215_aws_jr_champions_2026",
+              "source_date": "2026-12-23"
             }
           ],
-          "implications": []
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
         },
         {
-          "headline": "What happened to SkyMall's IP addresses?",
+          "headline": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+          "rankScore": 61,
+          "importance": "B",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "これはSarashina Advent Calendar 2026の23日目の記事です。 こんにちは。SB Intuitions R&D本部 HCIチームの樋口啓太です。 LLMの挙動を変えたいとき、よく使われるのはプロンプトの工夫か、ファインチューニングです。ファインチューニングでは、正解とのずれが小さくなる方向（勾配）を計算し、重みを少しずつ更新します。 では、勾配を一切使わず、別のLLMに重みを読ませて「ここをこう書き換えよう」と",
           "facts": [
             {
-              "text": "Hacker News（100pt以上） が公開",
-              "source_url": "https://quin.fyi/posts/skymall.html",
-              "source_date": "2026-12-24"
+              "text": "SB Intuitions で確認",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+              "source_date": "2026-12-23"
             }
           ],
-          "implications": []
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
         },
         {
-          "headline": "RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました",
+          "headline": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
+          "rankScore": 60,
+          "importance": "B",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "はじめに 生成 AI を業務で使っていて、「今月の請求、いくらになっているんだろう」と気になったことはありませんか。 使った分だけ費用がかかるので、気づいたら想定より膨らんでいた、という事態は避けたいところです。では、何を設定しておけばよいのでしょうか。 Google C...",
           "facts": [
             {
-              "text": "Zenn（トピック: LLM） が公開",
-              "source_url": "https://zenn.dev/kotarotechmemo/articles/torifuda-clef2-rtx3060",
-              "source_date": "2026-12-24"
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-23"
             }
           ],
-          "implications": []
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
+        },
+        {
+          "headline": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+          "rankScore": 50,
+          "importance": "B",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "こんにちは、株式会社松尾研究所の奥村です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 KaggleでARC-AGI-3というコンペティションが最近開催されていました。 ARC-AGI-3[1]ではゲームを操作しながらルールとクリア条件を推測します。スコアはクリアしたレベルと人間の基準手数に対する操作回数で決まります。実行環境はRTX PRO 6000が1枚、制限時間は9時間で110ゲームをプレイします。",
+          "facts": [
+            {
+              "text": "松尾研究所 で確認",
+              "source_url": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
+        },
+        {
+          "headline": "OpenAI、AIエージェント集団の挙動と制御を調査",
+          "rankScore": 42,
+          "importance": "C",
+          "rankReasons": [
+            "公式"
+          ],
+          "sourceExcerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "facts": [
+            {
+              "text": "OpenAI News で確認",
+              "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": [
+            {
+              "text": "複数エージェントを連携させたシステムを構築する開発者は、予期せぬ創発的挙動に対する安全設計や制御手法を見直す契機になる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。",
+          "reportedFact": "OpenAIがAIエージェントのチームにおける予期しない創造的・社会的な行動を調査し、アライメントと制御への影響を探っている。",
+          "why_it_matters": "マルチエージェント環境におけるAIの自律的な行動とアライメントに関する最新動向を確認できるため。"
+        },
+        {
+          "headline": "What if your data analytics agent can learn in between requests?",
+          "rankScore": 34,
+          "importance": "C",
+          "rankReasons": [
+            "公式"
+          ],
+          "sourceExcerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "facts": [
+            {
+              "text": "GitHub Blog で確認",
+              "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
+        },
+        {
+          "headline": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
+          "rankScore": 29,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "はじめに Weight Space Programming とは 実験8：数学の成績を上げたら、指示追従も改善 とりあえず追試（数学の改善） 著者が公開した重みを使って確認 Astra に同じお題を出してみる IFBench を直接使っての検証 検証結果 過程の分析 0.8B で思考の終わり方を調べる 見直しが止まらない 9B 考察 なぜ同じ狙いの編集で、0.8B と 9B の結果が分かれたのか どういうときに WSP は効くのか WS",
+          "facts": [
+            {
+              "text": "ABEJA で確認",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day23-1",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
+        },
+        {
+          "headline": "ファンディングレートの差は収益として残るか ― 暗号資産の無期限先物をHyperliquidで検証",
+          "rankScore": 29,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "この記事は Insight Edge Advent Calendar 2026 の23日目です。 こんにちは、Insight Edgeの市川です。 2026年10月、大阪公立大学の中川慧先生との共同研究を、人工知能学会の金融情報学研究会（SIG-FIN）で発表しました。題目は「Hyperliquid市場における暗号資産Perpetual先物のファンディングレートキャリー戦略」です。論文は J-STAGE で公開されています1。 この1年",
+          "facts": [
+            {
+              "text": "Insight Edge で確認",
+              "source_url": "https://techblog.insightedge.jp/entry/hyperliquid-funding-rate-carry",
+              "source_date": "2026-12-23"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "根拠不足または形式不一致"
         }
       ]
     }
   ],
   "skipped": [
-    "AI整体師向け: 直近36時間に該当記事なし"
-  ]
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ],
+  "summarizedBy": "gemini-3.8-flash"
 }
