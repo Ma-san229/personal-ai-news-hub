@@ -81,7 +81,25 @@ for (const feed of feedsData.feeds) {
       signal: AbortSignal.timeout(20000),
     });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const items = parseFeed(await response.text(), feed);
+    let items = parseFeed(await response.text(), feed);
+    if (feed.id === "tbrf-yamadashy-aggregate") {
+      // The publisher formats titles as "article | blog". Keep that attribution
+      // while bounding this large aggregate feed to avoid crowding other sources.
+      items = items
+        .filter((item) => item.publishedAt)
+        .sort((a,b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+        .slice(0, 120)
+        .map((item) => {
+          const split = item.title.lastIndexOf(" | ");
+          return {
+            ...item,
+            title: split > 0 ? item.title.slice(0,split) : item.title,
+            sourceName: split > 0 && item.title.slice(split+3).trim()
+              ? item.title.slice(split+3).trim() : feed.name,
+            sourceRefs: [feed.name],
+          };
+        });
+    }
     if (!items.length) throw new Error("No valid articles");
     collected.push(...items);
     feed.lastFetchedAt = new Date().toISOString();
