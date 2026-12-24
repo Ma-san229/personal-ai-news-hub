@@ -28,34 +28,15 @@
               "source_date": "2026-12-23"
             }
           ],
+          "summary": "GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。",
+          "reportedFact": "GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesでは、財務推論や財務検索の強化、企業スクリーニングツール、財務データの拡張が提供されている。",
+          "why_it_matters": "金融向けに特化したAIモデルの機能拡充や提供されるツールの詳細を把握できるため。",
           "implications": [
             {
               "text": "金融領域のシステムや分析機能を構築する開発者は、高度な財務モデルを活用した新たな機能開発を検討できる可能性がある。",
               "confidence": "hypothesis"
             }
-          ],
-          "summary": "GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。",
-          "reportedFact": "GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesでは、財務推論や財務検索の強化、企業スクリーニングツール、財務データの拡張が提供されている。",
-          "why_it_matters": "金融向けに特化したAIモデルの機能拡充や提供されるツールの詳細を把握できるため。"
-        },
-        {
-          "headline": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
-          "rankScore": 64,
-          "importance": "B",
-          "rankReasons": [
-            "基盤",
-            "技術"
-          ],
-          "sourceExcerpt": "はじめに 皆さん、AI使ってますかー！！？ AI を業務で使う上で、入力と出力が学習に使われないこと、保持されないことは重要です。 最近 Amazon Bedrock を使っていて、1つ気になったことがありました。 Bedrock でモデルを呼ぶときに入出力が渡りうる先は...",
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-23"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          ]
         },
         {
           "headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
@@ -73,7 +54,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         },
         {
           "headline": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
@@ -91,26 +72,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
-        },
-        {
-          "headline": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
-          "rankScore": 60,
-          "importance": "B",
-          "rankReasons": [
-            "AI",
-            "技術"
-          ],
-          "sourceExcerpt": "はじめに 生成 AI を業務で使っていて、「今月の請求、いくらになっているんだろう」と気になったことはありませんか。 使った分だけ費用がかかるので、気づいたら想定より膨らんでいた、という事態は避けたいところです。では、何を設定しておけばよいのでしょうか。 Google C...",
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-23"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         },
         {
           "headline": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
@@ -128,7 +90,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         },
         {
           "headline": "OpenAI、AIエージェント集団の挙動と制御を調査",
@@ -145,15 +107,15 @@
               "source_date": "2026-12-23"
             }
           ],
+          "summary": "OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。",
+          "reportedFact": "OpenAIがAIエージェントのチームにおける予期しない創造的・社会的な行動を調査し、アライメントと制御への影響を探っている。",
+          "why_it_matters": "マルチエージェント環境におけるAIの自律的な行動とアライメントに関する最新動向を確認できるため。",
           "implications": [
             {
               "text": "複数エージェントを連携させたシステムを構築する開発者は、予期せぬ創発的挙動に対する安全設計や制御手法を見直す契機になる可能性がある。",
               "confidence": "hypothesis"
             }
-          ],
-          "summary": "OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。",
-          "reportedFact": "OpenAIがAIエージェントのチームにおける予期しない創造的・社会的な行動を調査し、アライメントと制御への影響を探っている。",
-          "why_it_matters": "マルチエージェント環境におけるAIの自律的な行動とアライメントに関する最新動向を確認できるため。"
+          ]
         },
         {
           "headline": "What if your data analytics agent can learn in between requests?",
@@ -171,7 +133,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         },
         {
           "headline": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
@@ -187,7 +149,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         },
         {
           "headline": "ファンディングレートの差は収益として残るか ― 暗号資産の無期限先物をHyperliquidで検証",
@@ -203,7 +165,7 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "根拠不足または形式不一致"
+          "summaryStatus": "Gemini要約失敗・通信または応答形式エラー"
         }
       ]
     }

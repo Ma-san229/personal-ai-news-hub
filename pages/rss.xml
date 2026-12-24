@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-24</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</guid><description>10記事 / AI要約 2件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-24</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</guid><description>8記事 / AI要約 2件
 GPT-6.3 Astra搭載の金融向けChatGPTが登場：GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。
-Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる（AI要約未生成）
 2026 Japan AWS Jr. Champions の取り組みを振り返る（AI要約未生成）
 勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった（AI要約未生成）
-生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した（AI要約未生成）</description></item>
+ARC-AGI-3の上位解法に学ぶLLMの推論高速化（AI要約未生成）
+OpenAI、AIエージェント集団の挙動と制御を調査：OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。</description></item>
 <item><title>技術ニュース 2026-12-23</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-23</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-23</guid><description>5記事 / AI要約 0件
 Moshiの対話相手を30Mの日本語モデルMeguru-30Mに替えたら、速さは2倍・話題維持は崩れた（AI要約未生成）
 【ひとりNLPアドカレ Day22】軽量なLLMに文の続きを書かせてみる（AI要約未生成）
