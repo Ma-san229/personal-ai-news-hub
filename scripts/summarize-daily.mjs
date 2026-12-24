@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { renderHtml } from "./lib/daily-render.mjs";
 
-const model = "gemini-3.1-flash-lite";
+const model = "gemini-3.8-flash";
 const key = process.env.GEMINI_API_KEY?.trim();
 const date =
   process.env.REPORT_DATE ||
