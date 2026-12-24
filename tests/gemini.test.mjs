@@ -26,7 +26,7 @@ test("Gemini success, no key, quota and unsupported numbers", async (t) => {
   await writeFile(
     dir + "/mock.mjs",
     `global.fetch=async(url,options)=>{
- if(!url.includes("gemini-3.1-flash-lite:generateContent")||options.headers["x-goog-api-key"]!=="mock")throw Error();
+ if(!url.includes("gemini-3.8-flash:generateContent")||options.headers["x-goog-api-key"]!=="mock")throw Error();
  if(process.env.MODE==="limit")return new Response("",{status:429});
  const row={id:0,headline:"見出し",summary:"技術記事の要約".repeat(17),fact:process.env.MODE==="bad"?"999件":"記述",implication:"仮説",why:"理由"};
  return Response.json({candidates:[{content:{parts:[{text:JSON.stringify([row])}]}}]});
