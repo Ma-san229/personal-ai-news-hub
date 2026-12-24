@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { renderHtml } from "./lib/daily-render.mjs";
+import { cleanExcerpt } from "../pages/daily-view.mjs";
 
 const model = "gemini-3.8-flash";
 const key = process.env.GEMINI_API_KEY?.trim();
@@ -14,18 +15,15 @@ const news = JSON.parse(
 const excerpts = new Map(
   news.articles.map((a) => [
     a.url,
-    String(a.description || "")
-      .replace(/<[^>]*>/g, " ")
-      .replace(/\s+/g, " ")
-      .trim()
-      .slice(0, 1200),
+    cleanExcerpt(a.description),
   ]),
 );
 const articles = report.sections.flatMap((s) => s.items);
 const pending = [];
 for (const [id, it] of articles.entries()) {
   if (it.summary && it.why_it_matters) continue;
-  const excerpt = excerpts.get(it.facts[0].source_url) || "";
+  const excerpt = excerpts.get(it.facts?.[0]?.source_url) || "";
+  if (excerpt) it.sourceExcerpt = excerpt.slice(0, 220);
   if (excerpt.length < 60) it.summaryStatus = "抜粋不足";
   else if (!key) it.summaryStatus = "APIキー未設定";
   else {
@@ -94,7 +92,7 @@ if (pending.length) {
         )
       )
         continue;
-      if (row.summary.trim().length < 100 || row.headline.length > 100)
+      if (row.summary.trim().length < 60 || row.headline.length > 100)
         continue;
       const evidence = source.title + " " + source.excerpt;
       if (

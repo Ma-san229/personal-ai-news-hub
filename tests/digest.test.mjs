@@ -51,6 +51,7 @@ test('offline collection handles RDF, RSS, Atom and failed feeds',async t=>{
   t.after(()=>rm(root,{recursive:true,force:true}));
   await cp('scripts',root+'/scripts',{recursive:true});
   await mkdir(root+'/pages/data',{recursive:true});
+  await cp('pages/daily-view.mjs',root+'/pages/daily-view.mjs');
   const feeds=['rdf','rss','atom','404','timeout','bad'].map(id=>({id,name:id,url:id,enabled:true,category:'engineer'}));
   await writeFile(root+'/pages/data/feeds.json',JSON.stringify({feeds}));
   await writeFile(root+'/pages/data/news.json','{}');
