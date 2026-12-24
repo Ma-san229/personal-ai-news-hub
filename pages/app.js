@@ -1,3 +1,4 @@
+import { bindAdoptions } from "./adoption-ui.mjs";
 import { renderDigest, safeUrl, validDate } from "./daily-view.mjs";
 const categoryLabels = { ai_seitaishi: "AI整体師向け", engineer: "エンジニア向け" };
 let storedReads;
@@ -88,6 +89,7 @@ async function loadDigest() {
     if (report.date !== date) throw Error("mismatched report");
     const rawNews = await fetch("./data/news.json", {cache:"no-store"}).then((r) => r.ok ? r.json() : null).catch(() => null);
     target.innerHTML = renderDigest(report, { articles: rawNews?.articles || [], dates });
+    bindAdoptions(target);
     target.querySelector("#digestDate")?.addEventListener("change", (event) => {
       if (validDate(event.target.value) && dates.includes(event.target.value)) location.href = "?date=" + event.target.value + "#dailyDigest";
     });

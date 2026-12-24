@@ -51,7 +51,7 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
     navLink(archiveDates[idx - 1], "次のレポート →") +
     '<label>日付 <select id="digestDate">' + archiveDates.map((d) =>
       '<option value="' + d + '"' + (d === report.date ? " selected" : "") + '>' + d + '</option>'
-    ).join("") + '</select></label><a href="' + root + 'daily/">過去の要約一覧</a>' +
+    ).join("") + '</select></label><a href="' + root + 'daily/">過去の要約一覧</a><a href="' + root + 'review.html">週次・月次の振り返り</a><a href="' + root + 'rss.xml">RSS</a>' +
     '</nav>';
   const list = items.length ? '<nav class="digest-toc" aria-label="今日のトピック"><h2>今日のトピック</h2><ol>' +
     items.map((it) => '<li><a href="#' + it.anchor + '">' + escapeHtml(it.headline || "無題") + '</a></li>').join("") +
@@ -69,6 +69,8 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       return url ? '<li><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(url) + '">原文を読む ↗</a> <span class="muted">' + escapeHtml(f.text || "") + ' · ' + escapeHtml(f.source_date || "日付不明") + '</span></li>' : '';
     }).filter(Boolean).join("");
     const why = String(it.why_it_matters || "").trim();
+    const adoptionUrl = safeUrl(primary?.source_url);
+    const adoptButton = adoptionUrl ? '<button type="button" data-adopt-url="' + escapeHtml(adoptionUrl) + '" data-adopt-title="' + escapeHtml(it.headline || "無題") + '" aria-pressed="false">採用する</button>' : "";
     const implications = Array.isArray(it.implications) ? it.implications : [];
     const detail = implications.length || it.reportedFact
       ? '<details class="digest-detail"><summary>事実・示唆の詳細</summary>' +
@@ -82,7 +84,7 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       ((it.rankReasons || []).length ? '<span>' + escapeHtml(it.rankReasons.join(" · ")) + '</span>' : '') + '</div>' +
       '<h3>' + escapeHtml(it.headline || "無題") + '</h3>' + summaryHtml +
       (why ? '<aside class="digest-why"><strong>なぜ重要なのか</strong><p>' + escapeHtml(why) + '</p></aside>' : '') +
-      detail + (sourceLinks ? '<ul class="digest-sources">' + sourceLinks + '</ul>' : '') +
+      detail + (sourceLinks ? '<ul class="digest-sources">' + sourceLinks + '</ul>' : '') + adoptButton +
       '</article>';
   }
   const content = groups.map((g) => '<section class="digest-group"><h2>' + escapeHtml(g.label) + '</h2>' +

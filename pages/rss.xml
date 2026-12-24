@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-24</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-24</guid><description>5記事 / AI要約 0件
+Gemini Decisions API:分類を確率で返す決定モデルと、しきい値の決め方（AI要約未生成）
+Claude Code の使用量を日ごとに表にした。換算は前の週の146Mから、4割強減った（AI要約未生成）
+Tell HN: OpenAI is nerfing their models too, even with Daybreak（AI要約未生成）
+What happened to SkyMall&amp;#39;s IP addresses?（AI要約未生成）
+RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-23</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-23</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-23</guid><description>5記事 / AI要約 0件
+Moshiの対話相手を30Mの日本語モデルMeguru-30Mに替えたら、速さは2倍・話題維持は崩れた（AI要約未生成）
+【ひとりNLPアドカレ Day22】軽量なLLMに文の続きを書かせてみる（AI要約未生成）
+DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した（AI要約未生成）
+AMD Radeon ローカルLLMの現在地（2026年12月）（AI要約未生成）
+Ask HN: Will &amp;quot;AI Safety and Guardrails&amp;quot; ultimately lead us to a dystopia?（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-22</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-22</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-22</guid><description>5記事 / AI要約 0件
+LLM as a judgeは10通り壊して試す、本番で嘘を言わせないために（AI要約未生成）
+AI API 中継の安定性テストと Claude Code の 429 対策（AI要約未生成）
+AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた（AI要約未生成）
+quantGAIクオンツプラットフォームの更新日記-2026-12-21（AI要約未生成）
+一次法だけど二次も三次も大事！ 勾配降下法と central flow の紹介（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-21</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-21</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-21</guid><description>5記事 / AI要約 0件
+環境を予測させるほどエージェントが下手になる？損失の正規化とターゲット整合が決める多ターンLLMの制御（AI要約未生成）
+エージェントを増やすと何が買えるのか——最適化した単一エージェントとマルチエージェントの統制比較を読んで考えたこと（AI要約未生成）
+Anthropic designed Rattle to prevent ML research（AI要約未生成）
+Raspberry Pi × Sarashina でスマートスピーカーを自作する: 命令しなくても、察してくれるのか（AI要約未生成）
+形式検証は最適化に使える？AIの『線形緩和』で試してみた（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-20</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-20</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-20</guid><description>5記事 / AI要約 0件
+MuJoCo 上の双腕ロボット D1 にローカル LLM (Qwen3 / Llama 3.1) で台車を押させるシミュレーションをしてみた（AI要約未生成）
+Python で SSE の text/event-stream を解析してストリーミング応答を受け取る（AI要約未生成）
+TypeScript&amp;#39;s new Content Mapper API is a big deal（AI要約未生成）
+ド忘れ検索と Sarashina3 の活用【NTCIR-19 参加報告】（AI要約未生成）
+GPUを購入した話（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-19</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-19</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-19</guid><description>5記事 / AI要約 0件
+AI時代のボトルネックは人間 ── 対策その1：人の返事の高速化（AI要約未生成）
+Bonsai2.5をコーディングエージェントにしてシューティングゲームを作ってみたら（AI要約未生成）
+Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ（AI要約未生成）
+ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）（AI要約未生成）
+Nishikaに入社しました～なんで入社したの編～（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-18</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-18</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-18</guid><description>5記事 / AI要約 0件
+Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか──4×RTX 4090 の Strata で同じ 109 問を解かせて比べた（AI要約未生成）
+プロンプトインジェクションは防ぎきれない。Claude Codeで最初に塞ぐ4つの入口（AI要約未生成）
+IP address retention by ISPs approved in Germany（AI要約未生成）
+0.86Mの超小型Looped Transformerで未知の多段推論35%→93%にした話（と既存135Mモデルへの後付け実験）（AI要約未生成）
+AIの文章がクソ長いので、色んなスキルを試したがダメで、素朴な方法に行き着いた話（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-17</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-17</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-17</guid><description>5記事 / AI要約 0件
+テストは全部通るのに、両方まちがえるとログインできた ― テスト仕様書にディシジョンテーブルを入れる理由（AI要約未生成）
+AIエージェントにBot自身の機能をツールとして渡す設計 〜discord.pyでの拡張と安全策〜（AI要約未生成）
+serdes-ai入門、Rust版pydantic-aiをAPIキーなしで動かした落とし穴（AI要約未生成）
+Opus5.5 safeguards trigger when asking about Huawei GPU and local models（AI要約未生成）
+JSONモードと構造化出力は、何が違うのか（OpenAI APIで3つの方法を比べる）（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-16</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-16</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-16</guid><description>5記事 / AI要約 0件
+【対話でわかる】機械学習って、そもそも何を「学習」してるの？ ファインチューニングとの違いも ―― 新人くんと電脳博士（AI要約未生成）
+⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀（AI要約未生成）
+Sarashina3.2 TTS: 正確に読み、自然に話す日本語音声合成モデル（AI要約未生成）
+Gecko・ADK・Decisions API で作る、画像生成 AI ガチャ自動評価・改善ループの仕組み（AI要約未生成）
+【EdgeDBとLLM】画像を特徴文にして、似た画像同士をリンクしてみる（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-15</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-15</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-15</guid><description>5記事 / AI要約 0件
+vLLM の Guided Choice / Regex 制約付き生成をクラウド GPU で大量分類バッチに使う実践ガイド（AI要約未生成）
+API 中継先の DeepSeek V4.1 Flash 1214 を確認する方法（AI要約未生成）
+Principles of Loop Engineering（AI要約未生成）
+すべてAI任せにしない仕組みの作り方（AI要約未生成）
+ローカルLLMを使っていたら、PCが勝手に落ちるようになった件（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-14</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-14</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-14</guid><description>5記事 / AI要約 0件
+Meta の PSIVal は、エージェントの記憶の何を測っているのか（AI要約未生成）
+【文献メモ】Gated Attention: 各ヘッドの softmax(QK^T/√d_k)V にシグモイドゲートをかけると学習が安定する (NeurIPS 2025)（AI要約未生成）
+DeepSeek-v4.1-Flash-1214（AI要約未生成）
+GitHub Sponsors is still not paying thousands of dollars to open source devs（AI要約未生成）
+1800億パラメータのLLMが32GBのMacで動くってホント？（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-13</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-13</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-13</guid><description>5記事 / AI要約 0件
+vLLM でマルチモーダル視覚言語モデル（VLM）を動かす際の VRAM 計算：画像トークン数と RTX 4090 / L40S / H100 選定（AI要約未生成）
+Antigravityのスウォーム開発環境にLeanの形式検証を導入する（AI要約未生成）
+AI文章の「機械っぽさ」をローカルで定量分析するゼロ依存MCPサーバーを作ってみた（Burstiness・語彙多様性・定型句検出）（AI要約未生成）
+2026/12/13 #767 - 今日の技術情報ダイジェスト（AI要約未生成）
+実験だったLLMルーターを、毎日使うアプリにした（4）—— 判定役は、大きさより性格で選ぶ（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-12</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-12</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-12</guid><description>5記事 / AI要約 0件
+AIエージェントの「ハーネス」を本当に理解するなら、作りながら学ぶのが近道――だれでも簡単に作れる、たった190行からはじめるミニハーネス入門（AI要約未生成）
+LLMの答えを直すとき、「どこから直すか」と「直すかどうか」が大事だった——GUIDE論文を読んで（AI要約未生成）
+Humans Have Rights. Machines Do Not（AI要約未生成）
+How Diplomats See the World（AI要約未生成）
+定例会議の自動文字起こしでコンテキストレイヤーを整備できるのか・会議駆動コンテキスト整備への挑戦（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-11</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-11</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-11</guid><description>5記事 / AI要約 0件
+日本語向け「Qwen4-28B-A3B-ja-clean」公開 — 英単語の混入を22%→0.3%に、GGUFはGPU 15GBで動く（AI要約未生成）
+AIはなぜ大量のデータを必要とするのか？ ～ LLMの正体を知る25日間・11日目 ～（AI要約未生成）
+2026/12/11 #765 - 今日の技術情報ダイジェスト（AI要約未生成）
+Update on the May 2026 GitHub security incident（AI要約未生成）
+GitLab Pushes a Prompt Injection to Every Instance（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-10</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-10</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-10</guid><description>5記事 / AI要約 0件
+エージェントを組み立てる部品を見直す：MCP、マルチエージェント設計、Parlant、PocketFlow のトレース、Claude Agent SDK、Skill、OpenSpec 2.3 をめぐる9本（AI要約未生成）
+L40S GPUでいろんなLLMを動かしてみた（Qwen4, Muse Glimmer, Gemma4, Mistral Small 4, GLM-4.7-Flash等）（AI要約未生成）
+GitHub availability report: November 2026（AI要約未生成）
+ChatGPTのdotで依頼のタスク化からCloseまでを自動化する（AI要約未生成）
+ピックルボール×AI、134時間。「使う」と「回す」の差。（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-09</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-09</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-09</guid><description>5記事 / AI要約 0件
+カーネルを速くしても全体は速くならないことがある ― Strataの設計知見を他モデルへ（AI要約未生成）
+Z.ai「GLM-5.4」を RouterBase 経由で 20% オフ利用する：Loop Transformer の仕組みと Coding Agent 設定メモ（AI要約未生成）
+AIによる小説の改稿を「変更ブロック単位」でレビュー可能にする設計：Diff・ターン単位Undo・競合保護（AI要約未生成）
+AIエージェントの記憶を&amp;quot;ファイル1個&amp;quot;にした話 — 殺しても忘れない長期記憶の設計と実測（AI要約未生成）
+「AIエージェントキャッチアップ #101 - shirudo」を開催しました（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-08</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-08</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-08</guid><description>5記事 / AI要約 0件
+Gemini APIで会話の途中から指示と関数ツールを切り替える（system_input／プレビュー）（AI要約未生成）
+Google が Gemini API のレート制限を 3 倍に引き上げなど、12/8 の AI ニュース（AI要約未生成）
+文章の矛盾を AI が指摘する執筆支援ツール Sarashina Editor を試験公開しました（AI要約未生成）
+Google Cloud でデータレイクハウスはどう実現する？── 中核となる「レイクハウス」を簡単にご紹介（AI要約未生成）
+わたしは、十分覚えている ― 毎晩 9 分遅れる通知と、VPC ファイアウォール（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-07</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-07</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-07</guid><description>5記事 / AI要約 0件
+ローカル LLM でパケット解析クイズを生成 pcap2quiz の現状（AI要約未生成）
+【LLMセキュリティ】間接的プロンプトインジェクションの脅威と対策（AI要約未生成）
+埋め込みモデルを試す（AI要約未生成）
+配送計画を LLM にシミュレーターで1手ずつ考えさせてみた（AI要約未生成）
+システムの開発当時の仕様の決定経緯を検索するAgentic RAGを開発運用している話（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-06</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-06</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-06</guid><description>5記事 / AI要約 0件
+&amp;quot;Sarashina&amp;quot;とは何者か？（AI要約未生成）
+オントロジーは「繋ぐ」話じゃない。「意味を揃える」話だ（AI要約未生成）
+MAI Transcribe 2.5: The new frontier of speech recognition（AI要約未生成）
+Lima で AI エージェントを隔離して分かった、通信と認証情報は自分で絞る（AI要約未生成）
+Gaia unveils two-billion-star map of our galaxy and beyond（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-05</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-05</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-05</guid><description>5記事 / AI要約 0件
+国産LLMを作ろう！第二弾【微調整のテスト】（AI要約未生成）
+日本語の入力は止まるか：watsonx の2つのガードレールを20個の入力で試した（AI要約未生成）
+2026/12/05 #759 - 今日の技術情報ダイジェスト（AI要約未生成）
+同じAIで形の違うロボットを制御できるのか？ AIRoA-0をMuJoCoで試す（AI要約未生成）
+OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-04</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-04</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-04</guid><description>5記事 / AI要約 0件
+【LM Studio】LM Linkで遠隔のGPU PCのローカルLLMを、手元のlocalhostからHTTPリクエストで使う（AI要約未生成）
+AIの「この回答だけ取り消したい」をGitで実装したときにハマったこと（AI要約未生成）
+Keeping HTTPS Connections Safe in Chrome（AI要約未生成）
+【新卒入社リアルレポート：2026年4月入社編】データサイエンティスト・セールス・エンジニア、職種の異なる新卒3人の研修3か月～現場デビューに迫る！（AI要約未生成）
+OpenAI Is Struggling to Raise Capital: &amp;quot;Air has come out of the bubble&amp;quot;（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-03</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-03</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-03</guid><description>5記事 / AI要約 0件
+Ring -1 の外科医の訓練手順と知見 ― 教師データ生成から .r1m パックまで（AI要約未生成）
+DGX Spark 1 台でLLMは何人まで同時使用出来るのか？（AI要約未生成）
+VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs（AI要約未生成）
+GitHub Actions で Claude Security を週次で回し続けるようにしてみた（AI要約未生成）
+Joint statement on transition to post-quantum cryptography（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-02</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-02</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-02</guid><description>5記事 / AI要約 0件
+文章ではなく「型のある判断」を返すモデル：Jev、決定モデルの脆さ、ベンチマークが測れないものをめぐる10本（AI要約未生成）
+Amazon がオープンウェイトの Ergo を公開など、12/2 の AI ニュース（AI要約未生成）
+3年運用したAWS開発環境、そのリソースそろそろ消していいですか？（AI要約未生成）
+ゲーミングPC(Windows11 + Radeon + 32GBメモリ)でローカルLLMはどこまで動かせるのか（AI要約未生成）
+HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-01</guid><description>5記事 / AI要約 0件
+quantGAIクオンツプラットフォームの更新日記-2026-11-29～30（AI要約未生成）
+Cursor が Grok Build に名称変更など、12/1 の AI ニュース（AI要約未生成）
+SB OAI Japan Advent Calendar 2026｜公開予定と見どころ（AI要約未生成）
+ABEJA Tech Blog 313 件 (10年分) を分析してみた（AI要約未生成）
+組織のコンテキストをスキルにしたら、共有の問題になった：AIエージェント時代のエンジニアリング組織（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-30</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-30</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-30</guid><description>5記事 / AI要約 0件
+電子カルテから自動生成したQAベンチマークから得た教訓（AI要約未生成）
+LLMに長編小説を書かせるための「階層YAML」設計 ― AIに“勝手に直させない”ためのルール集（AI要約未生成）
+SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす（AI要約未生成）
+Sudoku&amp;#39;s Hidden Rule（AI要約未生成）
+[イベント実施レポート] AIと働く日常を語る夜「Dots Night」を開催しました！（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-29</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-29</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-29</guid><description>5記事 / AI要約 0件
+ローカルLLMにとって無名のSF長編「地球連邦の興亡」に8.5点を付けた理由【Muse交換ノート】（AI要約未生成）
+保守ドキュメントはコードから逆生成する――引き継ぎ資料の作り方と鮮度の守り方（AI要約未生成）
+Attention Kmart shoppers – music played over the store PA（AI要約未生成）
+延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した（AI要約未生成）
+PocketBase has moved off GitHub（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-28</guid><description>5記事 / AI要約 0件
+今年は何を手探りするのか（AI要約未生成）
+llms.txt の設置率、ステータス 200 だけで数えると 3 倍に：.jp 上位 1,000 サイトのソフト 404 と見分け方（AI要約未生成）
+Unkernel: Real Linux kernel, compiled to WebAssembly（AI要約未生成）
+Atari Homebrew Awards Cancelled（AI要約未生成）
+2026/11/28 #752 - 今日の技術情報ダイジェスト（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-27</guid><description>5記事 / AI要約 0件
+LLMに渡すWebデータを見直したら、21万トークンが約2,800に！実測でわかった入力コストの差（AI要約未生成）
+個性(ペルソナ)と感情をもった対話AI「FureAI ペルソナ」を作ってみた（第2回/全6回）（AI要約未生成）
+The group chat where your AI talks behind your back（AI要約未生成）
+Figwright（Figma用のOSS MCP）を、公式MCPと比べて使ってみた（AI要約未生成）
+The need for a formally verifiable mainstream programming language（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-26</guid><description>5記事 / AI要約 0件
+自動運転の予測軌跡の可視化動画を誰でも高速に作れるようにする（AI要約未生成）
+Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング（AI要約未生成）
+quantGAIクオンツプラットフォームの更新日記-2026-11-25（AI要約未生成）
+多数決効果の考察（AI要約未生成）
+Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-11-25</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-25</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-25</guid><description>5記事 / AI要約 0件
+日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発（AI要約未生成）
+ローカルLLMで意思決定モデル（AI要約未生成）
+quantGAIクオンツプラットフォームの更新日記-2026-11-24（AI要約未生成）
+Gemini refused to give me the lyrics to Twinkle Twinkle Little Star（AI要約未生成）
+Button Sounds – collection of professionally-recorded button clicks and presses（AI要約未生成）</description></item></channel></rss>
