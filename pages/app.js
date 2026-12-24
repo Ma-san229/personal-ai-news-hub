@@ -1,5 +1,7 @@
+import { renderDigest, safeUrl, validDate } from "./daily-view.mjs";
 const categoryLabels = { ai_seitaishi: "AI整体師向け", engineer: "エンジニア向け" };
-const storedReads = new Set(JSON.parse(localStorage.getItem("signal-shelf-read") || "[]"));
+let storedReads;
+try { storedReads = new Set(JSON.parse(localStorage.getItem("signal-shelf-read") || "[]")); } catch { storedReads = new Set(); }
 let articles = [];
 let selectedCategory = "all";
 let searchTerm = "";
@@ -28,7 +30,7 @@ function render() {
     fragment.querySelector(".published").textContent = formatDate(article.publishedAt);
     fragment.querySelector(".source").textContent = article.sourceName + (article.bookmarks == null ? "" : " · はてブ " + article.bookmarks);
     fragment.querySelector(".category").textContent = article.description || categoryLabels[article.category] || article.category;
-    const link = fragment.querySelector(".open-link"); link.href = article.url;
+    const link = fragment.querySelector(".open-link"); const url = safeUrl(article.url); if (url) link.href = url; else link.removeAttribute("href");
     fragment.querySelector(".read-toggle").addEventListener("click", () => { if (storedReads.has(article.id)) storedReads.delete(article.id); else storedReads.add(article.id); persistReads(); render(); });
     articleGrid.append(fragment);
   });
@@ -74,4 +76,24 @@ async function load() {
 document.querySelectorAll(".tab").forEach((button) => button.addEventListener("click", () => { selectedCategory = button.dataset.category; document.querySelectorAll(".tab").forEach((tab) => tab.classList.toggle("active", tab === button)); render(); }));
 document.querySelector("#searchInput").addEventListener("input", (event) => { searchTerm = event.target.value.trim(); render(); });
 document.querySelector("#clearRead").addEventListener("click", () => { storedReads.clear(); persistReads(); render(); });
+async function loadDigest() {
+  const target = document.querySelector("#dailyDigest");
+  try {
+    const index = await fetch("./data/daily-index.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw Error("index"); return r.json(); });
+    if (!validDate(index.latest)) throw Error("no report");
+    const dates = (index.dates || []).filter(validDate);
+    const requested = new URLSearchParams(location.search).get("date");
+    const date = validDate(requested) && dates.includes(requested) ? requested : index.latest;
+    const report = await fetch("./daily/" + date + ".json", { cache: "no-store" }).then((r) => { if (!r.ok) throw Error("report"); return r.json(); });
+    if (report.date !== date) throw Error("mismatched report");
+    const rawNews = await fetch("./data/news.json", {cache:"no-store"}).then((r) => r.ok ? r.json() : null).catch(() => null);
+    target.innerHTML = renderDigest(report, { articles: rawNews?.articles || [], dates });
+    target.querySelector("#digestDate")?.addEventListener("change", (event) => {
+      if (validDate(event.target.value) && dates.includes(event.target.value)) location.href = "?date=" + event.target.value + "#dailyDigest";
+    });
+  } catch {
+    target.innerHTML = '<h1>今日の技術ニュース</h1><p>日次レポートを読み込めませんでした。<a href="./daily/">アーカイブ</a>または以下のニュース一覧をご覧ください。</p>';
+  } finally { target.setAttribute("aria-busy", "false"); }
+}
+loadDigest();
 load();

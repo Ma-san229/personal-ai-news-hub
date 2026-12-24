@@ -7,6 +7,7 @@ test("Gemini success, no key, quota and unsupported numbers", async (t) => {
   t.after(() => rm(dir, { recursive: true, force: true }));
   await cp("scripts", dir + "/scripts", { recursive: true });
   await mkdir(dir + "/pages/data", { recursive: true });
+  await cp("pages/daily-view.mjs", dir + "/pages/daily-view.mjs");
   const url = "https://example.org/article";
   await writeFile(
     dir + "/pages/data/news.json",
@@ -36,7 +37,7 @@ test("Gemini success, no key, quota and unsupported numbers", async (t) => {
     ["none", "APIキー未設定"],
     ["limit", "HTTP 429"],
     ["bad", "形式不一致"],
-    ["ok", "今読む理由"],
+    ["ok", "なぜ重要なのか"],
   ]) {
     const run = (file) =>
       execFileSync(
@@ -56,6 +57,6 @@ test("Gemini success, no key, quota and unsupported numbers", async (t) => {
     const html = await readFile(dir + "/pages/daily/2026-12-24.html", "utf8");
     assert.ok(html.includes(expected), mode);
     assert.ok(html.includes(url));
-    assert.match(html, /【[SABC]】/);
+    assert.match(html, /重要度 [SABC]/);
   }
 });

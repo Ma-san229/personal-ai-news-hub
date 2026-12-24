@@ -1,6 +1,7 @@
 import { select } from "./lib/rank-articles.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { renderHtml } from "./lib/daily-render.mjs";
+import { cleanExcerpt } from "../pages/daily-view.mjs";
 
 // 日次レポート生成（AI APIなし）。pages/data/news.json の前日末までの記事から、
 // カテゴリ別の上位を選んで pages/daily/YYYY-MM-DD.{json,html} を出力する。
@@ -60,12 +61,13 @@ const pick = (category) =>
             ? "B"
             : "C",
     rankReasons: a.rankReasons,
+    sourceExcerpt: cleanExcerpt(a.description).slice(0, 220),
     facts: [a, ...a.related].map((x) => ({
       text: x.sourceName + " で確認",
       source_url: x.url,
       source_date: x.publishedAt ? ymd(x.publishedAt) : "日付未確認",
     })),
-    ...(carried.get(a.url) || { implications: [] }),
+    ...(carried.get(a.url) || { implications: [], summaryStatus: "要約未実行" }),
   }));
 
 const report = {
