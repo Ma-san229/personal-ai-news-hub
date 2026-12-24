@@ -10,8 +10,8 @@ function renderItem(it) {
   const summary = it.summary ? `<p class="why">${escapeHtml(it.summary)}</p>` : "";
   const impl = (it.implications || []).length
     ? `<ul>${it.implications.map((i) => `<li>${escapeHtml(i.text)} <span class="category-badge">${escapeHtml(i.confidence === "likely" ? "有力" : "仮説")}</span></li>`).join("")}</ul>`
-    : `<p class="muted">未作成（要約は未実行、または失敗）</p>`;
-  return `<article class="article-card"><h2>${escapeHtml(it.headline)}</h2>${summary}<h4>Facts（事実）</h4><ul>${facts}</ul><h4>Implications（示唆）</h4>${impl}</article>`;
+    : `<p class="muted">${escapeHtml(it.summaryStatus || "要約未実行")}</p>`;
+  return `<article class="article-card"><h2>${escapeHtml(it.headline)}</h2><p class="muted">${escapeHtml([it.rankScore == null ? "" : it.rankScore+"点", ...(it.rankReasons || [])].filter(Boolean).join(" · "))}</p>${summary}<h4>Facts（事実）</h4><ul>${facts}</ul><h4>Implications（示唆）</h4>${impl}</article>`;
 }
 
 export function renderHtml(report) {

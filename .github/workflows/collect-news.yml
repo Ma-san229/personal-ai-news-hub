@@ -6,7 +6,9 @@ on:
     - cron: "17 */6 * * *"
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: collect-news
@@ -14,6 +16,8 @@ concurrency:
 
 jobs:
   collect:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -46,3 +50,8 @@ jobs:
           git add pages/data/news.json pages/data/feeds.json pages/data/daily-index.json pages/daily
           git diff --cached --quiet || git commit -m "chore: refresh news feed"
           git push
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: collect
+    uses: ./.github/workflows/deploy-pages.yml

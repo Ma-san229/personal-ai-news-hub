@@ -26,7 +26,7 @@ function render() {
     fragment.querySelector("h2").textContent = article.title;
     fragment.querySelector(".url").textContent = shortUrl(article.url);
     fragment.querySelector(".published").textContent = formatDate(article.publishedAt);
-    fragment.querySelector(".source").textContent = article.sourceName;
+    fragment.querySelector(".source").textContent = article.sourceName + (article.bookmarks == null ? "" : " · はてブ " + article.bookmarks);
     fragment.querySelector(".category").textContent = article.description || categoryLabels[article.category] || article.category;
     const link = fragment.querySelector(".open-link"); link.href = article.url;
     fragment.querySelector(".read-toggle").addEventListener("click", () => { if (storedReads.has(article.id)) storedReads.delete(article.id); else storedReads.add(article.id); persistReads(); render(); });
@@ -39,7 +39,7 @@ function renderFeedSummary(feeds) {
   const target = document.querySelector("#feedSummary");
   const active = feeds.filter((feed) => feed.enabled);
   const stopped = feeds.length - active.length;
-  const tags = feeds.map((feed) => `<span class="feed-tag ${feed.enabled ? "" : "offline"}">${feed.enabled ? "●" : "○"} ${escapeHtml(feed.name)}${feed.enabled ? "" : " / 停止中"}</span>`).join("");
+  const tags = feeds.map((feed) => `<span class="feed-tag ${feed.enabled ? "" : "offline"}">${feed.enabled ? "●" : "○"} ${escapeHtml(feed.name)}${escapeHtml(" / " + (feed.lastStatus || "未取得"))}</span>`).join("");
   target.innerHTML = `<details><summary>情報源 ${active.length} 件が有効${stopped ? `（停止中・確認待ち ${stopped} 件）` : ""}</summary><div>${tags}</div></details>`;
 }
 function renderDailyLink(index) {
@@ -66,7 +66,7 @@ async function load() {
     const seen = new Set();
     articles = [...extra, ...base].filter((article) => { if (seen.has(article.url)) return false; seen.add(article.url); return true; });
     document.querySelector("#articleCount").textContent = articles.length;
-    document.querySelector("#lastUpdated").textContent = picks.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(picks.updatedAt))}` : "DATA FEED / WAITING";
+    document.querySelector("#lastUpdated").textContent = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
     document.querySelector("#countAll").textContent = count("all"); document.querySelector("#countAi").textContent = count("ai_seitaishi"); document.querySelector("#countEngineer").textContent = count("engineer");
     renderFeedSummary(feeds.feeds || []); renderDailyLink(dailyIndex); render();
   } catch (error) { articleGrid.innerHTML = '<div class="empty">ニュースデータを読み込めませんでした。次回の収集後に再試行してください。</div>'; console.error(error); }

@@ -31,3 +31,5 @@ jobs:
         run: pnpm test
       - name: Build application
         run: pnpm build
+      - name: Test static digest
+        run: node --test tests/*.test.mjs

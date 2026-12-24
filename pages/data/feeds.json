@@ -395,6 +395,276 @@
       "enabled": false,
       "lastFetchedAt": null,
       "lastStatus": "disabled"
+    },
+    {
+      "id": "digest-0",
+      "name": "はてなブックマーク",
+      "url": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-1",
+      "name": "Menthas",
+      "url": "https://menthas.com/feed",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: 配信記事を確認できず"
+    },
+    {
+      "id": "digest-2",
+      "name": "ImpressWatch",
+      "url": "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-3",
+      "name": "DevelopersIO",
+      "url": "https://dev.classmethod.jp/feed/",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-4",
+      "name": "ITmedia",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-5",
+      "name": "Qiita人気投稿",
+      "url": "https://qiita.com/popular-items/feed.atom",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-6",
+      "name": "ZDNetJapan",
+      "url": "https://japan.zdnet.com/rss/index.rdf",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 403"
+    },
+    {
+      "id": "digest-7",
+      "name": "CNETJapan",
+      "url": "https://japan.cnet.com/rss/index.rdf",
+      "category": "engineer",
+      "topic": "技術",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 403"
+    },
+    {
+      "id": "digest-8",
+      "name": "ガジェット通信",
+      "url": "https://getnews.jp/feed",
+      "category": "engineer",
+      "topic": "総合",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-9",
+      "name": "マイナビニュース",
+      "url": "https://news.mynavi.jp/rss/techplus/enterprise",
+      "category": "engineer",
+      "topic": "総合",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-10",
+      "name": "GIGAZINE",
+      "url": "https://gigazine.net/news/rss_2.0/",
+      "category": "engineer",
+      "topic": "総合",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-11",
+      "name": "Engadget日本版",
+      "url": "https://japanese.engadget.com/rss.xml",
+      "category": "engineer",
+      "topic": "端末",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 503"
+    },
+    {
+      "id": "digest-12",
+      "name": "AppBank",
+      "url": "https://www.appbank.net/feed",
+      "category": "engineer",
+      "topic": "端末",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-13",
+      "name": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/index.xml",
+      "category": "engineer",
+      "topic": "端末",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-14",
+      "name": "iPhoneMania",
+      "url": "https://iphone-mania.jp/feed/",
+      "category": "engineer",
+      "topic": "端末",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-15",
+      "name": "4Gamer.net",
+      "url": "https://www.4gamer.net/rss/index.xml",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-16",
+      "name": "gamebiz",
+      "url": "https://gamebiz.jp/feed",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 404"
+    },
+    {
+      "id": "digest-17",
+      "name": "ファミ通.com",
+      "url": "https://www.famitsu.com/feed/",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 404"
+    },
+    {
+      "id": "digest-18",
+      "name": "Game*Spark",
+      "url": "https://www.gamespark.jp/rss/index.rdf",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-19",
+      "name": "ファミ通App",
+      "url": "https://app.famitsu.com/feed/",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: 配信記事を確認できず"
+    },
+    {
+      "id": "digest-20",
+      "name": "doope!",
+      "url": "https://doope.jp/feed",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-21",
+      "name": "AUTOMATON",
+      "url": "https://automaton-media.com/feed/",
+      "category": "engineer",
+      "topic": "ゲーム",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-22",
+      "name": "TechCrunchJapan",
+      "url": "https://jp.techcrunch.com/feed/",
+      "category": "engineer",
+      "topic": "ビジネス",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 503"
+    },
+    {
+      "id": "digest-23",
+      "name": "ライフハッカー日本版",
+      "url": "https://www.lifehacker.jp/feed/index.xml",
+      "category": "engineer",
+      "topic": "ビジネス",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-24",
+      "name": "BusinessInsiderJapan",
+      "url": "https://www.businessinsider.jp/feed/index.xml",
+      "category": "engineer",
+      "topic": "ビジネス",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "pending"
+    },
+    {
+      "id": "digest-25",
+      "name": "Techable",
+      "url": "https://techable.jp/feed/",
+      "category": "engineer",
+      "topic": "ビジネス",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 403"
+    },
+    {
+      "id": "digest-26",
+      "name": "ハーバー・ビジネス・オンライン",
+      "url": "https://hbol.jp/feed",
+      "category": "engineer",
+      "topic": "ビジネス",
+      "enabled": false,
+      "lastFetchedAt": null,
+      "lastStatus": "disabled: HTTP 403"
     }
   ]
 }

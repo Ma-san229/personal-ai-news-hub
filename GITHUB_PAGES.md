@@ -1,6 +1,6 @@
 # GitHub Pages版の運用
 
-GitHub Pages版は、DBを使わない静的ニュースポータルです。GitHub ActionsがRSS / Atomを6時間ごとに取得し、`pages/data/news.json` と `pages/data/feeds.json` を更新してコミットします。そのコミットを契機に、別のGitHub Actionsが `pages/` をGitHub Pagesへ公開します。
+GitHub Pages版は、DBを使わない静的ニュースポータルです。GitHub ActionsがRSS / Atomを6時間ごとに取得し、`pages/data/news.json` と `pages/data/feeds.json` を更新してコミットします。mainで収集に成功すると、後続ジョブが公開処理を直接呼び出し、 `pages/` をGitHub Pagesへ公開します。
 
 ## 公開URL
 
@@ -19,6 +19,10 @@ GitHub Pages版は、DBを使わない静的ニュースポータルです。Git
 
 ## 手動実行
 
-GitHubの **Actions** タブから **Collect RSS News** を選び、**Run workflow** を実行すると即時に記事を更新できます。更新後のコミットにより、GitHub Pagesも自動公開されます。
+GitHubの **Actions** タブから **Collect RSS News** を選び、**Run workflow** を実行すると即時に記事を更新できます。mainでの収集成功後に、GitHub Pagesも自動公開されます。
 
 > GitHub Actionsのスケジュール実行はGitHub側で遅延する場合があります。更新を急ぐ場合は手動実行を使用してください。
+
+## 日報の検証
+日本時間の前日末まで36時間を対象に、人気30、鮮度25、関連性30、公式性15の配点で選ぶ。はてブ件数がなければ残り70点を100点換算する。タイトルの表記揺れを除いてまとめ、同じホストからは2件まで。まとめサイトのEngineer's Digestは一覧に残す。媒体ごとに最新7件を優先して計500件を保持する。
+node --test tests/*.test.mjs で確認。障害時は前回成功版を維持し、必要に応じて変更PRをrevertする。
