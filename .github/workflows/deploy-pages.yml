@@ -6,6 +6,7 @@ on:
     paths:
       - "pages/**"
       - ".github/workflows/deploy-pages.yml"
+  workflow_call:
   workflow_dispatch:
 
 permissions:
@@ -26,6 +27,8 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload static portal
