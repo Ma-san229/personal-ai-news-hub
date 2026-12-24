@@ -665,6 +665,15 @@
       "enabled": false,
       "lastFetchedAt": null,
       "lastStatus": "disabled: HTTP 403"
+    },
+    {
+      "id": "tbrf-yamadashy-aggregate",
+      "name": "企業テックブログRSS（yamadashy）",
+      "url": "https://yamadashy.github.io/tech-blog-rss-feed/feeds/rss.xml",
+      "category": "engineer",
+      "enabled": true,
+      "lastFetchedAt": null,
+      "lastStatus": "未取得"
     }
   ]
 }

@@ -15,7 +15,10 @@ export function merge(previous, incoming, now) {
       continue;
     }
     const old = map.get(key);
-    const primary = old && a.feedId === "digest-0" ? old : a;
+    const primary = old && (
+      a.feedId === "digest-0" ||
+      (a.feedId === "tbrf-yamadashy-aggregate" && old.feedId !== "tbrf-yamadashy-aggregate")
+    ) ? old : a;
     map.set(key, {
       ...primary,
       id: old?.id ?? a.id,
