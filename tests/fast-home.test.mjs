@@ -1,5 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { pathToFileURL } from "node:url";
+import { join } from "node:path";
 
 class Node {
   constructor(){this.children=[];this.options=[];this.handlers={};this.hidden=false;this.value="";this.nodes=new Map();this.classList={toggle(){}};}
@@ -42,7 +44,7 @@ test("homepage shows daily report before delayed full news; fetches shared, list
       path.includes("/daily/")?{date:"2026-12-24",sections:[{id:"engineer",items:[{headline:"Cloudflare Workers API fixture",sourceExcerpt:"Cloudflare Workers APIのリリース情報です。動作を確認できます。",sourceMetadata:{tags:["ゲーム"]},facts:[{source_url:"https://example.org/0",source_date:"2026-12-24"}]}]}]}:
       path.includes("feeds.json")?{feeds:[]}:{articles:[]});
   };
-  await import("../pages/app.js");
+  await import(process.env.SIGNAL_SHELF_ARTIFACT ? pathToFileURL(join(process.env.SIGNAL_SHELF_ARTIFACT,"app.js")).href : "../pages/app.js");
   const digest=document.querySelector("#dailyDigest"),grid=document.querySelector("#articleGrid");
   await wait(()=>digest.innerHTML.includes("API fixture"));
   assert.equal(grid.children.length,0);
