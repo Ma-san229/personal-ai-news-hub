@@ -36,7 +36,11 @@ test("Pages deployment artifact minifies CSS and bundles only the three entry UR
     assert.ok(m.artifactBytes<m.originalBytes);assert.ok(m.artifactGzipBytes<m.originalGzipBytes);
   }
   console.log("Pages artifact metrics",JSON.stringify(metrics));
-  const smoke=execFileSync(process.execPath,["--experimental-default-type=module","--test","tests/fast-home.test.mjs","tests/published-entrypoints.test.mjs"],{encoding:"utf8",env:{...process.env,SIGNAL_SHELF_ARTIFACT:output}});
+  const smokeEnv={...process.env,SIGNAL_SHELF_ARTIFACT:output};
+  delete smokeEnv.NODE_TEST_CONTEXT;
+  const smoke=execFileSync(process.execPath,["--experimental-default-type=module","--test","tests/fast-home.test.mjs","tests/published-entrypoints.test.mjs"],{encoding:"utf8",env:smokeEnv});
+  assert.match(smoke,/# pass 6\b/);
+  assert.match(smoke,/# fail 0\b/);
   console.log(smoke);
   const minified=await readFile(join(output,"styles.css"));
   assert.ok(metrics.inlineCssTrial.inlineWarmHtmlGzipBytes>metrics.inlineCssTrial.externalWarmHtmlGzipBytes);
