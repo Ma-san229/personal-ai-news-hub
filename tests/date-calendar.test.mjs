@@ -33,7 +33,7 @@ test("empty index keeps current report, unknown and zero counts remain distinct"
 });
 test("entry renderer preserves digest anchors and renders calendar on historical pages",()=>{
  const body=renderDigest({date:"2026-12-25",sections:[{items:[{headline:"旧記事",facts:[]}]}]},{root:"../",dates:["2026-12-24"]});
- assert.match(body,/<h1>2026年12月25日の技術ニュース<\/h1>/);assert.match(body,/class="digest-layout"/);assert.match(body,/id="dateCalendar"/);
+ assert.match(body,/<h1>2026年12月25日の技術ニュース<\/h1>/);assert.match(body,/class="digest-layout"/);assert.match(body,/<h2>最近の発行日<\/h2>/);assert.doesNotMatch(body,/<h3>最近の発行日<\/h3>/);assert.match(body,/id="dateCalendar"/);
  assert.match(body,/id="topic-0-0"/);assert.match(body,/id="digestDate"/);
  assert.match(body,/過去の要約一覧/);assert.match(body,/タグなし/);
  assert.match(body,/\.\.\/\?date=2026-12-24#dailyDigest/);

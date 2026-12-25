@@ -1,6 +1,6 @@
 import { fetchJson } from "./news-data.mjs";
-import { bindAdoptions } from "./adoption-ui.mjs";
-import { renderDigest, enrichDigest, needsDigestEnrichment, safeUrl, validDate } from "./daily-view.mjs";
+import { installDailyNavigation } from "./daily-navigation.mjs";
+import { safeUrl } from "./daily-view.mjs";
 import { classifyGenre, genreLabel, GENRES, cleanListingExcerpt } from "./editorial-picks.mjs";
 import { articleTags, tagCounts, matchesNews, TAGS } from "./article-tags.mjs";
 let storedReads;
@@ -11,6 +11,8 @@ let searchTerm = "";
 const PAGE_SIZE = 40;
 let displayLimit = PAGE_SIZE;
 let loaded = false;
+let displayedReportDate="", feedStatus="DATA FEED / LOADING";
+function refreshHeader(){document.querySelector("#lastUpdated").textContent = allPanel.hidden ? (displayedReportDate ? "DAILY / "+displayedReportDate : "DAILY / LOADING") : feedStatus;}
 const moreButton = document.querySelector("#moreArticles");
 let listStarted = false;
 const dailyPanel = document.querySelector('#dailyDigest');
@@ -90,7 +92,8 @@ async function load() {
     const seen = new Set();
     articles = [...extra, ...base].filter((article) => { if (seen.has(article.url)) return false; seen.add(article.url); return true; }).map(article => ({...article, genreId: classifyGenre(article), articleTags: articleTags(article)}));
     document.querySelector("#articleCount").textContent = articles.length;
-    document.querySelector("#lastUpdated").textContent = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
+    feedStatus = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
+    refreshHeader();
     for (const option of document.querySelector("#genreFilter").options) option.textContent = `${option.value === "all" ? "すべて" : genreLabel(option.value)}（${count(option.value)}件）`;
     for (const [tag,total] of tagCounts(articles)) tagFilter.add(new Option("#" + tag + "（" + total + "件）", tag));
     if (selectedTag && !Array.from(tagFilter.options).some(option=>option.value===selectedTag)) tagFilter.add(new Option("#" + selectedTag + "（0件）",selectedTag));
@@ -115,36 +118,11 @@ for (const [id,label] of GENRES) genreFilter.add(new Option(label,id));
 genreFilter.addEventListener("change", () => { selectedCategory = genreFilter.value; displayLimit = PAGE_SIZE; render(); });
 document.querySelector("#searchInput").addEventListener("input", (event) => { searchTerm = event.target.value.trim(); displayLimit = PAGE_SIZE; render(); });
 document.querySelector("#clearRead").addEventListener("click", () => { storedReads.clear(); persistReads(); render(); });
-async function loadDigest() {
-  const target = document.querySelector("#dailyDigest");
-  try {
-    const index = await fetchJson("./data/daily-index.json");
-    renderDailyLink(index);
-    if (!validDate(index.latest)) throw Error("no report");
-    const dates = (index.dates || []).filter(validDate);
-    const requested = new URLSearchParams(location.search).get("date");
-    const date = validDate(requested) && dates.includes(requested) ? requested : index.latest;
-    const report = await fetchJson("./daily/" + date + ".json");
-    if (report.date !== date) throw Error("mismatched report");
-    target.innerHTML = renderDigest(report, { dates, month:new URLSearchParams(location.search).get("month")||"", counts:index.counts||{} });
-    bindAdoptions(target);
-    if (needsDigestEnrichment(report)) {
-      fetchJson("./data/news.json", {priority:"low"}).then(news=>enrichDigest(target, report, news.articles||[])).catch(()=>{});
-    }
-    const calendar=target.querySelector("#dateCalendar");
-    if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
-    if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
-    target.querySelector("#digestDate")?.addEventListener("change", (event) => {
-      if (validDate(event.target.value) && dates.includes(event.target.value)) location.href = "?date=" + event.target.value + "#dailyDigest";
-    });
-  } catch {
-    target.innerHTML = '<h1>今日の技術ニュース</h1><p>日次レポートを読み込めませんでした。<a href="./daily/">アーカイブ</a>または「すべてのニュース」タブをご覧ください。</p>';
-  } finally { target.setAttribute("aria-busy", "false"); }
-}
 moreButton.addEventListener("click", () => { displayLimit += PAGE_SIZE; render(); if (moreButton.hidden) articleGrid.lastElementChild?.querySelector(".open-link")?.focus(); });
 function showTab(all) {
   dailyPanel.hidden = all;
   allPanel.hidden = !all;
+  refreshHeader();
   dailyTab.setAttribute("aria-pressed",String(!all));
   allTab.setAttribute("aria-pressed",String(all));
   if(all && !listStarted) {
@@ -163,4 +141,4 @@ allTab.addEventListener("click",()=>changeTab(true));
 window.addEventListener("popstate",tabFromLocation);
 window.addEventListener("hashchange",tabFromLocation);
 tabFromLocation();
-loadDigest();
+installDailyNavigation({target:dailyPanel,onIndex:renderDailyLink,onReport:date=>{displayedReportDate=date;refreshHeader();}});
