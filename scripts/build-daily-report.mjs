@@ -35,6 +35,7 @@ for (const s of previous?.sections || []) {
       carried.set(url, {
         headline: it.headline,
         summary: it.summary,
+        ...(it.structuredSummary ? { structuredSummary: it.structuredSummary } : {}),
         reportedFact: it.reportedFact,
         why_it_matters: it.why_it_matters,
         implications: it.implications || [],

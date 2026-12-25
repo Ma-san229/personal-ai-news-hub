@@ -54,6 +54,7 @@ test('offline collection handles RDF, RSS, Atom and failed feeds',async t=>{
   await cp('pages/daily-view.mjs',root+'/pages/daily-view.mjs');
   await cp('pages/editorial-picks.mjs',root+'/pages/editorial-picks.mjs');
   await cp('pages/article-tags.mjs',root+'/pages/article-tags.mjs');
+  await cp('pages/structured-summary-view.mjs',root+'/pages/structured-summary-view.mjs');
   const feeds=['rdf','rss','atom','404','timeout','bad','tbrf-yamadashy-aggregate'].map(id=>({id,name:id,url:id,enabled:true,category:'engineer'}));
   await writeFile(root+'/pages/data/feeds.json',JSON.stringify({feeds}));
   await writeFile(root+'/pages/data/news.json','{}');
