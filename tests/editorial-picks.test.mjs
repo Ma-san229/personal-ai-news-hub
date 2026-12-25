@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { editorialProfile, selectPickups, classifyGenre } from "../pages/editorial-picks.mjs";
+import { editorialProfile, selectPickups, classifyGenre, cleanListingExcerpt, GENRES } from "../pages/editorial-picks.mjs";
 import { renderDigest } from "../pages/daily-view.mjs";
 const date = "2026-12-25";
 const sample = (headline, slug, extra = {}) => ({
@@ -49,4 +49,39 @@ test("genre classification uses content not old category IDs; legacy anchors and
   assert.equal(classifyGenre({title:"Terraformのクラウド運用"}),"cloud");
   const html=renderDigest({date,sections:[{id:"ai_seitaishi",label:"AI整体師向け",items:[sample("OAuth認証の実装","a")]},{id:"engineer",label:"エンジニア向け",items:[sample("一般的な記事","b")]}]});
   assert.doesNotMatch(html,/AI整体師/); assert.match(html,/セキュリティ（1件）/); assert.match(html,/その他・未分類（1件）/);assert.match(html,/id="topic-0-0"/);assert.match(html,/id="topic-1-0"/);
+});
+
+test("expanded genres classify clear titles and narrow metadata; uncertain stays other",()=>{
+  const cases=[
+   [{title:"OpenAI APIレート制限を3段階へ"},"bigtech"],
+   [{title:"EmbeddingGemma 2"},"data"],
+   [{title:"PyCaretとMLflowで機械学習の実験を記録する"},"data"],
+   [{title:"PostgreSQLでスロークエリを発見する"},"data"],
+   [{title:"AirbyteによるETL環境構築"},"data"],
+   [{title:"CSSアニメーション技法"},"development"],
+   [{title:"Highlights from Git 2.98"},"tools"],
+   [{title:"GitHub公式の発表"},"tools"],
+   [{title:"みんなで遊ぶ新作",topic:"ゲーム",description:"AI技術についても記載"},"gaming"],
+   [{title:"不正アクセスで情報漏えい",topic:"ゲーム"},"security"],
+   [{title:"モバイルバッテリーのセール",topic:"端末"},"hardware"],
+   [{title:"収納ラックのセール",topic:"ビジネス"},"retail"],
+   [{title:"新卒エンジニアの研修"},"business"],
+   [{headline:"Title without product names",facts:[{text:"OpenAI News で確認"}]},"bigtech"],
+   [{title:"AIの話題",category:"engineer",sourceName:"はてなブックマーク",topic:"技術",description:"今話題のAIについて説明します。"},"other"],
+   [{title:"何かを試す",sourceName:"Tech Blog",description:"機械学習のモデルを実験する。"},"data"],
+   [{title:"何かを試す",sourceName:"Tech Blog",description:"機械学習"},"other"],
+   [{title:"今日の出来事",sourceName:"Tech Blog",description:"あ".repeat(650)+"機械学習のモデルを実験する。"},"other"],
+   [{title:"一般記事",topic:"端末",description:"データベースを学習する"},"other"]
+  ];
+  for(const [item,expected] of cases) assert.equal(classifyGenre(item),expected,item.title||item.headline);
+  assert.equal(new Set(GENRES.map(([id])=>id)).size,GENRES.length);
+});
+test("all-news excerpt removes markup/scripts and decodes entities safely, with length limit",()=>{
+  assert.equal(cleanListingExcerpt('<p><img src="foo" onerror="alert(1)"> Hello &amp; &#x65E5;&#26412;</p><script>hidden()</script><style>also hidden</style>'),"Hello & 日本");
+  assert.equal(cleanListingExcerpt('&lt;script&gt;bad()&lt;/script&gt;&lt;img src=x&gt;本文'),"本文");
+  assert.equal(cleanListingExcerpt("&#9999999; &#xD800;"),"");
+  assert.equal(cleanListingExcerpt("abc<script>hidden"),"abc");
+  assert.equal(cleanListingExcerpt("あ".repeat(300)).length,241);
+  assert.equal(Array.from(cleanListingExcerpt("😀".repeat(300))).length,241);
+  assert.equal(cleanListingExcerpt(null),"");
 });
