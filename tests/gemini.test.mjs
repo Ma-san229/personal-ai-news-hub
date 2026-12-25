@@ -8,6 +8,7 @@ test("Gemini success, no key, quota and unsupported numbers", async (t) => {
   await cp("scripts", dir + "/scripts", { recursive: true });
   await mkdir(dir + "/pages/data", { recursive: true });
   await cp("pages/daily-view.mjs", dir + "/pages/daily-view.mjs");
+  await cp("pages/editorial-picks.mjs", dir + "/pages/editorial-picks.mjs");
   const url = "https://example.org/article";
   await writeFile(
     dir + "/pages/data/news.json",

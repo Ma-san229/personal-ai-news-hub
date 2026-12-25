@@ -45,3 +45,21 @@ button { cursor:pointer; }
 #allNews .signal-panel{box-shadow:none;min-height:0;padding:12px}#allNews .signal-panel strong{font-size:30px;margin-top:10px}#allNews .meter{display:none}
 @media(max-width:640px){.daily-digest{padding-top:22px}.digest-card{padding:16px}.digest-toc{padding:12px 15px}.digest-nav{gap:8px 12px}.digest-summary{font-size:15px}}
 #dailyArchive{list-style:none;padding:0}#dailyArchive li{border-bottom:1px solid var(--line);padding:12px 0}#dailyArchive a{color:var(--pine);font-weight:600}
+
+/* Editorial picks: compact, accessible reading without hiding original articles. */
+.editorial-picks { margin: 26px 0; padding: 20px; background: #eff5e9; border: 1px solid #9bb8a6; border-radius: 12px; }
+.editorial-picks > h2 { margin: 0 0 8px; font-size: 22px; }
+.editorial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,340px),1fr)); gap: 14px; }
+.editorial-card { min-width:0; padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); overflow-wrap:anywhere; }
+.editorial-card h3 { margin: 10px 0; font-size: 20px; line-height: 1.5; }
+.editorial-card a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+.editorial-card a:focus-visible { outline: 2px solid var(--pine); outline-offset: 3px; }
+.editorial-card p,.editorial-related li { line-height: 1.7; font-size: 15px; }
+.editorial-reasons { color:#375e4d; }
+.editorial-related { border-top:1px solid var(--line); padding-top:10px; }
+.editorial-related h4 { margin:0; }
+.editorial-related ul { margin:8px 0 0; padding-left:20px; }
+.editorial-related li+li { margin-top:10px; }
+@media(max-width:600px){.editorial-picks{padding:12px}.editorial-card{padding:14px}.editorial-card h3{font-size:18px}}
+
+.genre-nav ul{display:flex;flex-wrap:wrap;list-style:none;gap:8px;padding:0}.genre-nav a{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:8px;color:var(--pine);text-decoration:underline}.genre-filter{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.genre-filter select{font:inherit;max-width:100%;padding:8px;border:1px solid var(--line);border-radius:5px;background:var(--paper);color:var(--pine)}.digest-group{scroll-margin-top:10px}

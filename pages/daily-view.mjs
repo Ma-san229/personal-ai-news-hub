@@ -1,3 +1,5 @@
+import { selectPickups, classifyGenre, GENRES } from "./editorial-picks.mjs";
+
 export const escapeHtml = (value) => String(value ?? "")
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
   .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
@@ -41,6 +43,8 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
     items: (Array.isArray(s.items) ? s.items : []).map((it, j) => ({ ...it, anchor: "topic-" + i + "-" + j }))
   }));
   const items = groups.flatMap((g) => g.items);
+  const genres = GENRES.map(([id,label]) => ({id,label,items:items.filter(it => classifyGenre(it)===id)}));
+  const genreNav = '<nav class="genre-nav" aria-label="ジャンル別目次"><h2>ジャンル別に読む</h2><ul>' + genres.map(g=> '<li><a href="#genre-'+g.id+'">'+escapeHtml(g.label)+'（'+g.items.length+'件）</a></li>').join("") + '</ul></nav>';
   const summarized = items.filter((it) => String(it.summary || "").trim()).length;
   const archiveDates = [...new Set([report.date, ...dates.filter(validDate)])].sort().reverse();
   const idx = archiveDates.indexOf(report.date);
@@ -53,9 +57,27 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       '<option value="' + d + '"' + (d === report.date ? " selected" : "") + '>' + d + '</option>'
     ).join("") + '</select></label><a href="' + root + 'daily/">過去の要約一覧</a><a href="' + root + 'review.html">週次・月次の振り返り</a><a href="' + root + 'rss.xml">RSS</a>' +
     '</nav>';
-  const list = items.length ? '<nav class="digest-toc" aria-label="今日のトピック"><h2>今日のトピック</h2><ol>' +
+  const list = items.length ? '<nav id="all-digest-topics" class="digest-toc" aria-label="今日のトピック"><h2>今日のトピック</h2><ol>' +
     items.map((it) => '<li><a href="#' + it.anchor + '">' + escapeHtml(it.headline || "無題") + '</a></li>').join("") +
-    '</ol></nav>' : '<p class="digest-empty">対象期間の記事はありません。</p>';
+    '</ol></nav>' : '<p id="all-digest-topics" class="digest-empty">対象期間の記事はありません。</p>';
+
+  const picks = selectPickups(items, report.date);
+  const pickSection = '<section class="editorial-picks" aria-labelledby="editorial-title"><h2 id="editorial-title">今日のピックアップ</h2>' +
+    '<p class="muted">技術テーマ・実務性・根拠の有無・更新性・鮮度で選定。関連記事は同じ具体的なテーマに限定しています。</p>' +
+    (picks.length ? '<div class="editorial-grid">' + picks.map(p => {
+      const it = p.item;
+      const body = String(it.summary || "").trim() || shortExcerpt(it.sourceExcerpt);
+      return '<article class="editorial-card"><div class="digest-meta"><span class="digest-tag">' + escapeHtml(p.topics[0]) + '</span><span>選定 ' + p.score + '/100</span></div>' +
+        '<h3><a href="#' + it.anchor + '">' + escapeHtml(it.headline || "無題") + '</a></h3>' +
+        '<p class="editorial-excerpt"><small>' + (it.summary ? "AI要約（原文要確認）" : "配信元抜粋（AI要約ではありません）") + '</small><br>' + escapeHtml(body) + '</p>' +
+        '<p class="editorial-reasons"><strong>選定理由</strong> ' + escapeHtml(p.reasons.join(" · ")) + '</p>' +
+        '<p><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(p.url) + '">原文を読む</a> <span class="muted">' + escapeHtml(p.source.text || "出典") + ' · ' + escapeHtml(p.source.source_date || "日付不明") + '</span></p>' +
+        (p.related.length ? '<div class="editorial-related"><h4>関連記事（' + p.related.length + '件）</h4><ul>' +
+          p.related.map(r => '<li><a href="#' + r.item.anchor + '">' + escapeHtml(r.item.headline || "無題") + '</a><br><small>' + escapeHtml(r.relationship) + ' · ' + escapeHtml(r.source.text || "出典") + ' · ' + escapeHtml(r.source.source_date || "日付不明") +
+          ' · <a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(r.url) + '">原文</a></small></li>').join("") + '</ul></div>' :
+          '<p class="muted">同テーマの関連記事はありません。</p>') + '</article>';
+    }).join("") + '</div>' : '<p class="muted">選定基準を満たす記事がありません。下の全記事からご確認ください。</p>') +
+    '<p><a href="#all-digest-topics">全記事の目次</a></p></section>';
 
   function renderItem(it, category) {
     const importance = /^[SABC]$/.test(it.importance) ? it.importance : null;
@@ -87,12 +109,12 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       detail + (sourceLinks ? '<ul class="digest-sources">' + sourceLinks + '</ul>' : '') + adoptButton +
       '</article>';
   }
-  const content = groups.map((g) => '<section class="digest-group"><h2>' + escapeHtml(g.label) + '</h2>' +
+  const content = genres.map((g) => '<section class="digest-group" id="genre-' + g.id + '"><h2>' + escapeHtml(g.label) + '</h2>' +
     (g.items.length ? g.items.map((it) => renderItem(it,g.label)).join("") : '<p class="muted">該当記事なし</p>') + '</section>').join("");
-  const tags = groups.filter((g) => g.items.length).map((g) => '<span class="digest-tag">' + escapeHtml(g.label) + '</span>').join("");
+  const tags = genres.filter((g) => g.items.length).map((g) => '<span class="digest-tag">' + escapeHtml(g.label) + '</span>').join("");
   const note = report.summarizedBy
     ? '要約・示唆: ' + escapeHtml(report.summarizedBy) + '（自動生成・原文要確認）'
     : 'AI要約が未生成の記事は、出典と利用可能な抜粋を表示しています。';
   return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>今日の技術ニュース</h1><div class="digest-meta">' + tags +
-    '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + list + content;
+    '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + pickSection + genreNav + list + content;
 }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="AI整体師向け・エンジニア向けのニュースを定期収集する個人用ニュースポータル" />
+    <meta name="description" content="AI・ソフトウェア開発・技術ジャンル別ニュースを定期収集する個人用ニュースポータル" />
     <title>Signal Shelf — Personal AI News</title>
     <link rel="alternate" type="application/rss+xml" title="Signal Shelf 技術ニュース" href="./rss.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,11 +38,7 @@
       </section>
 
       <section class="controls" aria-label="記事を絞り込む">
-        <div class="category-tabs" role="group" aria-label="カテゴリ">
-          <button class="tab active" data-category="all">すべて <span id="countAll">0</span></button>
-          <button class="tab" data-category="ai_seitaishi">AI整体師向け <span id="countAi">0</span></button>
-          <button class="tab" data-category="engineer">エンジニア向け <span id="countEngineer">0</span></button>
-        </div>
+        <label class="genre-filter">ジャンル <select id="genreFilter"><option value="all">すべて</option></select></label>
         <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・ソース名・URLを検索" autocomplete="off" /></label>
       </section>
 
@@ -62,7 +58,7 @@
           <div><dt>URL</dt><dd class="url"></dd></div>
           <div><dt>公開日</dt><dd class="published"></dd></div>
           <div><dt>ソース名</dt><dd class="source"></dd></div>
-          <div><dt>カテゴリ</dt><dd class="category"></dd></div>
+          <div><dt>配信元抜粋</dt><dd class="category"></dd></div>
         </dl>
         <a class="open-link" target="_blank" rel="noreferrer">元記事を開く <span>↗</span></a>
       </article>

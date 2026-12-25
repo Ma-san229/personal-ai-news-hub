@@ -1,6 +1,6 @@
 import { bindAdoptions } from "./adoption-ui.mjs";
 import { renderDigest, safeUrl, validDate } from "./daily-view.mjs";
-const categoryLabels = { ai_seitaishi: "AI整体師向け", engineer: "エンジニア向け" };
+import { classifyGenre, genreLabel, GENRES } from "./editorial-picks.mjs";
 let storedReads;
 try { storedReads = new Set(JSON.parse(localStorage.getItem("signal-shelf-read") || "[]")); } catch { storedReads = new Set(); }
 let articles = [];
@@ -15,7 +15,7 @@ const escapeHtml = (value) => String(value ?? "").replace(/&/g, "&amp;").replace
 function persistReads() { localStorage.setItem("signal-shelf-read", JSON.stringify([...storedReads])); }
 function render() {
   const query = searchTerm.toLocaleLowerCase("ja-JP");
-  const visible = articles.filter((article) => (selectedCategory === "all" || article.category === selectedCategory) && [article.title, article.sourceName, article.url, article.description || ""].join(" ").toLocaleLowerCase("ja-JP").includes(query));
+  const visible = articles.filter((article) => (selectedCategory === "all" || classifyGenre(article) === selectedCategory) && [article.title, article.sourceName, article.url, article.description || ""].join(" ").toLocaleLowerCase("ja-JP").includes(query));
   articleGrid.innerHTML = "";
   document.querySelector("#resultLabel").textContent = `${visible.length} 件のシグナルを表示`;
   if (!visible.length) { articleGrid.innerHTML = '<div class="empty">条件に一致する記事はありません。情報源または検索条件を確認してください。</div>'; return; }
@@ -25,19 +25,19 @@ function render() {
     const card = fragment.querySelector(".article-card");
     const read = storedReads.has(article.id);
     card.classList.toggle("is-read", read);
-    fragment.querySelector(".category-badge").textContent = categoryLabels[article.category] || article.category;
+    fragment.querySelector(".category-badge").textContent = genreLabel(classifyGenre(article));
     fragment.querySelector("h2").textContent = article.title;
     fragment.querySelector(".url").textContent = shortUrl(article.url);
     fragment.querySelector(".published").textContent = formatDate(article.publishedAt);
     fragment.querySelector(".source").textContent = article.sourceName + (article.bookmarks == null ? "" : " · はてブ " + article.bookmarks);
-    fragment.querySelector(".category").textContent = article.description || categoryLabels[article.category] || article.category;
+    fragment.querySelector(".category").textContent = article.description || genreLabel(classifyGenre(article));
     const link = fragment.querySelector(".open-link"); const url = safeUrl(article.url); if (url) link.href = url; else link.removeAttribute("href");
     fragment.querySelector(".read-toggle").addEventListener("click", () => { if (storedReads.has(article.id)) storedReads.delete(article.id); else storedReads.add(article.id); persistReads(); render(); });
     articleGrid.append(fragment);
   });
 }
 
-function count(category) { return category === "all" ? articles.length : articles.filter((article) => article.category === category).length; }
+function count(category) { return category === "all" ? articles.length : articles.filter((article) => classifyGenre(article) === category).length; }
 function renderFeedSummary(feeds) {
   const target = document.querySelector("#feedSummary");
   const active = feeds.filter((feed) => feed.enabled);
@@ -70,11 +70,13 @@ async function load() {
     articles = [...extra, ...base].filter((article) => { if (seen.has(article.url)) return false; seen.add(article.url); return true; });
     document.querySelector("#articleCount").textContent = articles.length;
     document.querySelector("#lastUpdated").textContent = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
-    document.querySelector("#countAll").textContent = count("all"); document.querySelector("#countAi").textContent = count("ai_seitaishi"); document.querySelector("#countEngineer").textContent = count("engineer");
+    for (const option of document.querySelector("#genreFilter").options) option.textContent = `${option.value === "all" ? "すべて" : genreLabel(option.value)}（${count(option.value)}件）`;
     renderFeedSummary(feeds.feeds || []); renderDailyLink(dailyIndex); render();
   } catch (error) { articleGrid.innerHTML = '<div class="empty">ニュースデータを読み込めませんでした。次回の収集後に再試行してください。</div>'; console.error(error); }
 }
-document.querySelectorAll(".tab").forEach((button) => button.addEventListener("click", () => { selectedCategory = button.dataset.category; document.querySelectorAll(".tab").forEach((tab) => tab.classList.toggle("active", tab === button)); render(); }));
+const genreFilter = document.querySelector("#genreFilter");
+for (const [id,label] of GENRES) genreFilter.add(new Option(label,id));
+genreFilter.addEventListener("change", () => { selectedCategory = genreFilter.value; render(); });
 document.querySelector("#searchInput").addEventListener("input", (event) => { searchTerm = event.target.value.trim(); render(); });
 document.querySelector("#clearRead").addEventListener("click", () => { storedReads.clear(); persistReads(); render(); });
 async function loadDigest() {
