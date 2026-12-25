@@ -1,4 +1,5 @@
 import { safeUrl, validDate } from "./daily-view.mjs";
+import { classifyGenre, genreLabel } from "./editorial-picks.mjs";
 
 export function reportPeriod(latest, kind) {
   if (!validDate(latest)) throw Error("invalid report date");
@@ -38,7 +39,7 @@ export function aggregateReports(dates, reports) {
       for (const item of Array.isArray(section.items) ? section.items : []) {
         const url = articleKey(item?.facts?.[0]?.source_url);
         if (!url) continue;
-        const candidate = {url, date: report.date, title: String(item.headline || "無題"), category: String(section.label || section.id || "その他"), summary: String(item.summary || ""), host: new URL(url).hostname, summarizedBy: item.summary ? String(report.summarizedBy || "") : ""};
+        const candidate = {url, date: report.date, title: String(item.headline || "無題"), category: genreLabel(classifyGenre(item)), summary: String(item.summary || ""), host: new URL(url).hostname, summarizedBy: item.summary ? String(report.summarizedBy || "") : ""};
         const old = items.get(url);
         if (!old || (candidate.summary && !old.summary) || (Boolean(candidate.summary) === Boolean(old.summary) && candidate.date > old.date)) items.set(url, candidate);
       }
