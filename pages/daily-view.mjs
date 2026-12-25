@@ -38,7 +38,54 @@ const shortExcerpt = (value) => {
   return s.length < 30 ? "" : s.slice(0, 180) + (s.length > 180 ? "…" : "");
 };
 
-export function renderDigest(report, { articles = [], dates = [], root = "./" } = {}) {
+// Calendar is derived only from the published report index. Month browsing
+// changes the URL (not the selected report), so browser Back works naturally.
+export function calendarModel(current, dates = [], requestedMonth = "") {
+  if (!validDate(current)) throw new Error("Invalid report date");
+  const all = [...new Set([current,...(Array.isArray(dates)?dates:[]).filter(validDate)])].sort().reverse();
+  const months = [...new Set(all.map(d=>d.slice(0,7)))];
+  const month = months.includes(requestedMonth) ? requestedMonth : current.slice(0,7);
+  const index = months.indexOf(month);
+  const year = Number(month.slice(0,4)), m = Number(month.slice(5,7));
+  const first = new Date(month+"-01T00:00:00Z").getUTCDay();
+  const days = new Date(Date.UTC(year,m,0)).getUTCDate();
+  const monthDays = all.filter(d=>d.startsWith(month+"-"));
+  const set = new Set(monthDays);
+  const cells = Array.from({length:first+days},(_,i)=>{
+    if(i<first)return null;
+    const day=i-first+1,date=month+"-"+String(day).padStart(2,"0");
+    return {day,date,available:set.has(date),selected:date===current};
+  });
+  while(cells.length%7)cells.push(null);
+  return {all,months,month,monthDays,cells,older:months[index+1],newer:months[index-1]};
+}
+
+export function renderDateCalendar(current, dates, {root="./",month="",counts={},currentCount}={}) {
+  const c = calendarModel(current,dates,month);
+  const path = date => root+"?date="+date+"#dailyDigest";
+  const monthPath = value => root+"?date="+current+"&amp;month="+value+"#dateCalendar";
+  const label = value => Number(value.slice(0,4))+"年"+Number(value.slice(5,7))+"月";
+  const monthLink = (value, caption) => value ? '<a href="'+monthPath(value)+'" aria-label="'+caption+'">'+caption+'</a>' : '<span aria-disabled="true">'+caption+'</span>';
+  const count = date => date===current && Number.isInteger(currentCount) && currentCount>=0 ? currentCount : Number.isInteger(counts?.[date])&&counts[date]>=0 ? counts[date] : null;
+  const dateLink = date => '<a href="'+path(date)+'"'+(date===current?' aria-current="date"':'')+'>'+date+(count(date)===null?'':' <small>'+count(date)+'記事</small>')+'</a>';
+  const calendar = '<table class="date-calendar" aria-label="'+label(c.month)+'の公開日"><thead><tr>'+["日","月","火","水","木","金","土"].map(x=>'<th scope="col">'+x+'</th>').join("")+'</tr></thead><tbody>'+
+    Array.from({length:c.cells.length/7},(_,i)=>'<tr>'+c.cells.slice(i*7,i*7+7).map(cell=>!cell?'<td></td>':cell.available?
+      '<td><a href="'+path(cell.date)+'" aria-label="'+cell.date+' 公開済み'+(count(cell.date)===null?'':' '+count(cell.date)+'記事')+'"'+(cell.selected?' aria-current="date"':'')+'>'+cell.day+'</a></td>':
+      '<td><span aria-label="'+cell.date+' 未掲載">'+cell.day+'</span></td>').join("")+'</tr>').join("")+'</tbody></table>';
+  const pos=c.all.indexOf(current);
+  const nav=(date,caption)=>date?'<a href="'+path(date)+'">'+caption+'<small>'+date+'</small></a>':'<span aria-disabled="true">'+caption+'</span>';
+  const years=[...new Set(c.months.map(m=>m.slice(0,4)))];
+  return '<aside class="digest-sidebar" aria-label="日付ナビゲーション"><details class="calendar-panel" id="dateCalendar" open><summary>日付から読む <small>'+current+'</small></summary><div class="calendar-inner">'+
+    '<div class="report-neighbors">'+nav(c.all[pos+1],"← 前の発行日")+nav(c.all[pos-1],"次の発行日 →")+'</div>'+
+    '<div class="calendar-month-nav">'+monthLink(c.older,"← 前月")+'<strong>'+label(c.month)+'</strong>'+monthLink(c.newer,"翌月 →")+'</div>'+
+    calendar+'<p class="calendar-note">'+c.monthDays.length+'日分のレポート · 色付きの日が公開済み</p>'+
+    '<details class="calendar-month-list"><summary>この月の発行日（'+c.monthDays.length+'日）</summary><ul class="calendar-date-list">'+c.monthDays.map(date=>'<li>'+dateLink(date)+'</li>').join("")+'</ul></details>'+
+    '<h3>最近の発行日</h3><ul class="calendar-recent">'+c.all.slice(0,5).map(date=>'<li>'+dateLink(date)+'</li>').join("")+'</ul>'+
+    '<h3>年月アーカイブ</h3>'+years.map(y=>'<details class="calendar-year"'+(y===c.month.slice(0,4)?' open':'')+'><summary>'+y+'年</summary><ul>'+c.months.filter(m=>m.startsWith(y+"-")).map(m=>'<li><a href="'+monthPath(m)+'"'+(m===c.month?' aria-current="true"':'')+'>'+Number(m.slice(5,7))+'月（'+c.all.filter(d=>d.startsWith(m+"-")).length+'日）</a></li>').join("")+'</ul></details>').join("")+
+    '<p><a href="'+root+'daily/">過去の要約一覧</a></p></div></details></aside>';
+}
+
+export function renderDigest(report, { articles = [], dates = [], root = "./", month = "", counts = {} } = {}) {
   if (!validDate(report?.date) || !Array.isArray(report.sections)) throw new Error("Invalid daily report");
   const excerpts = new Map(articles.map((a) => [a.url, a.description]));
   const sourceArticles = new Map(articles.map(a=>[a.url,a]));
@@ -125,6 +172,6 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
   const note = report.summarizedBy
     ? '要約・示唆: ' + escapeHtml(report.summarizedBy) + '（自動生成・原文要確認）'
     : 'AI要約が未生成の記事は、出典と利用可能な抜粋を表示しています。';
-  return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>今日の技術ニュース</h1><div class="digest-meta">' + tags +
-    '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + pickSection + genreNav + list + content;
+  return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>'+Number(report.date.slice(0,4))+'年'+Number(report.date.slice(5,7))+'月'+Number(report.date.slice(8,10))+'日の技術ニュース</h1><div class="digest-meta">' + tags +
+    '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + '<div class="digest-layout">' + renderDateCalendar(report.date,dates,{root,month,counts,currentCount:items.length}) + '<div class="digest-reading">' + pickSection + genreNav + list + content + '</div></div>';
 }
