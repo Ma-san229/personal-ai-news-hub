@@ -13,60 +13,6 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
-          "rankScore": 73,
-          "importance": "A",
-          "rankReasons": [
-            "OSS",
-            "技術"
-          ],
-          "sourceExcerpt": "はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "Qiita人気投稿",
-            "sourceRefs": [
-              "Qiita人気投稿"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-24"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開催へ。もふもふ動物たちと大都市生活、薬を飲めば自分も“ケモノ化”",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "基盤",
-            "ゲーム"
-          ],
-          "sourceExcerpt": "Farlight Gamesは12月24日、都市型ライフシミュレーションゲーム『WonderPaws』のクローズドベータテストを2027年1月21日より実施するとし、参加者の募集を開始した。",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "AUTOMATON",
-            "sourceRefs": [
-              "AUTOMATON"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AUTOMATON で確認",
-              "source_url": "https://automaton-media.com/articles/newsjp/20261224-486987/",
-              "source_date": "2026-12-24"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
           "headline": "The Physical AI Toolchain on AWSでG1サンタのそりをGo2トナカイに引かせる",
           "rankScore": 70,
           "importance": "A",
@@ -93,35 +39,6 @@
           "summaryReason": "HTTP_503"
         },
         {
-          "headline": "設計の重要性、むしろ高まっていませんか？",
-          "rankScore": 66,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "技術",
-            "はてブ 63件"
-          ],
-          "sourceExcerpt": "この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "Qiita人気投稿",
-            "sourceRefs": [
-              "はてなブックマーク",
-              "Qiita人気投稿"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-24"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
           "headline": "【事業部責任者インタビュー④】ー「企業OS」をデータ＆AI時代に。生活のすぐ隣にある「無形の価値」に向き合うー消費者サービス事業部の面白さとは",
           "rankScore": 60,
           "importance": "B",
@@ -145,8 +62,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
           "headline": "小型のオープンウェイトモデルでAIペネトレーションテストを試したら沼った話",
@@ -170,8 +87,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
           "headline": "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計",
