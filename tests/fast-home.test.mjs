@@ -38,7 +38,7 @@ test("homepage shows daily report before delayed full news; fetches shared, list
     assert.equal(options.cache,"no-cache");
     if(path.endsWith("/news.json")){await held;return Response.json(news);}
     return Response.json(path.includes("daily-index")?{latest:"2026-12-24",dates:["2026-12-24"],counts:{"2026-12-24":1}}:
-      path.includes("/daily/")?{date:"2026-12-24",sections:[{id:"engineer",items:[{headline:"Cloudflare Workers API fixture",sourceExcerpt:"Cloudflare Workers APIのリリース情報です。動作を確認できます。",facts:[{source_url:"https://example.org/0",source_date:"2026-12-24"}]}]}]}:
+      path.includes("/daily/")?{date:"2026-12-24",sections:[{id:"engineer",items:[{headline:"Cloudflare Workers API fixture",sourceExcerpt:"Cloudflare Workers APIのリリース情報です。動作を確認できます。",sourceMetadata:{tags:["ゲーム"]},facts:[{source_url:"https://example.org/0",source_date:"2026-12-24"}]}]}]}:
       path.includes("feeds.json")?{feeds:[]}:{articles:[]});
   };
   await import("../pages/app.js");
@@ -52,6 +52,7 @@ test("homepage shows daily report before delayed full news; fetches shared, list
   assert.equal(calls.get("./data/news.json"),1);
   assert.equal(calls.get("./data/daily-index.json"),1);
   assert.match(digest.innerHTML,/dateCalendar/);
+  assert.match(digest.innerHTML,/#ゲーム/);
   resolveNews();
   await wait(()=>grid.children.length===40);
   const more=document.querySelector("#moreArticles");
@@ -68,4 +69,27 @@ test("numeric entities are decoded safely for the daily report", async()=>{
  const {cleanExcerpt}=await import("../pages/daily-view.mjs");
  assert.equal(cleanExcerpt("&#x3053;&#x3093;&#x306B;&#x3061;&#x306F;"),"こんにちは");
  assert.equal(cleanExcerpt("&#x3c;script&#x3e;bad&#x3c;/script&#x3e;安全"),"安全");
+});
+
+test("legacy report needs metadata, new report is self-contained",async()=>{
+ const {needsDigestEnrichment,renderDigest}=await import("../pages/daily-view.mjs");
+ const item={headline:"API release",facts:[{source_url:"https://example.org/test"}]};
+ const report={date:"2026-12-24",sections:[{items:[item]}]};
+ assert.equal(needsDigestEnrichment(report),true);
+ item.sourceMetadata={tags:["ゲーム"]};
+ assert.equal(needsDigestEnrichment(report),false);
+ assert.match(renderDigest(report),/#ゲーム/);
+});
+
+test("legacy supplement updates the tags and missing excerpt without replacing digest",async()=>{
+ const {enrichDigest}=await import("../pages/daily-view.mjs");
+ const item={headline:"API release",facts:[{source_url:"https://example.org/test"}]};
+ const report={date:"2026-12-24",sections:[{items:[item]}]};
+ const tag=new Node();tag.contains=()=>false;tag.ownerDocument={activeElement:null};
+ const missing=new Node();const digest=new Node();digest.innerHTML="preserved calendar";
+ digest.querySelectorAll=()=>[tag];digest.querySelector=()=>missing;
+ enrichDigest(digest,report,[{url:item.facts[0].source_url,tags:["ゲーム"],description:"これは配信元の抜粋です。技術ニュースの内容を確認するための十分な文章です。"}]);
+ assert.match(tag.innerHTML,/#ゲーム/);
+ assert.match(missing.innerHTML,/配信元の抜粋/);
+ assert.equal(digest.innerHTML,"preserved calendar");
 });

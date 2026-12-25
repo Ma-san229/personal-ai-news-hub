@@ -1,6 +1,6 @@
 import { fetchJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
-import { renderDigest, enrichDigest, safeUrl, validDate } from "./daily-view.mjs";
+import { renderDigest, enrichDigest, needsDigestEnrichment, safeUrl, validDate } from "./daily-view.mjs";
 import { classifyGenre, genreLabel, GENRES, cleanListingExcerpt } from "./editorial-picks.mjs";
 import { articleTags, tagCounts, matchesNews, TAGS } from "./article-tags.mjs";
 let storedReads;
@@ -97,7 +97,7 @@ async function load() {
     tagFilter.value = selectedTag;
     loaded = true;
     render();
-  } catch (error) { articleGrid.innerHTML = '<div class="empty">ニュースデータを読み込めませんでした。次回の収集後に再試行してください。</div>'; console.error(error); }
+  } catch (error) { listStarted = false; articleGrid.innerHTML = '<div class="empty">ニュースデータを読み込めませんでした。次回の収集後に再試行してください。</div>'; console.error(error); }
 }
 const tagFilter = document.querySelector("#tagFilter");
 function setTag(tag) {
@@ -128,8 +128,8 @@ async function loadDigest() {
     if (report.date !== date) throw Error("mismatched report");
     target.innerHTML = renderDigest(report, { dates, month:new URLSearchParams(location.search).get("month")||"", counts:index.counts||{} });
     bindAdoptions(target);
-    if (report.sections.some(s=>s.items?.some(it=>!it.summary && !it.sourceExcerpt || !articleTags(it).length))) {
-      fetchJson("./data/news.json").then(news=>enrichDigest(target, report, news.articles||[])).catch(()=>{});
+    if (needsDigestEnrichment(report)) {
+      fetchJson("./data/news.json", {priority:"low"}).then(news=>enrichDigest(target, report, news.articles||[])).catch(()=>{});
     }
     const calendar=target.querySelector("#dateCalendar");
     if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;

@@ -63,6 +63,8 @@ const pick = (category) =>
             : "C",
     rankReasons: a.rankReasons,
     sourceExcerpt: cleanExcerpt(a.description).slice(0, 220),
+    // Lightweight source metadata lets the daily report render all original tags without the full news database.
+    sourceMetadata: { topic: a.topic, tags: a.tags, sourceName: a.sourceName, sourceRefs: a.sourceRefs },
     facts: [a, ...a.related].map((x) => ({
       text: x.sourceName + " で確認",
       source_url: x.url,

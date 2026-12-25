@@ -84,7 +84,7 @@ export function renderDigest(report, { articles = [], dates = [], root = "./", m
   const excerpts = new Map(articles.map((a) => [a.url, a.description]));
   const sourceArticles = new Map(articles.map(a=>[a.url,a]));
   function renderTags(it) {
-    const tags = articleTags(it,sourceArticles.get(it.facts?.[0]?.source_url));
+    const tags = articleTags(it,sourceArticles.get(it.facts?.[0]?.source_url) || it.sourceMetadata);
     return '<div class="article-tags" data-digest-tags="'+it.anchor+'" aria-label="記事のタグ">' + tagLinks(tags,root) + '</div>';
   }
   const groups = report.sections.map((s, i) => ({
@@ -192,4 +192,9 @@ export function enrichDigest(target, report, articles, root="./") {
       missing.innerHTML='<small>配信元の抜粋（AI要約ではありません）</small><br>'+escapeHtml(excerpt);
     }
   }));
+}
+
+// Old reports lack the source-side tags; supplement after the first daily render.
+export function needsDigestEnrichment(report) {
+  return report.sections.some(s=>s.items?.some(it=>it.facts?.[0]?.source_url && !it.sourceMetadata));
 }

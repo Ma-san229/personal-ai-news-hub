@@ -1,8 +1,7 @@
-import { articleTags } from "./article-tags.mjs";
 import { fetchJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
 bindAdoptions(document);
-import { validDate, renderDigest, enrichDigest } from "./daily-view.mjs";
+import { validDate, renderDigest, enrichDigest, needsDigestEnrichment } from "./daily-view.mjs";
 const digest = document.querySelector("#dailyDigest");
 // Older HTML exports keep their original markup as a fallback if JSON is missing.
 async function refreshDigest() {
@@ -13,7 +12,7 @@ async function refreshDigest() {
     if (report.date !== current) return;
     digest.innerHTML = renderDigest(report, {root:"../",dates:index?.dates||[],counts:index?.counts||{},month:new URLSearchParams(location.search).get("month")||""});
     bindAdoptions(digest);
-    if(report.sections.some(s=>s.items?.some(it=>!it.summary && !it.sourceExcerpt || !articleTags(it).length))) fetchJson("../data/news.json").then(news=>enrichDigest(digest,report,news.articles||[],"../")).catch(()=>{});
+    if(needsDigestEnrichment(report)) fetchJson("../data/news.json", {priority:"low"}).then(news=>enrichDigest(digest,report,news.articles||[],"../")).catch(()=>{});
     const calendar=digest.querySelector("#dateCalendar");
     if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
     if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
