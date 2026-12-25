@@ -104,8 +104,8 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
       const calendar=target.querySelector("#dateCalendar");
       if(calendar&&matchMedia("(max-width:900px)").matches&&state.hash!=="#dateCalendar")calendar.open=false;
       if(state.hash==="#dateCalendar"){calendar?.scrollIntoView({block:"start"});if(push)calendar?.querySelector("summary")?.focus({preventScroll:true});}
+      else if(/^#(?:topic-|genre-|all-digest-topics)/.test(state.hash)){document.getElementById(state.hash.slice(1))?.scrollIntoView({block:"start"});}
       else if(push||historyMove){target.scrollIntoView({block:"start"});if(push){const heading=target.querySelector("h1");heading?.setAttribute("tabindex","-1");heading?.focus({preventScroll:true});}}
-      else if(initial&&/^#(?:topic-|genre-)/.test(state.hash)){document.getElementById(state.hash.slice(1))?.scrollIntoView({block:"start"});}
       if(needsDigestEnrichment(report))loader.news().then(news=>{if(current?.report===report)enrichDigest(target,report,news.articles||[],base.href);}).catch(()=>{});
       schedulePrefetch(date,token);
       return true;

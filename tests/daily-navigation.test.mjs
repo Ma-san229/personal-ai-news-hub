@@ -62,7 +62,9 @@ test("actual digest controller: month navigation is fetch-free, rapid clicks and
  }});
  await nav.ready;assert.match(target.innerHTML,/Report 2026-12-25/);
  const click=href=>{const state=parseDailyLink(href,base);return nav.navigate(state,{push:true});};
- await click(base+"?date="+dates[0]+"&month=2026-11#dateCalendar");
+ let prevented=false;
+ target.handlers.click({button:0,target:{closest:()=>({href:base+"?date="+dates[0]+"&month=2026-11#dateCalendar"})},preventDefault(){prevented=true;}});
+ await wait(()=>pushes.length===1);assert.equal(prevented,true);
  assert.equal(calls.length,2);assert.match(target.querySelector(".digest-sidebar").outerHTML,/2026年11月/);
  fail=true;const bad=click(base+"?date="+dates[1]+"#dailyDigest");releaseSlow();await bad;
  assert.match(target.innerHTML,/Report 2026-12-25/);assert.equal(pushes.length,1);
