@@ -10,3 +10,6 @@ export function fetchJson(path, {priority="auto"}={}) {
   }
   return pending.get(path);
 }
+
+// Invalid successful payloads must be retrievable again on explicit retry.
+export function forgetJson(path) { pending.delete(path); }

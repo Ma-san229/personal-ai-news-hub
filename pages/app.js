@@ -11,6 +11,8 @@ let searchTerm = "";
 const PAGE_SIZE = 40;
 let displayLimit = PAGE_SIZE;
 let loaded = false;
+let displayedReportDate="", feedStatus="DATA FEED / LOADING";
+function refreshHeader(){document.querySelector("#lastUpdated").textContent = allPanel.hidden ? (displayedReportDate ? "DAILY / "+displayedReportDate : "DAILY / LOADING") : feedStatus;}
 const moreButton = document.querySelector("#moreArticles");
 let listStarted = false;
 const dailyPanel = document.querySelector('#dailyDigest');
@@ -90,7 +92,8 @@ async function load() {
     const seen = new Set();
     articles = [...extra, ...base].filter((article) => { if (seen.has(article.url)) return false; seen.add(article.url); return true; }).map(article => ({...article, genreId: classifyGenre(article), articleTags: articleTags(article)}));
     document.querySelector("#articleCount").textContent = articles.length;
-    document.querySelector("#lastUpdated").textContent = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
+    feedStatus = news.updatedAt ? `DATA FEED / ${new Intl.DateTimeFormat("ja-JP", { month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(news.updatedAt))}` : "DATA FEED / WAITING";
+    refreshHeader();
     for (const option of document.querySelector("#genreFilter").options) option.textContent = `${option.value === "all" ? "すべて" : genreLabel(option.value)}（${count(option.value)}件）`;
     for (const [tag,total] of tagCounts(articles)) tagFilter.add(new Option("#" + tag + "（" + total + "件）", tag));
     if (selectedTag && !Array.from(tagFilter.options).some(option=>option.value===selectedTag)) tagFilter.add(new Option("#" + selectedTag + "（0件）",selectedTag));
@@ -119,6 +122,7 @@ moreButton.addEventListener("click", () => { displayLimit += PAGE_SIZE; render()
 function showTab(all) {
   dailyPanel.hidden = all;
   allPanel.hidden = !all;
+  refreshHeader();
   dailyTab.setAttribute("aria-pressed",String(!all));
   allTab.setAttribute("aria-pressed",String(all));
   if(all && !listStarted) {
@@ -137,4 +141,4 @@ allTab.addEventListener("click",()=>changeTab(true));
 window.addEventListener("popstate",tabFromLocation);
 window.addEventListener("hashchange",tabFromLocation);
 tabFromLocation();
-installDailyNavigation({target:dailyPanel,onIndex:renderDailyLink});
+installDailyNavigation({target:dailyPanel,onIndex:renderDailyLink,onReport:date=>{displayedReportDate=date;refreshHeader();}});

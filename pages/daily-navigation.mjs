@@ -1,4 +1,4 @@
-import { fetchJson } from "./news-data.mjs";
+import { fetchJson, forgetJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
 import { renderDigest, renderDateCalendar, enrichDigest, needsDigestEnrichment, validDate } from "./daily-view.mjs";
 
@@ -15,21 +15,21 @@ export function parseDailyLink(href, base) {
   } catch{return null;}
 }
 
-export function createDailyLoader({indexPath,reportPath,newsPath,fetcher=fetchJson}) {
+export function createDailyLoader({indexPath,reportPath,newsPath,fetcher=fetchJson, invalidate=fetcher===fetchJson?forgetJson:()=>{}}) {
   let indexPromise;
   const reports=new Map();
   function index() {
     return indexPromise ||= fetcher(indexPath).then(value=>{
       if(!validDate(value?.latest)||!Array.isArray(value.dates)) throw Error("Invalid index");
       return {...value,dates:[...new Set(value.dates.filter(validDate))].sort().reverse()};
-    }).catch(error=>{indexPromise=undefined;throw error;});
+    }).catch(error=>{indexPromise=undefined;invalidate(indexPath);throw error;});
   }
   function report(date,priority="auto") {
     if(!validDate(date)) return Promise.reject(Error("Invalid date"));
     if(!reports.has(date)) reports.set(date,fetcher(reportPath(date),{priority}).then(value=>{
       if(value?.date!==date||!Array.isArray(value.sections))throw Error("Invalid report");
       return value;
-    }).catch(e=>{reports.delete(date);throw e;}));
+    }).catch(e=>{reports.delete(date);invalidate(reportPath(date));throw e;}));
     return reports.get(date);
   }
   function adjacent(dates,date) {
@@ -39,7 +39,7 @@ export function createDailyLoader({indexPath,reportPath,newsPath,fetcher=fetchJs
   return {index,report,adjacent,news:()=>fetcher(newsPath,{priority:"low"})};
 }
 
-export function installDailyNavigation({target,root="./",initialDate="",onIndex,fetcher=fetchJson}) {
+export function installDailyNavigation({target,root="./",initialDate="",onIndex,onReport,fetcher=fetchJson}) {
   if(!target)return null;
   // Establish the base once: a direct historical page can navigate to the
   // canonical homepage URL without losing its data paths.
@@ -99,6 +99,7 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
       }
       if(push)history.pushState(null,"",state.url.href);
       current={date,month,report};
+      onReport?.(date);
       status.hidden=true;
       const calendar=target.querySelector("#dateCalendar");
       if(calendar&&matchMedia("(max-width:900px)").matches&&state.hash!=="#dateCalendar")calendar.open=false;

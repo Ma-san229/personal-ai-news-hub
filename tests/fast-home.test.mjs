@@ -46,6 +46,7 @@ test("homepage shows daily report before delayed full news; fetches shared, list
   const digest=document.querySelector("#dailyDigest"),grid=document.querySelector("#articleGrid");
   await wait(()=>digest.innerHTML.includes("API fixture"));
   assert.equal(grid.children.length,0);
+  assert.equal(document.querySelector("#lastUpdated").textContent,"DAILY / 2026-12-24");
   assert.equal(document.querySelector("#allNewsPanel").hidden,true);
   assert.equal(calls.has("./data/news.json"),false);
   document.querySelector("#allTab").handlers.click();
@@ -69,6 +70,8 @@ test("homepage shows daily report before delayed full news; fetches shared, list
 test("numeric entities are decoded safely for the daily report", async()=>{
  const {cleanExcerpt}=await import("../pages/daily-view.mjs");
  assert.equal(cleanExcerpt("&#x3053;&#x3093;&#x306B;&#x3061;&#x306F;"),"こんにちは");
+ assert.equal(cleanExcerpt("日本語の抜粋&#x30AF"),"日本語の抜粋…");
+ assert.equal(cleanExcerpt("中間の&#x30AF 文字"),"中間の&#x30AF 文字");
  assert.equal(cleanExcerpt("&#x3c;script&#x3e;bad&#x3c;/script&#x3e;安全"),"安全");
 });
 

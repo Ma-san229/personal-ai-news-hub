@@ -24,7 +24,8 @@ export function cleanExcerpt(value) {
   return cleanListingExcerpt(value, 1200)
     .replace(/https?:\/\/[^\s<>"']+/gi, " ")
     .replace(/(?:Article URL|Comments URL|Comments|Points):\s*\d*/gi, " ")
-    .replace(/\s+/g, " ").trim().slice(0, 1200);
+    .replace(/\s+/g, " ").trim()
+    .replace(/&#(?:x[\da-f]*|\d*)$/i,"…").slice(0, 1200);
 }
 
 const shortExcerpt = (value) => {
