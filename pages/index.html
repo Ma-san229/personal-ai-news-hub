@@ -39,7 +39,9 @@
 
       <section class="controls" aria-label="記事を絞り込む">
         <label class="genre-filter">ジャンル <select id="genreFilter"><option value="all">すべて</option></select></label>
-        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・ソース名・URLを検索" autocomplete="off" /></label>
+        <label class="genre-filter">タグ <select id="tagFilter"><option value="">すべて</option></select></label>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・タグ・ソース名・URLを検索" autocomplete="off" /></label>
+        <button type="button" class="clear-read" id="clearFilters">絞り込みを解除</button>
       </section>
 
       <section class="feed-summary" id="feedSummary" aria-label="情報源の状態"></section>
@@ -54,6 +56,7 @@
       <article class="article-card">
         <div class="card-topline"><span class="category-badge"></span><button class="read-toggle" type="button" aria-label="既読を切り替える"></button></div>
         <h2></h2>
+        <div class="article-tags" aria-label="記事のタグ"></div>
         <dl>
           <div><dt>URL</dt><dd class="url"></dd></div>
           <div><dt>公開日</dt><dd class="published"></dd></div>

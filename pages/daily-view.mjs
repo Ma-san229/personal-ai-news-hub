@@ -1,5 +1,7 @@
 import { selectPickups, classifyGenre, GENRES } from "./editorial-picks.mjs";
 
+import { articleTags } from "./article-tags.mjs";
+
 export const escapeHtml = (value) => String(value ?? "")
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
   .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
@@ -38,6 +40,12 @@ const shortExcerpt = (value) => {
 export function renderDigest(report, { articles = [], dates = [], root = "./" } = {}) {
   if (!validDate(report?.date) || !Array.isArray(report.sections)) throw new Error("Invalid daily report");
   const excerpts = new Map(articles.map((a) => [a.url, a.description]));
+  const sourceArticles = new Map(articles.map(a=>[a.url,a]));
+  function renderTags(it) {
+    const tags = articleTags(it,sourceArticles.get(it.facts?.[0]?.source_url));
+    return '<div class="article-tags" aria-label="記事のタグ">' +
+      (tags.length?tags.map(tag=>'<a class="article-tag" href="'+root+'?tag='+encodeURIComponent(tag)+'#allNews">#'+escapeHtml(tag)+'</a>').join(""):'<small class="muted">タグなし</small>')+'</div>';
+  }
   const groups = report.sections.map((s, i) => ({
     label: String(s.label || s.id || "ニュース"),
     items: (Array.isArray(s.items) ? s.items : []).map((it, j) => ({ ...it, anchor: "topic-" + i + "-" + j }))
@@ -68,12 +76,12 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       const it = p.item;
       const body = String(it.summary || "").trim() || shortExcerpt(it.sourceExcerpt);
       return '<article class="editorial-card"><div class="digest-meta"><span class="digest-tag">' + escapeHtml(p.topics[0]) + '</span><span>選定 ' + p.score + '/100</span></div>' +
-        '<h3><a href="#' + it.anchor + '">' + escapeHtml(it.headline || "無題") + '</a></h3>' +
+        '<h3><a href="#' + it.anchor + '">' + escapeHtml(it.headline || "無題") + '</a></h3>' + renderTags(it) +
         '<p class="editorial-excerpt"><small>' + (it.summary ? "AI要約（原文要確認）" : "配信元抜粋（AI要約ではありません）") + '</small><br>' + escapeHtml(body) + '</p>' +
         '<p class="editorial-reasons"><strong>選定理由</strong> ' + escapeHtml(p.reasons.join(" · ")) + '</p>' +
         '<p><a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(p.url) + '">原文を読む</a> <span class="muted">' + escapeHtml(p.source.text || "出典") + ' · ' + escapeHtml(p.source.source_date || "日付不明") + '</span></p>' +
         (p.related.length ? '<div class="editorial-related"><h4>関連記事（' + p.related.length + '件）</h4><ul>' +
-          p.related.map(r => '<li><a href="#' + r.item.anchor + '">' + escapeHtml(r.item.headline || "無題") + '</a><br><small>' + escapeHtml(r.relationship) + ' · ' + escapeHtml(r.source.text || "出典") + ' · ' + escapeHtml(r.source.source_date || "日付不明") +
+          p.related.map(r => '<li><a href="#' + r.item.anchor + '">' + escapeHtml(r.item.headline || "無題") + '</a>' + renderTags(r.item) + '<small>' + escapeHtml(r.relationship) + ' · ' + escapeHtml(r.source.text || "出典") + ' · ' + escapeHtml(r.source.source_date || "日付不明") +
           ' · <a target="_blank" rel="noopener noreferrer" href="' + escapeHtml(r.url) + '">原文</a></small></li>').join("") + '</ul></div>' :
           '<p class="muted">同テーマの関連記事はありません。</p>') + '</article>';
     }).join("") + '</div>' : '<p class="muted">選定基準を満たす記事がありません。下の全記事からご確認ください。</p>') +
@@ -104,7 +112,7 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
         (excerpt ? '<p class="digest-excerpt"><small>配信元の抜粋（AI要約ではありません）</small><br>' + escapeHtml(excerpt) + '</p>' : '<p class="muted">本文・抜粋の情報が不足しています。原文をご確認ください。</p>');
     return '<article class="digest-card" id="' + it.anchor + '"><div class="digest-meta">' + rank + '<span>' + escapeHtml(category) + '</span>' +
       ((it.rankReasons || []).length ? '<span>' + escapeHtml(it.rankReasons.join(" · ")) + '</span>' : '') + '</div>' +
-      '<h3>' + escapeHtml(it.headline || "無題") + '</h3>' + summaryHtml +
+      '<h3>' + escapeHtml(it.headline || "無題") + '</h3>' + renderTags(it) + summaryHtml +
       (why ? '<aside class="digest-why"><strong>なぜ重要なのか</strong><p>' + escapeHtml(why) + '</p></aside>' : '') +
       detail + (sourceLinks ? '<ul class="digest-sources">' + sourceLinks + '</ul>' : '') + adoptButton +
       '</article>';

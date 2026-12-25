@@ -9,7 +9,8 @@ async function refreshDigest() {
   try {
     const report = await fetch("./" + current + ".json").then(r => r.ok ? r.json() : Promise.reject());
     if (report.date !== current) return;
-    digest.innerHTML = renderDigest(report, {root:"../"});
+    const news = await fetch("../data/news.json").then(r=>r.ok?r.json():null).catch(()=>null);
+    digest.innerHTML = renderDigest(report, {root:"../",articles:news?.articles||[]});
     bindAdoptions(digest);
   } catch { /* existing static content remains readable */ }
 }
