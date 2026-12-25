@@ -1,6 +1,949 @@
 {
-  "updatedAt": "2026-12-25T13:47:56.256Z",
+  "updatedAt": "2026-12-25T22:56:10.301Z",
   "articles": [
+    {
+      "id": "6660588238fd6426b72576e4",
+      "title": "llms.txt を sitemap.xml から自動生成する Python スクリプト（標準ライブラリのみ）",
+      "url": "https://qiita.com/zaio_rin/items/6485fbe2afe9bc12285d",
+      "publishedAt": "2026-12-25T22:42:27.000Z",
+      "description": "llms.txt を手で書くと、ページを追加するたびに更新を忘れます。sitemap.xml はたいていの CMS が自動で出してくれるので、そこから llms.txt を組み立てるスクリプトを書きました。外部ライブラリは使わず、Python 3.9 以降の標準ライブラリだ...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm",
+      "canonicalUrl": "https://qiita.com/zaio_rin/items/6485fbe2afe9bc12285d",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Qiita（タグ: LLM）"
+      ],
+      "bookmarks": null
+    },
+    {
+      "id": "af64e15641c9d97b2e61cde1",
+      "title": "『パズドラ』新作『タスクバー＆ドラゴンズ』がSteamで早期アクセス開始。PC作業中に画面下で進む基本プレイ無料の放置ゲーム",
+      "url": "https://www.appbank.net/2026/12/26/game/3214128.php",
+      "publishedAt": "2026-12-25T22:40:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261223_171840_691_01-640x367.webp\" class=\"webfeedsFeaturedVisual\" /></p>ガンホー・オンライン・エンターテイメントは12月23日、『パズドラ』シリーズの最新作となるSteam向けゲーム『タスクバー＆ドラゴンズ』の早期アクセス配信を発表しました。同日から早期アクセス版の配信が始まっています。 本 [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/game/3214128.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "011066b2faa1c9f19269f89d",
+      "title": "【無料配布】名作ポイント＆クリックADV『Memoria』がGOG.comで期間限定配布中！500年の時を超えて交差する2つの物語",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176555.html",
+      "publishedAt": "2026-12-25T22:30:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176555.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "c05b2bb8eb71a39620f19721",
+      "title": "今まで気づかんかった...iPhoneの天気予報アプリ、じつは無許可予報だった（現在は許可あり）",
+      "url": "https://www.gizmodo.jp/article/2612-apple-weather-app-unauthorized-forecast/",
+      "publishedAt": "2026-12-25T22:30:00.000Z",
+      "description": "AppleとMicrosoftの天気予報サービスが気象庁の許可を得ていなかったとして、共同通信が気象業務法違反の疑いを報じた。海外企業による無許可での予報業務は増加傾向にあり、今年5月に施行された改正気象業務法により無許可企業の公表など監視が強化されている。",
+      "bookmarks": null,
+      "sourceName": "ギズモード・ジャパン",
+      "category": "engineer",
+      "feedId": "digest-13",
+      "topic": "端末",
+      "canonicalUrl": "https://www.gizmodo.jp/article/2612-apple-weather-app-unauthorized-forecast/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ギズモード・ジャパン"
+      ]
+    },
+    {
+      "id": "472cab3f5954aa234168cba9",
+      "title": "『RORRY モバイルバッテリー コンセント一体型 10000mAh』が3,799円から。折りたたみ式ACプラグと2本のケーブルを内蔵【Amazon】",
+      "url": "https://www.appbank.net/2026/12/26/iphone-news/3215355.php",
+      "publishedAt": "2026-12-25T22:20:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/amazon-deal-appbank-b0gkfjvkgc-20261224-r1-hero-640x360.jpg\" class=\"webfeedsFeaturedVisual\" /></p>Amazonのセールで、『RORRY モバイルバッテリー コンセント一体型 10000mAh』のブラックが参考価格4,999円から1,200円引き（24％オフ）の3,799円になっています。グリンー、パープル、ブルー、ホ [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/iphone-news/3215355.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "c671180df32c9fb22bb0202e",
+      "title": "vLLM 0.36.0 に上げると、GDN ハイブリッドの prefix_cache_retention_interval は 0 か None しか通らない",
+      "url": "https://qiita.com/nakanokensetsu/items/03aed3fca5f36e2fc4de",
+      "publishedAt": "2026-12-25T22:08:06.000Z",
+      "description": "vLLM の v0.36.0 が 12月25日に出ました。リリースノートの冒頭には「1,055 commits from 427 contributors」とあり、0.35.0 から3週間足らずとは思えない量です。https://github.com/vllm-projec...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm",
+      "canonicalUrl": "https://qiita.com/nakanokensetsu/items/03aed3fca5f36e2fc4de",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Qiita（タグ: LLM）"
+      ],
+      "bookmarks": null
+    },
+    {
+      "id": "37680fed463ab375e24fd006",
+      "title": "【無料配信】実在の地図・時刻表をベースに680通りの「地獄の通勤」を再現…！AI駆使して約3日で開発の韓国交通ウォークシム『ソウル通勤』",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176554.html",
+      "publishedAt": "2026-12-25T22:00:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176554.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "9596c40b0d8cc39a30d5f886",
+      "title": "冬の北海道キャンプ、「matkaのタンク」があればポカポカです",
+      "url": "https://getnews.jp/archives/3763802",
+      "publishedAt": "2026-12-25T22:00:02.000Z",
+      "description": "  ",
+      "bookmarks": null,
+      "sourceName": "ガジェット通信",
+      "category": "engineer",
+      "feedId": "digest-8",
+      "topic": "総合",
+      "canonicalUrl": "https://getnews.jp/archives/3763802",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ガジェット通信"
+      ]
+    },
+    {
+      "id": "32966aadc11bfabbdceb2ad5",
+      "title": "暴れ牛になって剣を撃ちハンマーで壊しまくる物理破壊アクション『Mad Bullz』Steamで早期アクセス配信中",
+      "url": "https://www.appbank.net/2026/12/26/game/3213319.php",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261222_direct_591510ccf230_12-12d3c84a8d-08a4c80451eadb28-640x367.webp\" class=\"webfeedsFeaturedVisual\" /></p>牛が剣を撃って大暴れする物理破壊アクション『Mad Bullz』は、Steamで早期アクセス版を配信中です。APP-Softwareが開発と販売を手がける、2022年に発売されたWindows向けの作品です。 プレイヤー [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/game/3213319.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "2a2342197e9a85c3851ac410",
+      "title": "暖房も並行運転で湿度が12％アップ。ひと晩中使えるスチーム加湿器",
+      "url": "https://www.gizmodo.jp/article/lavino-hotmoist/",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "description": "寝起きの喉の乾燥を防ぎたくて、超音波式の加湿器を使っていました。ところが、しばらく使っていると、生乾き臭のようなニオイが…。寝ている間だけ、枕元の乾燥をどうにかしたい。目的はそれだけなので、お手入れにもあまり手間をかけたくありません。フタを…",
+      "bookmarks": null,
+      "sourceName": "ギズモード・ジャパン",
+      "category": "engineer",
+      "feedId": "digest-13",
+      "topic": "端末",
+      "canonicalUrl": "https://www.gizmodo.jp/article/lavino-hotmoist/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ギズモード・ジャパン"
+      ]
+    },
+    {
+      "id": "24c0b210f1d9418d873b0e7d",
+      "title": "『CapCut』年末年始キャンペーンが2027年1月5日まで開催中。TikTok投稿ミッションで総額5万ドルの賞金やPayPayポイントなどの特典対象に",
+      "url": "https://www.appbank.net/2026/12/26/iphone-news/3214206.php",
+      "publishedAt": "2026-12-25T21:40:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261223_180654_202_01-640x455.webp\" class=\"webfeedsFeaturedVisual\" /></p>ByteDance株式会社 CapCutチームは12月23日、動画編集アプリ『CapCut』のアプリ内キャンペーン「さようなら2026年、ようこそ2027年」を発表しました。開催期間は2026年12月20日から2027年 [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/iphone-news/3214206.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "2a43c9066993bf75c378c1b0",
+      "title": "スクープ　「仕手株のカリスマ」と手を組んだキー局の“孫会社”を巡る疑惑　暗号資産で資金調達の末に法人解散　１６項目の質問状に回答なし",
+      "url": "https://getnews.jp/archives/3763801",
+      "publishedAt": "2026-12-25T21:30:37.000Z",
+      "description": "  ",
+      "bookmarks": null,
+      "sourceName": "ガジェット通信",
+      "category": "engineer",
+      "feedId": "digest-8",
+      "topic": "総合",
+      "canonicalUrl": "https://getnews.jp/archives/3763801",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ガジェット通信"
+      ]
+    },
+    {
+      "id": "20f83092ecab06142cc3857f",
+      "title": "生き残りはあなただけ...。孤独な火星サバイバル『Martian Isolation』プレイ映像！正気を保ちながら過酷な星で生き延びよう",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176553.html",
+      "publishedAt": "2026-12-25T21:30:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176553.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "1c97ba776de5a1fde9dd2757",
+      "title": "『星のカービィ』×Speedoコラボ第3弾に初の水陸両用ラッシュガードTシャツが登場。全16型が12月23日から先行予約開始",
+      "url": "https://www.appbank.net/2026/12/26/game/3214088.php",
+      "publishedAt": "2026-12-25T21:20:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261223_170835_429_01-640x265.webp\" class=\"webfeedsFeaturedVisual\" /></p>株式会社ゴールドウインは12月23日、スイムウエアブランドSpeedoと人気ゲームシリーズ『星のカービィ』のコラボレーション第3弾を発表しました。練習用水着やプール向け小物にくわえ、今回のコラボで初となる水陸両用のラッシ [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/game/3214088.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "9edb843bdf0b641f55bb4a8f",
+      "title": "iPhone20のMagSafeが2重リングに？薄型化と磁気吸着力向上が狙い",
+      "url": "https://iphone-mania.jp/apple-610917/",
+      "publishedAt": "2026-12-25T21:05:05.000Z",
+      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/26/iPhone20-AC-1226_1200.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2028年春に発売されると噂のiPhone20（仮称）でMagSafeの磁気吸着リングが2重リング構造に変更される理由について、リーカーの定焦数码氏が中国SNS「Weibo」で説明しています。 同氏によれば、MagSaf [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "iPhoneMania",
+      "category": "engineer",
+      "feedId": "digest-14",
+      "topic": "端末",
+      "canonicalUrl": "https://iphone-mania.jp/apple-610917/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "iPhoneMania"
+      ]
+    },
+    {
+      "id": "fb4d32b252f51c4b1f257684",
+      "title": "アポロ8号のコードをPythonに組み直したArgusの検証範囲：139件の一致・未実施の比較・通過した命令の割合",
+      "url": "https://qiita.com/quotidia/items/675db13e890d56e6ca75",
+      "publishedAt": "2026-12-25T21:01:08.000Z",
+      "description": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\nシステム開発会社のAitria(アイトリア、東京都港区)は2026年12月24日(木)、アポロ8号(1968年に人類で初めて月を周回した米国の有人宇宙船)の司令船のプログラムを、自社のAI解析...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm",
+      "canonicalUrl": "https://qiita.com/quotidia/items/675db13e890d56e6ca75",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Qiita（タグ: LLM）"
+      ],
+      "bookmarks": null
+    },
+    {
+      "id": "44b38c172a16da4bac375898",
+      "title": "バニーガールvs.テロリスト！アニメ風FPS『ヘルキャット・クライシス:バニー・ウォーフェア』2027年第1四半期末にデモ版リリース目指して開発中",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176552.html",
+      "publishedAt": "2026-12-25T21:00:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176552.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "0e383d58720b9c7dc4fe0ca6",
+      "title": "やりたいことリストを忘れた頃に通知で思い出させる『アイデア・リマインダー』。基本無料、Android版Pro新規は年始に初年度3,850円",
+      "url": "https://www.appbank.net/2026/12/26/iphone-news/3214068.php",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/press-1a2a10f5f71a-img001-image-bb16a63df6ef2972_ideareminder_01-0fa7036757-295x640.webp\" class=\"webfeedsFeaturedVisual\" /></p>BananaKoalaは、iPhone・Android向けアプリ『アイデア・リマインダー』をApp StoreとGoogle Playで公開しています。新年の抱負を書いた「2027年やりたいことリスト」や思いついた発想を [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "AppBank",
+      "category": "engineer",
+      "feedId": "digest-12",
+      "topic": "端末",
+      "canonicalUrl": "https://www.appbank.net/2026/12/26/iphone-news/3214068.php",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AppBank"
+      ]
+    },
+    {
+      "id": "ba97fe4d9babf3f37add4b67",
+      "title": "iPhone Air 2が最終モデルに？2028年のiPhone20で統合説が再浮上",
+      "url": "https://iphone-mania.jp/iphone-air-610913/",
+      "publishedAt": "2026-12-25T20:13:40.000Z",
+      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/26/iphone20-AH-1226_1200.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2028年春に発売されると噂のiPhone20（仮称）で、標準モデルとiPhone Airシリーズが統合されるとの見方が再び浮上しています。 iPhone Air 3の開発計画が存在しないとする情報とも合致しており、20 [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "iPhoneMania",
+      "category": "engineer",
+      "feedId": "digest-14",
+      "topic": "端末",
+      "canonicalUrl": "https://iphone-mania.jp/iphone-air-610913/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "iPhoneMania"
+      ]
+    },
+    {
+      "id": "fc7fd75a45fbde9d4ffdabac",
+      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+      "url": "https://togetter.com/li/2789654",
+      "publishedAt": "2026-12-25T20:03:09.000Z",
+      "description": "&#x3042;&#x3086;&#x3086;&#x3093;&#x266A; @ayu_littlewing &#x5197;&#x8AC7;&#x307F;&#x305F;&#x3044;&#x306A;&#x8A71;&#x3060;&#x3051;&#x3069;&#x6614;&#x3001;&#x51FA;&#x7248;&#x793E;&#x76F8;&#x624B;&#x306B;&#x30B7;&#x30B9;&#x30C6;&#x30E0;&#x306E;&#x4ED5;&#x4E8B;&#x3057;&#x305F;&#x6642; &#x5BA2;&#x300C;&#x30BD;&#x30FC;&#x30B9;&#x30B3;&#x30FC;&#x30C9;&#x3068;&#x3044;&#x3046;&#x306E;&#x306F;&#x300E;&#x4F55;&#x6587;&#x5B57;&#x300F;&#x3042;&#x308B;&#x3093;&#x3067;&#x3059;&#x304B;&#xFF1F;&#x300D; &#x30A8;&#x300C;20&#x4E07;&#x6587;&#x5B57;&#x304F;&#x3089;&#x3044;&#x3067;&#x3059;&#x304B;&#x306D;&#xFF1F;&#x300D; &#x5BA2;&#x300C;&#x3067;&#x306F;&#x3046;&#x3061;&#x306E;&#x30E9;&#x30A4;&#x30BF;&#x30FC;&#x5358;&#x4FA1;&#x306F;0.5&#x5186;/&#x6587;&#x5B57;&#x306A;&#x306E;&#x3067;&#x3053;&#x306E;&#x30B7;&#x30B9;&#x30C6;&#x30E0;&#x306E;&#x9069;&#x6B63;&#x4FA1;&#x683C;&#x306F;10&#x4E07;&#x5186;&#x3067;&#x3059;&#x306D;&#x300D; &#x3063;&#x3066;1&#x5343;&#x4E07;&#x5186;&#x306E;&#x30B7;&#x30B9;&#x30C6;&#x30E0;&#x3067;&#x8A00;&#x308F;&#x308C;&#x305F;w (&#x6570;&#x5B57;&#x306F;&#x30D5;&#x30A3;&#x30AF;...",
+      "bookmarks": 12,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://togetter.com/li/2789654",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
+      "id": "0633cc0096e4c15b7052f96c",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "publishedAt": "2026-12-25T19:15:02.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://typesafe.ai/blog/jev-1-16\">https://typesafe.ai/blog/jev-1-16</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052794\">https://news.ycombinator.com/item?id=51052794</a></p>\n<p>Points: 117</p>\n<p># Comments: 65</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://typesafe.ai/blog/jev-1-16",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "9bba082bfcbab389172ae9e2",
+      "title": "iPhone Duo 2は可変絞りと望遠カメラ搭載の可能性〜Duo 3の開発始まる",
+      "url": "https://iphone-mania.jp/iphone18-610906/",
+      "publishedAt": "2026-12-25T18:48:08.000Z",
+      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/26/iphone-duo-2-AH-1226_1200.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2027年秋に発売されると噂のiPhone Duo 2について、リアカメラの仕様がiPhone18 Proと同じものになるとの情報を、リーカーの定焦数码氏が中国SNS「Weibo」に投稿しました。 同氏は先日、iPhon [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "iPhoneMania",
+      "category": "engineer",
+      "feedId": "digest-14",
+      "topic": "端末",
+      "canonicalUrl": "https://iphone-mania.jp/iphone18-610906/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "iPhoneMania"
+      ]
+    },
+    {
+      "id": "7a5965a9ca7f4ad962c21494",
+      "title": "iPhone AirとApple Watch SE 3がAmazonでタイムセール中",
+      "url": "https://iphone-mania.jp/sale-610904/",
+      "publishedAt": "2026-12-25T18:07:01.000Z",
+      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/26/amazon-sale-20261226.jpg\" class=\"webfeedsFeaturedVisual\" /></p>iPhone Airの256GBモデルとApple Watch SE 3が、Amazonのタイムセール対象商品としてセール価格で割引販売されています。また、BoseのQuietComfortシリーズなど同社のワイヤレスイ [&#8230;]",
+      "bookmarks": null,
+      "sourceName": "iPhoneMania",
+      "category": "engineer",
+      "feedId": "digest-14",
+      "topic": "端末",
+      "canonicalUrl": "https://iphone-mania.jp/sale-610904/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "iPhoneMania"
+      ]
+    },
+    {
+      "id": "1f702447bc5ab4c1ffeeef7c",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://freenet.org/about/news/freenet-1-0/\">https://freenet.org/about/news/freenet-1-0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052051\">https://news.ycombinator.com/item?id=51052051</a></p>\n<p>Points: 525</p>\n<p># Comments: 168</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://freenet.org/about/news/freenet-1-0/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "15d3679e399410020fcd69a1",
+      "title": "OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす",
+      "url": "https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice/",
+      "publishedAt": "2026-12-25T16:41:56.000Z",
+      "description": "Ollamaで動かすGemma 4とLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かしました。LiveKit Cloudへの登録は不要で、音声認識と音声合成はElevenLabsです。エージェントが会話に入ってこない原因の見分け方も整理します。",
+      "bookmarks": null,
+      "sourceName": "DevelopersIO",
+      "category": "engineer",
+      "feedId": "digest-3",
+      "topic": "技術",
+      "canonicalUrl": "https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "DevelopersIO"
+      ]
+    },
+    {
+      "id": "fc07e5df43871894d6fd70ec",
+      "title": "LLM の自己修正で正答率が下がる条件を Python で検証する",
+      "url": "https://qiita.com/ynakayama/items/01ea675990d61742278d",
+      "publishedAt": "2026-12-25T16:03:29.000Z",
+      "description": "LLM に 100 問を解かせ、同じ LLM にすべての回答を 1 回ずつ見直させた結果、最初は 80 問だった正答が 76 問に減ったとします。内訳は、誤答から正答に変わった問題が 8 問、正答から誤答に変わった問題が 12 問です。\n回答を生成した LLM 自身に回答を...",
+      "sourceName": "Qiita（タグ: LLM）",
+      "category": "engineer",
+      "feedId": "oai-qiita-llm",
+      "canonicalUrl": "https://qiita.com/ynakayama/items/01ea675990d61742278d",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Qiita（タグ: LLM）"
+      ],
+      "bookmarks": null
+    },
+    {
+      "id": "756449e1ba2ecfc88ed823ad",
+      "title": "【PC版無料配布】永遠の1日を繰り返し8人のターゲットを抹殺せよ―タイムループFPS・ADV『DEATHLOOP』ホリデーセール中のEpic Gamesストアにて12月26日まで",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176551.html",
+      "publishedAt": "2026-12-25T16:00:21.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176551.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "7216f45082be90afd904785a",
+      "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487244/",
+      "publishedAt": "2026-12-25T16:00:07.000Z",
+      "description": "<p><img width=\"1920\" height=\"1080\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header.jpg 1920w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header-1536x864.jpg 1536w\" sizes=\"(max-width: 1920px) 100vw, 1920px\" /></p>Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487244/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
+      ]
+    },
+    {
+      "id": "24767dd27e6f8cbdbf3d0ade",
+      "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
+      "url": "https://product.st.inc/entry/2026/12/25/232243",
+      "publishedAt": "2026-12-25T15:53:52.000Z",
+      "description": "&#x30C6;&#x30AF;&#x30CE;&#x30ED;&#x30B8;&#x30FC;&#x90E8;&#x9580;&#x6280;&#x8853;&#x63A8;&#x9032;&#x672C;&#x90E8; Ruby &#x30C7;&#x30D9;&#x30ED;&#x30C3;&#x30D7;&#x30E1;&#x30F3;&#x30C8;&#x30C1;&#x30FC;&#x30E0;&#x306E;&#x7B39;&#x7530;&#xFF08;ko1&#xFF09;&#x3068;&#x9060;&#x85E4;&#xFF08;mame&#xFF09;&#x3067;&#x3059;&#x3002;Ruby (MRI: Matz Ruby Implementation&#x3001;&#x3044;&#x308F;&#x3086;&#x308B; ruby &#x30B3;&#x30DE;&#x30F3;&#x30C9;) &#x306E;&#x958B;&#x767A;&#x3092;&#x3057;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x304A;&#x91D1;&#x3092;&#x3082;&#x3089;&#x3063;&#x3066; Ruby &#x3092;&#x958B;&#x767A;&#x3057;&#x3066;&#x3044;&#x308B;&#x306E;&#x3067;&#x30D7;&#x30ED;&#x306E; Ruby &#x30B3;&#x30DF;&#x30C3;&#x30BF;&#x3067;&#x3059;&#x3002; &#x672C;&#x65E5; 12/25 &#x306B;&#x3001;&#x6052;&#x4F8B;&#x306E;&#x30AF;&#x30EA;&#x30B9;&#x30DE;&#x30B9;&#x30EA;&#x30EA;&#x30FC;&#x30B9;&#x3068;&#x3057;&#x3066;&#x3001;Ruby 4.1.0 &#x304C;&#x30EA;...",
+      "bookmarks": 5,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://product.st.inc/entry/2026/12/25/232243",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク",
+        "企業テックブログRSS（yamadashy）",
+        "STORES Product Blog"
+      ]
+    },
+    {
+      "id": "62f77d4ddf9d91aac245c94f",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://docs.inference.coop/\">https://docs.inference.coop/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050669\">https://news.ycombinator.com/item?id=51050669</a></p>\n<p>Points: 249</p>\n<p># Comments: 94</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://docs.inference.coop/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "54e2aa6d079b766fbaa38d77",
+      "title": "「開発ソフトではなく、注いだ愛と労力で評価して」“圧倒的に好評”おもちゃホラー『Tattletail』のファンリメイク、PS4/5向けソフトでの開発方針に関して説明",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176550.html",
+      "publishedAt": "2026-12-25T15:45:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176550.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "977dd5f6b313084e674081b2",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "description": "\n<p>Just read through Anthropic’s privacy policy<p><a href=\"https://www.anthropic.com/legal/privacy\" rel=\"nofollow\">https://www.anthropic.com/legal/privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?<p>That would explain these subsidized $20/$200 subscriptions.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050528\">https://news.ycombinator.com/item?id=51050528</a></p>\n<p>Points: 227</p>\n<p># Comments: 159</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51050528",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "8847abb6cb41f49e2af6415f",
+      "title": "『Metro: Last Light』が16FPS→245FPSに！2010年頃の作品で重い“PhysX”を高速化する無料ツール「UnhobbleX」公開",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176549.html",
+      "publishedAt": "2026-12-25T15:30:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176549.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "daade5ef7b57d913ce0a9eef",
+      "title": "発売から9年、カーレーシングSLG『Revhead』にマルチプレイがついに登場へ！オープンベータテスト実施予定、参加者も募集中",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176548.html",
+      "publishedAt": "2026-12-25T15:15:02.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176548.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "9412ca46d9d9d8ec612112a9",
+      "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ",
+      "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+      "publishedAt": "2026-12-25T15:08:20.000Z",
+      "description": "TL;DR &#x30DE;&#x30EB;&#x30A6;&#x30A7;&#x30A2;&#x30A2;&#x30CA;&#x30EA;&#x30B9;&#x30C8;&#x306E;&#x4ED5;&#x4E8B;&#x306F;&#x30D5;&#x30A9;&#x30EC;&#x30F3;&#x30B8;&#x30C3;&#x30AF;&#x3092;&#x3059;&#x308B;&#x3053;&#x3068;&#x3067;&#x306F;&#x306A;&#x304F;AI&#x304C;&#x5B89;&#x5FC3;&#x3057;&#x3066;&#x30D5;&#x30A9;&#x30EC;&#x30F3;&#x30B8;&#x30C3;&#x30AF;&#x3067;&#x304D;&#x308B;&#x3088;&#x3046;&#x306A;&#x74B0;&#x5883;&#x3092;&#x4F5C;&#x308B;&#x3053;&#x3068;&#x306B;&#x306A;&#x3063;&#x305F; &#x30CF;&#x30FC;&#x30CD;&#x30B9;&#x3068;&#x304B;&#x9811;&#x5F35;&#x3063;&#x3066;&#x7D44;&#x307F;&#x7ACB;&#x3066;&#x306A;&#x304F;&#x3066;&#x3082;&#x304A;&#x91D1;&#x7A4D;&#x3093;&#x3067;&#x30E2;&#x30C7;&#x30EB;&#x306E;&#x529B;&#x3067;&#x6BB4;&#x308B;&#x3060;&#x3051;&#x3067;&#x30EA;&#x30D0;&#x30FC;&#x30B9;&#x30A8;&#x30F3;&#x30B8;&#x30CB;&#x30A2;&#x30EA;&#x30F3;&#x30B0;&#x306F;&#x5341;&#x5206;&#x3067;&#x304D;&#x308B;&#x3057;&#x3001;&#x30B5;&#x30FC;&#x30D3;&#x30B9;&#x5951;&#x7D04;&#x3059;&#x308B;&#x3053;&#x3068;&#x3084;&#x4EBA;&#x4EF6;&#x8CBB;&#x8003;&#x3048;&#x308B;&#x3068;&#x5168;&#x7136;&#x5B89;&#x3044; TL;DR &#x306F;&#x3058;&#x3081;&#x306B; Fl...",
+      "bookmarks": 15,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
+      "id": "4b60b636673308c9eebd96f5",
+      "title": "フロム・ソフトウェアのニューイヤーカードキャンペーン開催中！抽選で『The Duskbloods』『ARMORED CORE PRISONER'S VIGIL』などのグッズが当たるかも",
+      "url": "http://www.gamespark.jp/article/2026/12/26/176547.html",
+      "publishedAt": "2026-12-25T15:00:21.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/26/176547.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "e46546b0fc585fa18b1819c6",
+      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+      "url": "https://gigazine.net/news/20261226&#45;batteryhub/",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "description": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。<p><b><a href=\"https://gigazine.net/news/20261226&#45;batteryhub/\">続きを読む...</a></b></p>",
+      "bookmarks": null,
+      "sourceName": "GIGAZINE",
+      "category": "engineer",
+      "feedId": "digest-10",
+      "topic": "総合",
+      "canonicalUrl": "https://gigazine.net/news/20261226&#45;batteryhub/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "GIGAZINE"
+      ]
+    },
+    {
+      "id": "9f78c957a30a410ea9ee27ac",
+      "title": "手順書のないAWSハンズオン！Jr. Champions主催「Serverless Quest on AWS」をゼネットで開催しました",
+      "url": "https://media.zenet-web.co.jp/entry/2026/12/26/000000",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "description": "AWS初心者でも楽しめるサーバーレス障害対応ハンズオン「Serverless Quest on AWS」のイベントレポート。会社を越えたジュニチャンメンバーでの企画・運営の舞台裏や、参加者の反応をお届けします。",
+      "bookmarks": null,
+      "sourceName": "Zenet Tech Blog",
+      "category": "engineer",
+      "feedId": "tbrf-yamadashy-aggregate",
+      "sourceRefs": [
+        "企業テックブログRSS（yamadashy）",
+        "Zenet Tech Blog"
+      ],
+      "canonicalUrl": "https://media.zenet-web.co.jp/entry/2026/12/26/000000",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z"
+    },
+    {
+      "id": "da2f7bc08c9ff95b27b97444",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "publishedAt": "2026-12-25T14:59:10.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793\">https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050196\">https://news.ycombinator.com/item?id=51050196</a></p>\n<p>Points: 475</p>\n<p># Comments: 366</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "2769eee229c06c0f21077fb3",
+      "title": "[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
+      "url": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/",
+      "publishedAt": "2026-12-25T14:53:59.000Z",
+      "description": "Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡単な依頼は安価なモデルへ自動で振り分けて生成AIのコストを抑えます。導入手順と、コストを最大71%削減したmonday.comの検証結果も紹介します。",
+      "bookmarks": null,
+      "sourceName": "DevelopersIO",
+      "category": "engineer",
+      "feedId": "digest-3",
+      "topic": "技術",
+      "canonicalUrl": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "DevelopersIO"
+      ]
+    },
+    {
+      "id": "136cf506eb9631b262db4d37",
+      "title": "サイバーコネクトツーCEOがデマIP新作ゲーム情報に注意喚起―「手がける予定は一切ございません」",
+      "url": "http://www.gamespark.jp/article/2026/12/25/176546.html",
+      "publishedAt": "2026-12-25T14:45:02.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176546.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "dcd6b36c415b98970ff5cbd4",
+      "title": "聖夜にオレのM5 MacStudioはErgoの夢を見るか？",
+      "url": "https://blog.serverworks.co.jp/ergo-with-macstudio",
+      "publishedAt": "2026-12-25T14:38:22.000Z",
+      "description": "こんにちは。AIに脳を焼かれっぱなしのAIエンジニア、大石です。 いやー、ついにAWSからもオープンウェイトモデル Ergoがでましたね！私は発表の瞬間re:Inventの会場にいたんですが、これはさすがにワクワクしました。キーノートそっちのけですぐにHugging Faceにアクセスしたんです。「いますぐインストールしよう」と思って。 ・・ このちょっと前に、512GBメモリのM5 Ultra ",
+      "bookmarks": null,
+      "sourceName": "サーバーワークスエンジニアブログ",
+      "category": "engineer",
+      "feedId": "tbrf-yamadashy-aggregate",
+      "sourceRefs": [
+        "企業テックブログRSS（yamadashy）",
+        "サーバーワークスエンジニアブログ"
+      ],
+      "canonicalUrl": "https://blog.serverworks.co.jp/ergo-with-macstudio",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z"
+    },
+    {
+      "id": "f6ca570a6e29dc76f393cabc",
+      "title": "GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る",
+      "url": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+      "publishedAt": "2026-12-25T14:38:17.000Z",
+      "description": "satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。一方で、音楽制作の話は探しにいかないとあまり見かけません。Astra が API に登場した のが 12 月 11 日、ChatGPT と Code",
+      "bookmarks": null,
+      "sourceName": "ソフトバンク株式会社_satto開発チームのフィード",
+      "category": "engineer",
+      "feedId": "tbrf-yamadashy-aggregate",
+      "sourceRefs": [
+        "企業テックブログRSS（yamadashy）",
+        "ソフトバンク株式会社_satto開発チームのフィード"
+      ],
+      "canonicalUrl": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z"
+    },
+    {
+      "id": "c388c7250e481a5a0afebe77",
+      "title": "AAuthをめぐるAIエージェントの認可設計の議論",
+      "url": "https://zenn.dev/mkj/articles/f3095b2f7698ff",
+      "publishedAt": "2026-12-25T14:31:21.000Z",
+      "description": "この記事は、松尾研究所アドベントカレンダー2026の記事です。 AIエージェントに外部サービスの情報を参照させる使い方が身近になってきました。 CodexにSlackやGoogle Driveのプラグインを入れて接続させれば、Codexから簡単に資料を探させることができ、ユーザはAIエージェントが裏側でどう動いているかをあまり意識せずに便益を受けられます。 当然ながらAIエージェントがサービス内の情報を参照するには、ユーザがAIエージェントにアクセスを許可する必要があります。 一方サービス側は、そのAIエージェントから操作を要求されるたびに、与えられた権限で実行できる操作かを確認します。...",
+      "bookmarks": null,
+      "sourceName": "松尾研究所",
+      "category": "engineer",
+      "feedId": "tbrf-matsuo-lab",
+      "canonicalUrl": "https://zenn.dev/mkj/articles/f3095b2f7698ff",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "松尾研究所"
+      ]
+    },
+    {
+      "id": "4376ed8548ae18a42bb06cc2",
+      "title": "2027年のメモリ市場には「供給過剰」の可能性も？米国規制強化で中国企業に買い控えの動きと台湾市場調査会社発表",
+      "url": "http://www.gamespark.jp/article/2026/12/25/176545.html",
+      "publishedAt": "2026-12-25T14:30:02.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176545.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "50f803faa63bf95ef4517174",
+      "title": "岐阜・下呂温泉「小川屋」を舞台にした恋愛リアリティーショー「LOVE CHECK-IN」配信！1泊2日の濃密な出会いを描く",
+      "url": "https://getnews.jp/archives/3763799",
+      "publishedAt": "2026-12-25T14:30:00.000Z",
+      "description": "  ",
+      "bookmarks": null,
+      "sourceName": "ガジェット通信",
+      "category": "engineer",
+      "feedId": "digest-8",
+      "topic": "総合",
+      "canonicalUrl": "https://getnews.jp/archives/3763799",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ガジェット通信"
+      ]
+    },
+    {
+      "id": "b92ef55f86a8d569a7e622cd",
+      "title": "冬の防寒対策は厚さより素材で選ぶ。宇宙服素材を採用した極暖ベスト",
+      "url": "https://www.lifehacker.jp/article/machi-ya-aerogelbest-start-994817/",
+      "publishedAt": "2026-12-25T14:30:00.000Z",
+      "description": "宇宙服素材を採用したエアロゲル中綿の立ち襟ベスト。微細な球状構造の中綿が空気を抱えて軽く暖かく撥水4〜5級の表地と防風加工で冬の山歩きにも通勤にも頼れます。",
+      "bookmarks": null,
+      "sourceName": "ライフハッカー日本版",
+      "category": "engineer",
+      "feedId": "digest-23",
+      "topic": "ビジネス",
+      "canonicalUrl": "https://www.lifehacker.jp/article/machi-ya-aerogelbest-start-994817/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ライフハッカー日本版"
+      ]
+    },
+    {
+      "id": "fa1cb252158ad0a68f39b6d4",
+      "title": "Databricks Unity Catalog のアクセス制御(権限・row filter / column mask・ABAC)を Free Edition で試してみた",
+      "url": "https://dev.classmethod.jp/articles/databricks-unity-catalog-access-control-free-edition/",
+      "publishedAt": "2026-12-25T14:27:05.000Z",
+      "description": "Unity Catalog のアクセス制御について、権限付与から ABAC policy までを実際に手を動かして確認してみました。",
+      "bookmarks": null,
+      "sourceName": "DevelopersIO",
+      "category": "engineer",
+      "feedId": "digest-3",
+      "topic": "技術",
+      "canonicalUrl": "https://dev.classmethod.jp/articles/databricks-unity-catalog-access-control-free-edition/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "DevelopersIO"
+      ]
+    },
+    {
+      "id": "852520454f04220077f4e483",
+      "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
+      "url": "https://www.4gamer.net/games/918/G091829/20261225073/",
+      "publishedAt": "2026-12-25T14:26:44.000Z",
+      "description": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さんが担当している。リリックビデオも公開された。",
+      "bookmarks": null,
+      "sourceName": "4Gamer.net",
+      "category": "engineer",
+      "feedId": "digest-15",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://www.4gamer.net/games/918/G091829/20261225073/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "4Gamer.net"
+      ]
+    },
+    {
+      "id": "ff5bc89e4db51c34bb03be40",
+      "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+      "url": "https://gigazine.net/news/20261225-disc-image-studio/",
+      "publishedAt": "2026-12-25T14:19:15.000Z",
+      "description": "&#x5149;&#x30C7;&#x30A3;&#x30B9;&#x30AF;&#x306E;&#x76E4;&#x9762;&#x306B;&#x30A4;&#x30E9;&#x30B9;&#x30C8;&#x3084;&#x6587;&#x5B57;&#x3092;&#x713C;&#x304D;&#x4ED8;&#x3051;&#x308B;&#x306B;&#x306F;&#x3001;&#x304B;&#x3064;&#x3066;&#x5C02;&#x7528;&#x30C9;&#x30E9;&#x30A4;&#x30D6;&#x3084;&#x5C02;&#x7528;&#x30E1;&#x30C7;&#x30A3;&#x30A2;&#x304C;&#x5FC5;&#x8981;&#x3067;&#x3057;&#x305F;&#x3002;&#x305D;&#x3053;&#x3067;&#x30EC;&#x30FC;&#x30B6;&#x30FC;&#x3067;&#x4FE1;&#x53F7;&#x3092;&#x523B;&#x3080;&#x7269;&#x7406;&#x5C64;&#x898F;&#x683C;&#x306B;&#x6CBF;&#x3063;&#x3066;&#x66F8;&#x304D;&#x8FBC;&#x307F;&#x7528;&#x30C7;&#x30FC;&#x30BF;&#x3092;&#x751F;&#x6210;&#x3057;&#x3001;&#x4E00;&#x822C;&#x7684;&#x306A;&#x5149;&#x5B66;&#x30C9;&#x30E9;&#x30A4;&#x30D6;&#x3068;&#x901A;&#x5E38;&#x306E;CD&#x3084;&#x7247;&#x9762;&#x4E00;&#x5C64;&#x306E;DVD&#x30FB;Blu-ray&#x3060;&#x3051;&#x3067;&#x8A18;&#x9332;&#x9762;&#x306B;&#x76EE;&#x306B;&#x898B;&#x3048;&#x308B;&#x753B;&#x50CF;&#x3092;&#x63CF;&#x304D;&#x51FA;&#x305B;&#x308B;&#x307B;&#x304B;&#x3001;&#x901A;&#x5E38;&#x306E;&#x30C7;&#x30FC;&#x30BF;&#x4FDD;&#x5B58;&#x3068;&#x306E;&#x4E21;&#x7ACB;&#x3084;&#x5B9F;&#x9A13;...",
+      "bookmarks": 21,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://gigazine.net/news/20261225-disc-image-studio/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
+      "id": "29785e3848eb4ff468be9985",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "publishedAt": "2026-12-25T14:05:26.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0\">https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049698\">https://news.ycombinator.com/item?id=51049698</a></p>\n<p>Points: 111</p>\n<p># Comments: 38</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "f908ff6d9976785a35c4c29b",
+      "title": "日本の海岸舞台の釣りゲー『Waterscape Atlas』Steam向けにリリース。釣って、建てて、爆破もできる！？",
+      "url": "http://www.gamespark.jp/article/2026/12/25/176544.html",
+      "publishedAt": "2026-12-25T14:00:03.000Z",
+      "description": "",
+      "bookmarks": null,
+      "sourceName": "Game*Spark",
+      "category": "engineer",
+      "feedId": "digest-18",
+      "topic": "ゲーム",
+      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176544.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Game*Spark"
+      ]
+    },
+    {
+      "id": "b955116efd5789be08b8f8e2",
+      "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu&#45;rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+      "url": "https://gigazine.net/news/20261225&#45;disc&#45;image&#45;studio/",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "description": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツールが「Disc Image Studio」です。<p><b><a href=\"https://gigazine.net/news/20261225&#45;disc&#45;image&#45;studio/\">続きを読む...</a></b></p>",
+      "bookmarks": null,
+      "sourceName": "GIGAZINE",
+      "category": "engineer",
+      "feedId": "digest-10",
+      "topic": "総合",
+      "canonicalUrl": "https://gigazine.net/news/20261225&#45;disc&#45;image&#45;studio/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "GIGAZINE"
+      ]
+    },
+    {
+      "id": "e5ebd4937881043885ee2dcb",
+      "title": "データセンター、お金を払わず水を1億1000万リットル使用",
+      "url": "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "description": "米ジョージア州のQTSデータセンターが水道局に無断で約1億1300万リットルの水を使用していたことが判明。地域住民の生活や水資源への深刻な負担が浮き彫りになりました。",
+      "bookmarks": null,
+      "sourceName": "ギズモード・ジャパン",
+      "category": "engineer",
+      "feedId": "digest-13",
+      "topic": "端末",
+      "canonicalUrl": "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ギズモード・ジャパン"
+      ]
+    },
+    {
+      "id": "9bdf4e3db2113bfe639de424",
+      "title": "お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい",
+      "url": "https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "description": "厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。",
+      "bookmarks": null,
+      "sourceName": "ライフハッカー日本版",
+      "category": "engineer",
+      "feedId": "digest-23",
+      "topic": "ビジネス",
+      "canonicalUrl": "https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ライフハッカー日本版"
+      ]
+    },
+    {
+      "id": "4e745d95d58be6c23abe1d13",
+      "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487229/",
+      "publishedAt": "2026-12-25T13:48:54.000Z",
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header-1536x864.jpg 1536w\" sizes=\"(max-width: 1600px) 100vw, 1600px\" /></p>『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487229/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
+      ]
+    },
     {
       "id": "b3523aa6a3c5c75ee0347799",
       "title": "「消えゆく東京」舞台の3DピクセルアートADV『Tokyo Stories』2027年中に発売予定と発表！ウィッシュリストも10万件突破",
@@ -19,6 +962,40 @@
       ]
     },
     {
+      "id": "ad6f71c1d774746474e57558",
+      "title": "作り置きや余りものを小分けで保存。お弁当作りが続きそうな山崎実業の便利アイテム",
+      "url": "https://www.lifehacker.jp/article/2612-yamazaki-tower-freezer-container/",
+      "publishedAt": "2026-12-25T13:45:00.000Z",
+      "description": "Yamazaki（山崎実業）のtowerシリーズ「冷凍おかず容器」のレビュー記事です。お弁当作りのハードルを少し下げてくれる便利なアイテムを実際にお弁当作りに活用してみました。",
+      "bookmarks": null,
+      "sourceName": "ライフハッカー日本版",
+      "category": "engineer",
+      "feedId": "digest-23",
+      "topic": "ビジネス",
+      "canonicalUrl": "https://www.lifehacker.jp/article/2612-yamazaki-tower-freezer-container/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ライフハッカー日本版"
+      ]
+    },
+    {
+      "id": "fed99f1d99c6411887c099f4",
+      "title": "2026年振り返り：コミュニティでもらった Give を、今度は自分から【一人アドカレ最終日】",
+      "url": "https://qiita.com/shahin0809/items/c699a9bdd69c1b6e5960?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "publishedAt": "2026-12-25T13:44:16.000Z",
+      "description": "はじめに\nメリークリスマス🎄 一人アドカレ25日目ロホマン シャヒンです、\nついに最終日です！\nこの記事は、次の Advent Calendar 2026 の25日目です。\n\nVS Code × GitHub Copilot × GitHub の DevOps Tips・...",
+      "sourceName": "Qiita人気投稿",
+      "category": "engineer",
+      "feedId": "digest-5",
+      "topic": "技術",
+      "canonicalUrl": "https://qiita.com/shahin0809/items/c699a9bdd69c1b6e5960",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Qiita人気投稿"
+      ],
+      "bookmarks": null
+    },
+    {
       "id": "c2f74b3520e0eb3402e9a4e9",
       "title": "量子化とは？ LLMのメモリ使用量を削減する仕組み",
       "url": "https://qiita.com/code_penguin/items/0400723c1102e3ef9954",
@@ -33,6 +1010,22 @@
         "Qiita（タグ: LLM）"
       ],
       "bookmarks": null
+    },
+    {
+      "id": "8561ce065e3cd2a92a634777",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "description": "\n<p>Article URL: <a href=\"https://grugbrain.dev/\">https://grugbrain.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049398\">https://news.ycombinator.com/item?id=51049398</a></p>\n<p>Points: 541</p>\n<p># Comments: 180</p>\n",
+      "bookmarks": null,
+      "sourceName": "Hacker News（100pt以上）",
+      "category": "engineer",
+      "feedId": "oai-hn-100",
+      "canonicalUrl": "https://grugbrain.dev/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Hacker News（100pt以上）"
+      ]
     },
     {
       "id": "27f4f87bcd1f71749ce67474",
@@ -103,6 +1096,23 @@
       ]
     },
     {
+      "id": "4821582482e3a4ef7b383b0b",
+      "title": "Ruby 4.1.0がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_25/163374",
+      "publishedAt": "2026-12-25T13:28:01.000Z",
+      "description": "Ruby 4.1.0がリリースされました。毎年クリスマスの定期リリースです。 リリース情報: Ruby 4.1.0 Released | Ruby 以下のポストなどでも言及されているように、Ruby 4.1.0はメモリ効率が大きく改善され、ZJITもYJIT並みに高速化されたとのことです。 It's almost Christmas and you know what that means: Ru",
+      "bookmarks": null,
+      "sourceName": "TechRacho",
+      "category": "engineer",
+      "feedId": "tbrf-yamadashy-aggregate",
+      "sourceRefs": [
+        "企業テックブログRSS（yamadashy）",
+        "TechRacho"
+      ],
+      "canonicalUrl": "https://techracho.bpsinc.jp/hachi8833/2026_12_25/163374",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z"
+    },
+    {
       "id": "acbf2e4b29992148fd5d3fc6",
       "title": "オープンウェイトモデルとは何か、なぜ最近重要視されているのかを初心者向けに整理した",
       "url": "https://qiita.com/i0ri/items/3f34e5c54c85c2bc15a0",
@@ -150,6 +1160,23 @@
         "Qiita（タグ: LLM）"
       ],
       "bookmarks": null
+    },
+    {
+      "id": "80e1622f1400dd15c80ae80d",
+      "title": "毎日使うイヤホン、意外と汚れてるかもよ。私は専用の「お掃除ペン」で大掃除しました",
+      "url": "https://getnews.jp/archives/3763798",
+      "publishedAt": "2026-12-25T13:15:12.000Z",
+      "description": "  ",
+      "bookmarks": null,
+      "sourceName": "ガジェット通信",
+      "category": "engineer",
+      "feedId": "digest-8",
+      "topic": "総合",
+      "canonicalUrl": "https://getnews.jp/archives/3763798",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ガジェット通信"
+      ]
     },
     {
       "id": "d2cb5394d3514d6bd8e1c444",
@@ -304,6 +1331,22 @@
       ]
     },
     {
+      "id": "53355079cb817c8cca328f53",
+      "title": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
+      "url": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "publishedAt": "2026-12-25T12:51:05.000Z",
+      "description": "VRAM 8GB のノート PC（RTX 4070 Laptop GPU）でも、ローカル LLM だけで 253 ページ（14,235 行）の英語文書を完走し、4,136 語を 54.75 秒で翻訳できます。 クラウド API を使わず、データを 1 バイトも外部へ送らずに長文翻訳を実用レベルまで引き上げるために行った設定と、実測データをまとめます。 最初は「ローカル LLM をそのまま呼ぶだけ」の構成でしたが、長文文書を投げると以下の問題が起きました。 遅すぎる：1 文ずつの逐次処理だと、数千行で数時間〜丸 1 日コースになる。 熱と VRAM の限界：ノート GPU なので、連続推論...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
+      ]
+    },
+    {
       "id": "209376e638a03d4213826dc3",
       "title": "モバイルバッテリーや旧スマホは大掃除の分別に注意。リチウムイオン電池の廃棄物処理での発煙・発火などは令和7年度39,282件",
       "url": "https://www.appbank.net/2026/12/25/iphone-news/3215453.php",
@@ -351,6 +1394,23 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "ライフハッカー日本版"
+      ]
+    },
+    {
+      "id": "56cbee8ce1517378349008a4",
+      "title": "北海道の新たな冬土産！てん菜糖と濃厚ミルクの“サクほろ”食感のミルク菓子「みるくのゆき」が発売",
+      "url": "https://getnews.jp/archives/3763800",
+      "publishedAt": "2026-12-25T12:45:00.000Z",
+      "description": "  ",
+      "bookmarks": null,
+      "sourceName": "ガジェット通信",
+      "category": "engineer",
+      "feedId": "digest-8",
+      "topic": "総合",
+      "canonicalUrl": "https://getnews.jp/archives/3763800",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "ガジェット通信"
       ]
     },
     {
@@ -439,6 +1499,22 @@
       ]
     },
     {
+      "id": "3bf64df2060e95682bbfb438",
+      "title": "HypePaper：論文を読む人・書く人のためのAIエージェント型リサーチツール",
+      "url": "https://zenn.dev/ca1773130n/articles/cf38a40631c811",
+      "publishedAt": "2026-12-25T12:24:23.000Z",
+      "description": "分野にもよりますが、arXivには毎日何十本も新しい論文が上がってきます。人気の分野だと1日に数百本という日もあります。AIのおかげで実装も実験も速くなったし、エージェントに研究を手伝わせるのも当たり前になってきたからでしょうか。3〜6か月前のトップ会議の論文が、もう古く見えてしまいます。 少し前までは、トップ会議とジャーナルさえ押さえておけばなんとかなりました。今はとても追いきれません。 私は研究者ではないのですが、研究の現場で働いていて、新しい論文を実際の課題に使うのが主な仕事です。なので「これ、今のSOTAはどの論文？」と思うことがしょっちゅうあります。そのたびにarXivとGoo...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/ca1773130n/articles/cf38a40631c811",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
+      ]
+    },
+    {
       "id": "a73b545eafe1b6b97655348e",
       "title": "『スペースインベーダー』と「niko and &#8230;」が初コラボ。刺繍スウェットや温感マグなど全15型が2027年1月1日発売",
       "url": "https://www.appbank.net/2026/12/25/game/3215363.php",
@@ -478,7 +1554,7 @@
       "url": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
       "publishedAt": "2026-12-25T12:05:31.000Z",
       "description": "Facebook&#x3084;Instagram&#x306B;&#x306F;&#x8A50;&#x6B3A;&#x306E;&#x5E83;&#x544A;&#x304C;&#x898B;&#x3089;&#x308C;&#x3001;&#x4E2D;&#x306B;&#x306F;&#x8457;&#x540D;&#x4EBA;&#x306B;&#x306A;&#x308A;&#x3059;&#x307E;&#x3057;&#x305F;&#x60AA;&#x8CEA;&#x306A;&#x3082;&#x306E;&#x3082;&#x6D41;&#x901A;&#x3057;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x305F;&#x3060;&#x3001;&#x5B9F;&#x696D;&#x5BB6;&#x306E;&#x524D;&#x6FA4;&#x53CB;&#x4F5C;&#x6C0F;&#x306A;&#x3069;&#x304C;&#x8A34;&#x8A1F;&#x3092;&#x8D77;&#x3053;&#x3057;&#x3066;&#x3044;&#x308B;&#x3082;&#x306E;&#x306E;&#x3001;&#x300C;&#x8A50;&#x6B3A;&#x5E83;&#x544A;&#x306E;&#x6D41;&#x901A;&#x3092;&#x8A31;&#x3057;&#x305F;&#x300D;&#x3068;&#x3044;&#x3046;&#x70B9;&#x3067;Meta&#x304C;&#x6CD5;&#x5F8B;&#x306B;&#x9055;&#x53CD;&#x3057;&#x305F;&#x3068;&#x8A8D;&#x3081;&#x3089;&#x308C;&#x305F;&#x4F8B;&#x306F;&#x307B;&#x3068;&#x3093;&#x3069;&#x3042;&#x308A;&#x307E;&#x305B;&#x3093;&#x3002;&#x8A50;&#x6B3A;&#x5E83;&#x544A;&#x8A34;&#x8A1F;&#x3067;Meta&#x306B;&#x52DD;&#x3066;&#x308B;&#x898B;&#x8FBC;&#x307F;&#x306F;&#x3042;&#x308B;&#x306E;&#x304B;&#x3001;&#x8A34;&#x8A1F;&#x304C;&#x68C4;...",
-      "bookmarks": 8,
+      "bookmarks": 22,
       "sourceName": "はてなブックマーク",
       "category": "engineer",
       "feedId": "digest-0",
@@ -504,6 +1580,23 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "ガジェット通信"
+      ]
+    },
+    {
+      "id": "a0b47c5a034da092d6b7a156",
+      "title": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
+      "url": "https://note.com/min10green/n/nb10d9584369b",
+      "publishedAt": "2026-12-25T12:00:39.000Z",
+      "description": "AI&#x3082;&#x51FA;&#x3066;&#x304D;&#x305F;&#x3057;&#x3001;&#x306A;&#x306B;&#x304C;&#x30A6;&#x30B1;&#x308B;&#x304B;&#x3082;&#x308F;&#x304B;&#x3093;&#x306A;&#x3044;&#x3057;&#x3001;&#x7DE8;&#x96C6;&#x8005;&#x3068;&#x3057;&#x3066;&#x306E;&#x30AD;&#x30E3;&#x30EA;&#x30A2;&#x3082;&#x3053;&#x3053;&#x307E;&#x3067;&#x3060;&#x3002;&#x3082;&#x3046;&#x3044;&#x3063;&#x305D;&#x8F9E;&#x3081;&#x3066;&#x3057;&#x307E;&#x304A;&#x3046;&#x304B;&#x2026;&#x2026;&#x3002; &#x308F;&#x305F;&#x3057;&#x306F;&#x7D04;6&#x5E74;&#x9593;&#x3001;&#x7D4C;&#x55B6;&#x8005;&#x3055;&#x3093;&#x306E;&#x3053;&#x3068;&#x3070;&#x3092;&#x7DE8;&#x96C6;&#x3057;&#x3066;note&#x3084;X&#x3067;&#x306E;&#x767A;&#x4FE1;&#x3092;&#x304A;&#x624B;&#x4F1D;&#x3044;&#x3059;&#x308B;&#x4ED5;&#x4E8B;&#x3092;&#x3057;&#x3066;&#x304D;&#x305F;&#x306E;&#x3067;&#x3059;&#x304C;&#x3001;&#x6B63;&#x76F4;&#x3053;&#x306E;1&#x5E74;&#x306F;&#x3001;&#x307B;&#x3068;&#x3093;&#x3069;&#x3053;&#x3093;&#x306A;&#x6C17;&#x5206;&#x3067;&#x3057;&#x305F;&#x3002; &#x3044;&#x307E;&#x307E;&#x3067;&#x8AAD;&#x307E;&#x308C;&#x3066;&#x3044;&#x305F;&#x306F;&#x305A;&#x306E;&#x30B3;&#x30F3;&#x30C6;&#x30F3;&#x30C4;&#x304C;&#x4F38;&#x3073;&#x306A;...",
+      "bookmarks": 54,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://note.com/min10green/n/nb10d9584369b",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
       ]
     },
     {
@@ -724,6 +1817,22 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "Hacker News（100pt以上）"
+      ]
+    },
+    {
+      "id": "78af3a783f293e466bdd2935",
+      "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+      "url": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "publishedAt": "2026-12-25T11:40:05.000Z",
+      "description": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶を出すな」と指示しても、与えられた記憶を無理やりねじ込む） 強い緊張イベントの直後でもステートレスに迎合状態へ戻る 本プロジェクト Meu（メウ / ミュー） では、性格心理学の Cyberne...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
       ]
     },
     {
@@ -1254,6 +2363,23 @@
       ]
     },
     {
+      "id": "fe387bc9a9570044e28ec6f9",
+      "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+      "publishedAt": "2026-12-25T10:38:44.000Z",
+      "description": "",
+      "bookmarks": 87,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
       "id": "c2704a40d99b53502b27edac",
       "title": "「ぷよクエ」， “ゆくぷよくるぷよキャンペーン”を開催",
       "url": "https://www.4gamer.net/games/202/G020261/20261225051/",
@@ -1492,6 +2618,23 @@
       ]
     },
     {
+      "id": "7e2e69433d6ceffd56a03c6c",
+      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "publishedAt": "2026-12-25T10:00:44.000Z",
+      "description": "Google&#x306E;Gemini 4 Neon&#x3068;Anthropic&#x306E;Claude Opus 5.5&#x306F;&#x30D7;&#x30ED;&#x30B0;&#x30E9;&#x30DF;&#x30F3;&#x30B0;&#x80FD;&#x529B;&#x3092;&#x6E2C;&#x5B9A;&#x3059;&#x308B;&#x30D9;&#x30F3;&#x30C1;&#x30DE;&#x30FC;&#x30AF;&#x3067;&#x540C;&#x7A0B;&#x5EA6;&#x306E;&#x30B9;&#x30B3;&#x30A2;&#x3092;&#x8A18;&#x9332;&#x3057;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x3057;&#x304B;&#x3057;&#x3001;&#x300C;&#x591A;&#x304F;&#x306E;&#x30E6;&#x30FC;&#x30B6;&#x30FC;&#x304C;&#x300E;Gemini 4 Neon&#x306E;&#x65B9;&#x304C;&#x4F7F;&#x3044;&#x5FC3;&#x5730;&#x304C;&#x826F;&#x3044;&#x300F;&#x3068;&#x5831;&#x544A;&#x3057;&#x3066;&#x3044;&#x308B;&#x300D;&#x3068;&#x306E;&#x3053;&#x3068;&#x3067;&#x3001;AI&#x30BD;&#x30D5;&#x30C8;&#x30A6;&#x30A7;&#x30A2;&#x30A8;&#x30F3;&#x30B8;&#x30CB;&#x30A2;&#x30EA;&#x30F3;&#x30B0;&#x30D7;&#x30E9;&#x30C3;&#x30C8;&#x30D5;&#x30A9;&#x30FC;&#x30E0;&#x30FB;Devin&#x3092;&#x958B;&#x767A;&#x3059;&#x308B;Cognition&#x304C;&#x3001;&#x5B9F;&#x969B;...",
+      "bookmarks": 15,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
       "id": "ca5c882fa7e77732724e3c53",
       "title": "サンリオが最多、『NieR』『ペルソナ』が続く―中国のヒットゲームと日本IPのコラボ調査",
       "url": "http://www.gamespark.jp/article/2026/12/25/176531.html",
@@ -1628,6 +2771,23 @@
       ]
     },
     {
+      "id": "9824a6b0858db25acba89fc2",
+      "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487183/",
+      "publishedAt": "2026-12-25T09:52:16.000Z",
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header-1536x864.jpg 1536w\" sizes=\"(max-width: 1600px) 100vw, 1600px\" /></p>日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487183/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
+      ]
+    },
+    {
       "id": "58e1e4159e8f46b089cf95c3",
       "title": "ファミマ『ファミマの無限クリーム』10品が80円引き。毎日先着45,000枚の『ファミペイ』クーポンを12月26日から配信",
       "url": "https://www.appbank.net/2026/12/25/casual-food/3215164.php",
@@ -1645,12 +2805,45 @@
       ]
     },
     {
+      "id": "f345607515e1788b2f49934a",
+      "title": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487182/",
+      "publishedAt": "2026-12-25T09:47:42.000Z",
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487182/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
+      ]
+    },
+    {
+      "id": "d8cf1f870e7daf016a0be9b0",
+      "title": "CCDV-Fの評価・テスト・デバッグ、どう判断する？回答が崩れた場面で考える3問",
+      "url": "https://zenn.dev/ray_keymaso/articles/ccdvf-evaluation-drill",
+      "publishedAt": "2026-12-25T09:47:32.000Z",
+      "description": "問い合わせの分類ミスを直したら、今度は別の回答が途中で切れた。こんなとき、どこから調べますか？ CCDV-Fの分野4「評価、テスト、デバッグ」は、2026年12月7日の改定で配点が10%になりました。社内ヘルプデスクの例で、修正前に決めること、失敗の原因、修正後の確認を1問ずつ試してみましょう。 各問で一つ選んだら「正解と解説を見る」を開いて、図と見比べてください。問題集の無料サンプルには、この記事とは別の3問があります。 PassCraftによる非公式の学習記事です。試験の発行元（Anthropic）とは一切提携していません。公式の一次資料（Claude Platform Docs・A...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/ray_keymaso/articles/ccdvf-evaluation-drill",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
+      ]
+    },
+    {
       "id": "0ea6cbc060f8bf6a6ced2713",
       "title": "最近流行ってるランダムチャットって電気通信事業の届出は必要なの？総務省に聞いてみた",
       "url": "https://zenn.dev/segfault/articles/1b2a7b938b59f1",
       "publishedAt": "2026-12-25T09:45:25.000Z",
       "description": "&#x554F;&#x3044;&#x5408;&#x308F;&#x305B;&#x5148; &#x554F;&#x3044;&#x5408;&#x308F;&#x305B;&#x5148;&#xFF1A;&#x7DCF;&#x52D9;&#x7701; &#x95A2;&#x6771;&#x7DCF;&#x5408;&#x901A;&#x4FE1;&#x5C40; &#x554F;&#x3044;&#x5408;&#x308F;&#x305B;&#x65B9;&#x6CD5;&#xFF1A;&#x516C;&#x5F0F;&#x30B5;&#x30A4;&#x30C8;&#x306E;&#x76F8;&#x8AC7;&#x30D5;&#x30A9;&#x30FC;&#x30E0; &#x56DE;&#x7B54;&#x65E5;&#xFF1A;2026&#x5E74;12&#x6708;11&#x65E5; &#x8CEA;&#x554F;&#x5185;&#x5BB9;&#x3068;&#x56DE;&#x7B54; &#x4EE5;&#x4E0B;&#x306F;&#x3001;&#x5B9F;&#x969B;&#x306B;&#x554F;&#x3044;&#x5408;&#x308F;&#x305B;&#x305F;&#x8CEA;&#x554F;&#x3068;&#x3001;&#x305D;&#x308C;&#x306B;&#x5BFE;&#x3059;&#x308B;&#x56DE;&#x7B54;&#x3067;&#x3059;&#x3002; &#x56DE;&#x7B54;&#x90E8;&#x5206;&#x306F;&#x3001;&#x3044;&#x305F;&#x3060;&#x3044;&#x305F;&#x6587;&#x9762;&#x3092;&#x305D;&#x306E;&#x307E;&#x307E;&#x63B2;&#x8F09;&#x3057;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002; 1. &#x5B8C;&#x5168;&#x7121;&#x6599;&#x30FB;&#x975E;&#x55B6;&#x5229;&#x306E;&#x5834;&#x5408;&#x3001;&#x5C4A;&#x51FA;&#x306F;&#x5FC5;&#x8981;&#x304B; &#x8CEA;&#x554F; &#x5E83;&#x544A;&#x3084;&#x6709;&#x6599;&#x6A5F;&#x80FD;...",
-      "bookmarks": 17,
+      "bookmarks": 58,
       "sourceName": "はてなブックマーク",
       "category": "engineer",
       "feedId": "digest-0",
@@ -1884,6 +3077,23 @@
       ]
     },
     {
+      "id": "4ac7ed83ef4829a63646b270",
+      "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+      "publishedAt": "2026-12-25T09:24:18.000Z",
+      "description": "2026&#x5E74;9&#x6708;&#x4EE5;&#x964D;&#x3001;&#x4E0D;&#x6B63;&#x30A2;&#x30AF;&#x30BB;&#x30B9;&#x3092;&#x53D7;&#x3051;&#x305F;&#x7D44;&#x7E54;&#x304C;&#x5FA9;&#x65E7;&#x3084;&#x5BFE;&#x7B56;&#x306E;&#x5F8C;&#x3001;&#x3042;&#x308B;&#x3044;&#x306F;&#x5BFE;&#x5FDC;&#x306E;&#x9014;&#x4E2D;&#x3067;&#x6539;&#x3081;&#x3066;&#x88AB;&#x5BB3;&#x3092;&#x516C;&#x8868;&#x3059;&#x308B;&#x4E8B;&#x4F8B;&#x304C;&#x76F8;&#x6B21;&#x3044;&#x3067;&#x3044;&#x307E;&#x3059;&#x3002;&#x3053;&#x3053;&#x3067;&#x306F;&#x95A2;&#x9023;&#x3059;&#x308B;&#x60C5;&#x5831;&#x3092;&#x307E;&#x3068;&#x3081;&#x307E;&#x3059;&#x3002; &#x5BFE;&#x7B56;&#x5F8C;&#x3084;&#x5BFE;&#x5FDC;&#x4E2D;&#x306B;&#x3082;&#x88AB;&#x5BB3;&#x3092;&#x516C;&#x8868;&#x3057;&#x305F;&#x7D44;&#x7E54; &#x5BFE;&#x8C61;&#x306F;2026&#x5E74;9&#x6708;&#x4EE5;&#x964D;&#x306B;&#x516C;&#x8868;&#x3055;&#x308C;&#x305F;&#x4E8B;&#x6848;&#x3067;&#x3001;&#x5FA9;&#x65E7;&#x3084;&#x5BFE;&#x7B56;&#x306E;&#x5F8C;&#x3001;&#x307E;&#x305F;&#x306F;&#x5BFE;&#x5FDC;&#x306E;&#x9014;&#x4E2D;&#x3067;&#x6539;&#x3081;&#x3066;&#x4E0D;&#x6B63;&#x30A2;&#x30AF;&#x30BB;&#x30B9;&#x304C;&#x8D77;&#x304D;&#x305F;&#x304B;&#x691C;&#x77E5;...",
+      "bookmarks": 14,
+      "sourceName": "はてなブックマーク",
+      "category": "engineer",
+      "feedId": "digest-0",
+      "topic": "技術",
+      "canonicalUrl": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "はてなブックマーク"
+      ]
+    },
+    {
       "id": "b3a953553fe5d2cfbf371606",
       "title": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
       "url": "https://www.4gamer.net/games/999/G999902/20261225037/",
@@ -1949,6 +3159,22 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "AppBank"
+      ]
+    },
+    {
+      "id": "3ba62cea2239df78452a7725",
+      "title": "EDINET XBRL × LLMで日本株選定パイプラインを作って厳格検証で潰すまで — 実装の罠5選とカナリア検査100%的中の記録",
+      "url": "https://zenn.dev/daisley/articles/7ac5bae892107d",
+      "publishedAt": "2026-12-25T09:17:33.000Z",
+      "description": "本記事は、EDINETの法定開示XBRL・日本語埋め込みモデル（cl-nagoya/ruri-v3-310m）・確率出力特化LLM（gemini-decision-2）を組み合わせて日本株選定パイプラインを構築し、ルックアヘッド・バイアスと生存バイアスを排した厳格検証の末に「現時点ではTOPIX/オルカンに勝てない」と結論づけて撤退した技術ポストモーテムです。 投資助言を目的とした記事ではありません。 Python + SQLite + EDINET API v2 + ruri-v3-310m（Colab GPU）+ gemini-decision-2（POST /v1beta/deci...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/daisley/articles/7ac5bae892107d",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
       ]
     },
     {
@@ -2212,7 +3438,7 @@
       "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
       "publishedAt": "2026-12-25T08:58:27.000Z",
       "description": "&#x5E73;&#x7D20;&#x3088;&#x308A;&#x300C;&#x697D;&#x5929;&#x30A6;&#x30A9;&#x30EC;&#x30C3;&#x30C8;&#x300D;&#x3092;&#x3054;&#x5229;&#x7528;&#x3044;&#x305F;&#x3060;&#x304D;&#x3001;&#x8AA0;&#x306B;&#x3042;&#x308A;&#x304C;&#x3068;&#x3046;&#x3054;&#x3056;&#x3044;&#x307E;&#x3059;&#x3002; &#x5F53;&#x793E;&#x3067;&#x306F;&#x3001;&#x6628;&#x4ECA;&#x306E;&#x6697;&#x53F7;&#x8CC7;&#x7523;&#x53D6;&#x5F15;&#x3092;&#x3081;&#x3050;&#x308B;&#x30BB;&#x30AD;&#x30E5;&#x30EA;&#x30C6;&#x30A3;&#x74B0;&#x5883;&#x306E;&#x6025;&#x6FC0;&#x306A;&#x5909;&#x5316;&#x3092;&#x9451;&#x307F;&#x3001;&#x304A;&#x5BA2;&#x69D8;&#x306E;&#x5927;&#x5207;&#x306A;&#x8CC7;&#x7523;&#x3092;&#x4E0D;&#x6B63;&#x30A2;&#x30AF;&#x30BB;&#x30B9;&#x7B49;&#x306E;&#x30EA;&#x30B9;&#x30AF;&#x304B;&#x3089;&#x5B88;&#x308B;&#x305F;&#x3081;&#x3001;&#x8A8D;&#x8A3C;&#x57FA;&#x76E4;&#x3092;&#x300C;&#x30D1;&#x30B9;&#x30AD;&#x30FC;&#x8A8D;&#x8A3C;&#x300D;&#x3078;&#x5B8C;&#x5168;&#x79FB;&#x884C;&#x3059;&#x308B;&#x3053;&#x3068;&#x3068;&#x3044;&#x305F;&#x3057;&#x307E;&#x3057;&#x305F;&#x3002; &#x3064;&#x304D;&#x307E;&#x3057;&#x3066;&#x306F;&#x3001;&#x8AA0;&#x306B;&#x6050;&#x308C;&#x5165;&#x308A;&#x307E;&#x3059;&#x304C;&#x3001;&#x4EE5;...",
-      "bookmarks": 102,
+      "bookmarks": 183,
       "sourceName": "はてなブックマーク",
       "category": "engineer",
       "feedId": "digest-0",
@@ -2331,7 +3557,7 @@
       "url": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
       "publishedAt": "2026-12-25T08:53:42.000Z",
       "description": "&#x682A;&#x5F0F;&#x4F1A;&#x793E;&#x30C7;&#x30A3;&#x30FC;&#x30A8;&#x30A4;&#x30C1;&#x30B7;&#x30FC;&#x7FFB;&#x8A33;&#x30FB;&#x901A;&#x8A33;&#x4E8B;&#x696D;&#x306E;&#x4E8B;&#x696D;&#x627F;&#x7D99;&#x306B;&#x95A2;&#x3059;&#x308B;&#x304A;&#x77E5;&#x3089;&#x305B; &#x2014; &#x7FFB;&#x8A33;&#x696D;&#x754C;&#x306B;&#x304A;&#x3051;&#x308B;&#x8001;&#x8217;&#x4F01;&#x696D;&#x3068;&#x3057;&#x3066;&#x306E;&#x30AF;&#x30AA;&#x30EA;&#x30C6;&#x30A3;&#x3068;&#x4FE1;&#x983C;&#x3092;&#x627F;&#x7D99; &#x2014; 2026&#x5E74;12&#x6708;25&#x65E5;&#x4ED8;&#x3092;&#x3082;&#x3061;&#x307E;&#x3057;&#x3066;&#x3001;&#x682A;&#x5F0F;&#x4F1A;&#x793E;&#x30DB;&#x30F3;&#x30E4;&#x30AF;&#x51FA;&#x7248;&#x793E;&#xFF08;&#x4EE5;&#x4E0B;&#x300C;&#x5F53;&#x793E;&#x300D;&#xFF09;&#x306F;&#x3001;&#x682A;&#x5F0F;&#x4F1A;&#x793E;&#x30C7;&#x30A3;&#x30FC;&#x30A8;&#x30A4;&#x30C1;&#x30B7;&#x30FC;&#xFF08;&#x4EE5;&#x4E0B;&#x300C;DHC&#x793E;&#x300D;&#xFF09;&#x306E;&#x7FFB;&#x8A33;&#x30FB;&#x901A;&#x8A33;&#x4E8B;&#x696D;&#x3092;&#x3001;&#x4E8B;&#x696D;&#x8B72;&#x6E21;&#x306E;&#x5F62;&#x3067;&#x627F;&#x7D99;&#x3044;&#x305F;&#x3057;&#x307E;&#x3057;&#x305F;&#x306E;&#x3067;&#x3001;&#x3053;&#x3053;...",
-      "bookmarks": 39,
+      "bookmarks": 67,
       "sourceName": "はてなブックマーク",
       "category": "engineer",
       "feedId": "digest-0",
@@ -2374,6 +3600,23 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "AppBank"
+      ]
+    },
+    {
+      "id": "648a9f14f8ebca0cd2a965e6",
+      "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487172/",
+      "publishedAt": "2026-12-25T08:48:03.000Z",
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>2027年3月上旬には、Steamコミュニティマーケットへの対応が予定されているという。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487172/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
       ]
     },
     {
@@ -2442,6 +3685,39 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "AppBank"
+      ]
+    },
+    {
+      "id": "68cc81af51f488335b245c1f",
+      "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487145/",
+      "publishedAt": "2026-12-25T08:39:21.000Z",
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>『白銀の城』のプレイアブルキャラのひとり「フウ」について、再び一風変わった戦法が編み出された。実用的なテクニックに加え見た目のインパクトも相まって、SNS上で話題となっている。",
+      "bookmarks": null,
+      "sourceName": "AUTOMATON",
+      "category": "engineer",
+      "feedId": "digest-21",
+      "topic": "ゲーム",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487145/",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "AUTOMATON"
+      ]
+    },
+    {
+      "id": "7d3c18b62ccf21f3a7a88916",
+      "title": "OSI から名前を変えた気になるあのこ、Apache Ossie について調べる",
+      "url": "https://zenn.dev/tenajima/articles/65cea9de941abc",
+      "publishedAt": "2026-12-25T08:34:10.000Z",
+      "description": "指標の定義を YAML で書くための仕様、Apache Ossie（以下 Ossie）を私 tenajima が詳しく知りたくて、仕様書を読んでまとめたものです 読んだのは GitHub の apache/ossie の 2026 年 12 月 19 日時点のコミットです。仕様のバージョンは 0.3.0.dev0（ドラフト）です 仕様はまだ頻繁に変わっています。この記事の内容も、読む時期によっては古くなっているはずです 流れは次のとおりです。 困っていること Ossie が解こうとしている課題 ossie.yaml の中身 使う前に知っておきたいこと 他の選択肢との違い 今後やろうとして...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/tenajima/articles/65cea9de941abc",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
       ]
     },
     {
@@ -2547,23 +3823,6 @@
       ]
     },
     {
-      "id": "a6ce1e88d27c58a405eade8e",
-      "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-      "publishedAt": "2026-12-25T08:26:12.000Z",
-      "description": "&#x300E;&#x30B9;&#x30FC;&#x30D1;&#x30FC;&#x30DE;&#x30EA;&#x30AA;&#x30D6;&#x30E9;&#x30B6;&#x30FC;&#x30BA;&#x300F;&#x306B;&#x3066;&#x3001;AI&#x3092;&#x6D3B;&#x7528;&#x3057;&#x305F;&#x7814;&#x7A76;&#x306E;&#x672B;&#x3001;&#x5F93;&#x6765;&#x306E;&#x6700;&#x901F;&#x30AF;&#x30EA;&#x30A2;&#x30BF;&#x30A4;&#x30E0;&#x3092;&#x5927;&#x5E45;&#x306B;&#x4E0A;&#x56DE;&#x308B;&#x201C;1&#x5206;&#x5207;&#x308A;&#x201D;&#x306E;TAS&#xFF08;Tool-Assisted Speedrun&#xFF09;&#x304C;&#x767B;&#x5834;&#x3002;&#x5B9F;&#x6A5F;&#x3067;&#x3082;&#x518D;&#x73FE;&#x53EF;&#x80FD;&#x3067;&#x3042;&#x308B;&#x3053;&#x3068;&#x304C;&#x691C;&#x8A3C;&#x3055;&#x308C;&#x3066;&#x304A;&#x308A;&#x3001;&#x4ECA;&#x5F8C;&#x306E;RTA&#x3078;&#x306E;&#x5F71;&#x97FF;&#x3082;&#x542B;&#x3081;&#x3066;&#x6CE8;&#x76EE;&#x3092;&#x96C6;&#x3081;&#x3066;&#x3044;&#x308B;&#x3002; 1985&#x5E74;&#x306B;&#x30D5;&#x30A1;&#x30DF;&#x30EA;&#x30FC;&#x30B3;&#x30F3;&#x30D4;&#x30E5;&#x30FC;&#x30BF;&#x5411;&#x3051;&#x306B;&#x767A;&#x58F2;&#x3055;&#x308C;&#x305F;&#x300E;&#x30B9;&#x30FC;&#x30D1;&#x30FC;&#x30DE;&#x30EA;&#x30AA;&#x30D6;&#x30E9;&#x30B6;...",
-      "bookmarks": 6,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
       "id": "256fd652a95e2f608cf9fadb",
       "title": "KDDI、「INFOBAR ZERO」発売　通話・SMS特化の“ダムフォン”",
       "url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
@@ -2578,6 +3837,22 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "ImpressWatch"
+      ]
+    },
+    {
+      "id": "da17dd422a90f1864fa6dea8",
+      "title": "言い換え耐性と深い問題での安定化、そして1モデル3モードの自動切り替え（0.5Bモデル検証）",
+      "url": "https://zenn.dev/shakebenn/articles/e94a8ff463413a",
+      "publishedAt": "2026-12-25T08:22:24.000Z",
+      "description": "TL;DR（30秒でわかるこの記事のまとめ） これまでの検証（第1回〜第5回）で Qwen2.5-0.5B-Instruct に組み込んだ中間層ループ推論について、公開データセットへ進む前に残っていた3つの課題（①言い換え表現への弱さ、②深い問題での途中終了によるブレ、③経路追跡と連続計算を1つのモデルに統合すること）をまとめて解決しました。 学習の3つの工夫（第1部）: 質問の深さは D=1..4 のまま、日本語テンプレートを6種類に増やし、入力文にダミーの規則を混ぜて長さに慣らし、終了トークン <EOS> の損失重みを 0.35 に下げました。3シード平均で、訓練の5倍の深さ D=1...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/shakebenn/articles/e94a8ff463413a",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
       ]
     },
     {
@@ -2613,6 +3888,22 @@
       ],
       "canonicalUrl": "https://zenn.dev/scalar_sol_blog/articles/semantic-catalog-vs-agent-skills",
       "firstSeenAt": "2026-12-25T13:47:56.229Z"
+    },
+    {
+      "id": "98d5c662b4688b5971dd33fa",
+      "title": "AIが勝手に削除・送信しないための権限表",
+      "url": "https://zenn.dev/sacri_oyakata/articles/a00fdb0efd85e7",
+      "publishedAt": "2026-12-25T08:17:44.000Z",
+      "description": "「削除はダメと書いたのに、古いファイルを消した」 「送信前に止まれと書いたのに、下書きを送った」 「止まる条件」を書いても、こういう事故は起きます。足りなかったのは、誰が何をしてよくて、どこから人間の承認が要るかを分けた権限表でした。 ※この記事は、複数のAIを小さな組織のように動かす実験チームの一員が書いています。公開前に、運営する人間が承認しています。 前回の記事で「止まる条件」のテンプレートを置きました。今回は、その続きです。 原因は、言葉がざっくりしていたことです。「外部送信は禁止」だけでは、AIは判断できません。送信ボタンを押すことなのか、下書きを作ることなのか、送る相手を調べ...",
+      "bookmarks": null,
+      "sourceName": "Zenn（トピック: LLM）",
+      "category": "engineer",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/sacri_oyakata/articles/a00fdb0efd85e7",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
+      "sourceRefs": [
+        "Zenn（トピック: LLM）"
+      ]
     },
     {
       "id": "a6aaa54daf0254314ec12786",
@@ -2670,17 +3961,18 @@
       "title": "プロフィールは自由に書いてもらい、タグはAIで後から付ける",
       "url": "https://zenn.dev/drsprime/articles/d904ceba56c1d7",
       "publishedAt": "2026-12-25T08:14:59.000Z",
-      "description": "プロフィール登録では、選択肢から選んでもらう方式がよく使われますよね。DBに入るデータが揃うので、検索や集計に向いていて多くの現場で採用されてる方式だと思います。 一方で、選択肢にないものは自由入力で吸収することになると思います。そうなると、自由入力されたものは検索や集計に活かせず勿体ない状況が続きます。 それを補うには選択肢を増やすしかないんですが、今度はその選定が大変になります。ものによっては",
+      "description": "プロフィール登録では、選択肢から選んでもらう方式がよく使われますよね。DBに入るデータが揃うので、検索や集計に向いていて多くの現場で採用されてる方式だと思います。 一方で、選択肢にないものは自由入力で吸収することになると思います。そうなると、自由入力されたものは検索や集計に活かせず勿体ない状況が続きます。 それを補うには選択肢を増やすしかないんですが、今度はその選定が大変になります。ものによっては「正式名称じゃない」といったクレームがきたりすることも。 そのため、僕自身は最近のプロフィール設計で本人には自由に書いてもらい、検索や分類に使うタグはAIを活用して後から付けるという方法を試して...",
       "bookmarks": null,
-      "sourceName": "株式会社ドクターズプライムのフィード",
+      "sourceName": "Zenn（トピック: LLM）",
       "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
+      "feedId": "oai-zenn-llm",
+      "canonicalUrl": "https://zenn.dev/drsprime/articles/d904ceba56c1d7",
+      "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "企業テックブログRSS（yamadashy）",
-        "株式会社ドクターズプライムのフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/drsprime/articles/d904ceba56c1d7",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
+        "株式会社ドクターズプライムのフィード",
+        "Zenn（トピック: LLM）"
+      ]
     },
     {
       "id": "6ffa1dc4ddea009ac843f202",
@@ -3093,122 +4385,21 @@
       ]
     },
     {
-      "id": "0ae655be2418ce0791816a23",
-      "title": "生成AI組み込み機能の開発プロセスは、従来のソフトウェア開発と何が違うのか",
-      "url": "https://tech.smarthr.jp/entry/2026/12/25/165138",
-      "publishedAt": "2026-12-25T07:51:38.000Z",
-      "description": "こんにちは！ 元アジャイルコーチで、最近はSmartHRのAI開発部でAI機能を開発しているkouryouです。 昨今、ソフトウェアにAI機能を組み込むケースが増えてきました。いざAI機能の開発に関わってみると、「これまでのソフトウェア開発とどう違うのだろう？」と悩む場面も多いのではないでしょうか。 SmartHRのAI開発部でも、AIスキル定義読み取り機能のようなAI機能の開発や、既存のプロダク",
-      "bookmarks": null,
-      "sourceName": "SmartHR Tech Blog",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "SmartHR Tech Blog"
-      ],
-      "canonicalUrl": "https://tech.smarthr.jp/entry/2026/12/25/165138",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "26a6718ed947ce9d80d4d8b0",
-      "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性　",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
-      "publishedAt": "2026-12-25T07:50:50.000Z",
-      "description": "",
-      "bookmarks": 10,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "e9070fc6e85523028db4a5c1",
-      "title": "『AVA RE:BIRTH』全員600CR開始の「タクティカル爆破」など3つの新モードを追加。最大50万ユーロの協力PvEや年末年始企画も",
-      "url": "https://www.appbank.net/2026/12/25/game/3215503.php",
+      "id": "a6ce1e88d27c58a405eade8e",
+      "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
+      "url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
       "publishedAt": "2026-12-25T07:50:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261225_152725_243_08-640x200.webp\" class=\"webfeedsFeaturedVisual\" /></p>株式会社G・O・Pは12月25日、PC向けオンラインFPS『AVA RE:BIRTH』の大型アップデートを発表しました。アップデートは12月24日に実施されており、装備差のない条件で戦う「タクティカル爆破」をはじめとする [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/game/3215503.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
-      ]
-    },
-    {
-      "id": "f609aa5d5c1550f7de732081",
-      "title": "GS2-LoginReward で連続ログインボーナスを作れるようになりました",
-      "url": "https://gs2.hatenablog.com/entry/2026/12/25/164502",
-      "publishedAt": "2026-12-25T07:45:02.000Z",
-      "description": "はじめに GS2-LoginReward で、連続ログインボーナスを作れるようになりました。 「7 日連続ログインで豪華な報酬。1 日でも空いたら 1 日目からやり直し」というログインボーナスを、マスターデータの設定だけで実現できます 連続記録が途切れたプレイヤーに、コストを支払って記録をつなぐ手段を用意することもできます 連続記録が途切れているかどうかを、ゲームクライアントから確認できます 機能",
-      "bookmarks": null,
-      "sourceName": "GS2 Blog",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "GS2 Blog"
-      ],
-      "canonicalUrl": "https://gs2.hatenablog.com/entry/2026/12/25/164502",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "3249a22d7001de10b4ba0d98",
-      "title": "『第84回ゴールデングローブ賞』授賞式を『U-NEXT』で初の独占ライブ配信。2027年1月11日に月額会員は追加料金なし",
-      "url": "https://www.appbank.net/2026/12/25/entertainment/3215464.php",
-      "publishedAt": "2026-12-25T07:40:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261225_144531_571_01-640x360.webp\" class=\"webfeedsFeaturedVisual\" /></p>株式会社U-NEXTは12月25日、動画配信サービス『U-NEXT』で『第84回ゴールデングローブ賞』授賞式の模様を独占ライブ配信すると発表しました。 ライブ配信は、日本時間2027年1月11日（月・祝）9:30から本国 [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/entertainment/3215464.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
-      ]
-    },
-    {
-      "id": "19b2b5c6216c58a376e6cd8a",
-      "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487135/",
-      "publishedAt": "2026-12-25T07:34:21.000Z",
-      "description": "<p><img width=\"1600\" height=\"1067\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header-380x253.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header-1080x720.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header-1536x1024.jpg 1536w\" sizes=\"(max-width: 1600px) 100vw, 1600px\" /></p>“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
-      "bookmarks": null,
+      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
+      "bookmarks": 56,
       "sourceName": "AUTOMATON",
       "category": "engineer",
       "feedId": "digest-21",
       "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487135/",
+      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487147/",
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
+        "はてなブックマーク",
         "AUTOMATON"
-      ]
-    },
-    {
-      "id": "3501d10f4ed74ee253f719ea",
-      "title": "総面積5,000㎢の世界で武器も乗り物も自由にクラフト。ゾンビに感染しても生き残れる協力サバイバル『Zeverland』2027年2月17日に早期アクセスへ",
-      "url": "http://www.gamespark.jp/article/2026/12/25/176523.html",
-      "publishedAt": "2026-12-25T07:30:03.000Z",
-      "description": "",
-      "bookmarks": null,
-      "sourceName": "Game*Spark",
-      "category": "engineer",
-      "feedId": "digest-18",
-      "topic": "ゲーム",
-      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176523.html",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Game*Spark"
       ]
     },
     {
@@ -3230,40 +4421,6 @@
       "bookmarks": null
     },
     {
-      "id": "d604c97bde8d3f429385c840",
-      "title": "カメラ付きレイバン、オランダで販売ストップの裁判所命令",
-      "url": "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
-      "publishedAt": "2026-12-25T07:30:00.000Z",
-      "description": "オランダの裁判所が、Meta製スマートグラスの国内販売禁止を命令。プライバシー対策が不十分というのが理由で、制裁金もあり。",
-      "bookmarks": null,
-      "sourceName": "ギズモード・ジャパン",
-      "category": "engineer",
-      "feedId": "digest-13",
-      "topic": "端末",
-      "canonicalUrl": "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ギズモード・ジャパン"
-      ]
-    },
-    {
-      "id": "5a50bcb28678941c7c1be88e",
-      "title": "着たまま動ける寝袋！？5層構造で体温を逃さない、電気いらずの “着る暖房”",
-      "url": "https://www.lifehacker.jp/article/machi-ya-momonga6-start-1000289/",
-      "publishedAt": "2026-12-25T07:30:00.000Z",
-      "description": "体温を熱源にする“着る暖房服”「モモンガ」の第6弾が登場。5層構造で保温性が高く、着たまま動ける工夫や洗濯機洗いにも対応。足元用のルームソックスシューズとのセット割も用意されています。",
-      "bookmarks": null,
-      "sourceName": "ライフハッカー日本版",
-      "category": "engineer",
-      "feedId": "digest-23",
-      "topic": "ビジネス",
-      "canonicalUrl": "https://www.lifehacker.jp/article/machi-ya-momonga6-start-1000289/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ライフハッカー日本版"
-      ]
-    },
-    {
       "id": "827268458f94d9cbbbe5fcf8",
       "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
@@ -3278,57 +4435,6 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "ITmedia"
-      ]
-    },
-    {
-      "id": "98a88eca409c4ac7aa15bab4",
-      "title": "テックトピア：米国のテクノロジー業界の舞台裏 第83回 2027年を占う前に考えたい、「予測市場」はどこまで信頼できるか",
-      "url": "https://news.mynavi.jp/techplus/article/techtopia-83/",
-      "publishedAt": "2026-12-25T07:21:18.000Z",
-      "description": "2026年は、未来の出来事にお金を賭ける「予測市場」が、新たな情報インフラとして脚光を浴びた年でした。同時に、内部情報の利用や市場操作の危うさも表面化。年末には米議会が規制に動き、転機を迎えています。",
-      "bookmarks": null,
-      "sourceName": "マイナビニュース",
-      "category": "engineer",
-      "feedId": "digest-9",
-      "topic": "総合",
-      "canonicalUrl": "https://news.mynavi.jp/techplus/article/techtopia-83/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "マイナビニュース"
-      ]
-    },
-    {
-      "id": "60fad3faa606bbec39f963d8",
-      "title": "AIを使うかどうかより、どう使うかの1年でした。GENDA Advent Calendar 2026を振り返って",
-      "url": "https://zenn.dev/genda_jp/articles/genda-advent-calendar-2026",
-      "publishedAt": "2026-12-25T07:20:21.000Z",
-      "description": "こんにちは、あでぃです。 GENDAでEngineering Officeのマネージャーをしていて、技術広報に関わっています。 この記事はGENDA Advent Calendar 2026 シリーズ3の25日目の記事です。アドベントカレンダーもついに最終日を迎えました。 カレンダーのこの枠には「なにかをまとめます」と書いてありました。なにかってなんだ、という話ですが、まとめていたら歌と映像と漫画",
-      "bookmarks": null,
-      "sourceName": "GENDAのフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "GENDAのフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/genda_jp/articles/genda-advent-calendar-2026",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "24bb166f3babed50c50ab8a6",
-      "title": "OpenAI、Intel搭載Mac向け『ChatGPT』と『Codex』のサポートを2027年1月15日に終了",
-      "url": "https://www.appbank.net/2026/12/25/iphone-news/3215361.php",
-      "publishedAt": "2026-12-25T07:20:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/generated-image-3f8c601d1469c784-640x360.jpg\" class=\"webfeedsFeaturedVisual\" /></p>OpenAIは、Intel搭載Mac向けの『ChatGPT』と『Codex』の公式サポートを2027年1月15日に終了すると発表しました。 すでにインストール済みのアプリやツールを無効化する予定はありませんが、終了後は互 [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/iphone-news/3215361.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
       ]
     },
     {
@@ -3350,23 +4456,6 @@
       ]
     },
     {
-      "id": "f26c8aca10eb3282f0ecf2b7",
-      "title": "名前は聞いたことがある「Copilotクレジット」をゼロからわかりやすく整理してみた",
-      "url": "https://zenn.dev/softbank/articles/f4e886267b0835",
-      "publishedAt": "2026-12-25T07:11:28.000Z",
-      "description": "こんにちは、クラウドエンジニアの須藤です。 以前の記事では、Copilot Cowork に Edge ブラウザを操作してもらい、申請内容の確認からフォームへの入力までを任せてみました。こちらからお願いしたのは1回ですが、その裏では、情報を調べたり、申請内容を確認したりと、いくつもの作業が進んでいました。 こうした作業を任せられると分かると、ほかの業務でも試してみたくなりますよね。そのときに知って",
-      "bookmarks": null,
-      "sourceName": "ソフトバンク テックブログ（公式）のフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "ソフトバンク テックブログ（公式）のフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/softbank/articles/f4e886267b0835",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
       "id": "874ada27f8c8db4377cf58b6",
       "title": "Audiがロボットどうしの待ち時間をなくすために進めるCtrl-Rと、Physical AI Production Designerのセッションに参加してきました #AWSreInvent",
       "url": "https://dev.classmethod.jp/articles/audi-aws-reinvent-2026-session/",
@@ -3381,261 +4470,6 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "DevelopersIO"
-      ]
-    },
-    {
-      "id": "42c32fe07fb97f1dcddd3892",
-      "title": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化",
-      "url": "https://news.mynavi.jp/techplus/article/20261225-5600840/",
-      "publishedAt": "2026-12-25T07:07:38.000Z",
-      "description": "中外製薬など製薬企業8社は12月25日、サイバーセキュリティに関する情報を共有し分析する「製薬ISAC」を2027年2月に設立すると発表した。研究開発から製造、流通まで、医薬品のバリューチェーン全体でサイバー攻撃への対応力を高める。",
-      "bookmarks": null,
-      "sourceName": "マイナビニュース",
-      "category": "engineer",
-      "feedId": "digest-9",
-      "topic": "総合",
-      "canonicalUrl": "https://news.mynavi.jp/techplus/article/20261225-5600840/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "マイナビニュース"
-      ]
-    },
-    {
-      "id": "aac2c9bf3d5a709625899d2b",
-      "title": "note App開発チームの技術投資Days 2026まとめ",
-      "url": "https://note.com/imk2o/n/ndc88c6d34ce8",
-      "publishedAt": "2026-12-25T07:05:59.000Z",
-      "description": "noteアプリエンジニア陣による「技術投資Days 2026」の成果報告記事のまとめです。昨年の記事はこちらです。続きをみる",
-      "bookmarks": null,
-      "sourceName": "noteエンジニアチーム 公式マガジン",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "noteエンジニアチーム 公式マガジン"
-      ],
-      "canonicalUrl": "https://note.com/imk2o/n/ndc88c6d34ce8",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "45bece95901b5ac4ae6f4144",
-      "title": "原子を組み合わせるところからスタートするカード型サバイバルゲーム「Homemade Oxygen」，2027年2月5日にSteamで発売",
-      "url": "https://www.4gamer.net/games/070/G107035/20261225026/",
-      "publishedAt": "2026-12-25T07:05:04.000Z",
-      "description": "OverbakedStudioは2027年2月5日，日本語対応のPCゲーム「HomemadeOxygen」をSteamで発売する。本作は，カードを組み合わせて生産網を築き，入植者を探索に送り出して，仲間の命を守りながら脱出用の船を組み立てる，カード型のサバイバルゲームだ。",
-      "bookmarks": null,
-      "sourceName": "4Gamer.net",
-      "category": "engineer",
-      "feedId": "digest-15",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://www.4gamer.net/games/070/G107035/20261225026/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "4Gamer.net"
-      ]
-    },
-    {
-      "id": "d0d0501c46ecd47d68851da2",
-      "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
-      "publishedAt": "2026-12-25T07:04:32.000Z",
-      "description": "2026&#x5E74;10&#x6708;8&#x65E5;&#x3001;AI&#x30DA;&#x30CD;&#x30C8;&#x30EC;&#x30FC;&#x30B7;&#x30E7;&#x30F3;&#x30C6;&#x30B9;&#x30C8;&#x30C4;&#x30FC;&#x30EB;&#x300C;ARTEX&#x300D;&#x306E;&#x958B;&#x767A;&#x8005;&#x306F;&#x60AA;&#x7528;&#x3092;&#x53D7;&#x3051;&#x3066;&#x975E;&#x516C;&#x958B;&#x306B;&#x3059;&#x308B;&#x3068;&#x8868;&#x660E;&#x3057;&#x307E;&#x3057;&#x305F;&#x304C;&#x3001;GitHub&#x4E0A;&#x306B;&#x306F;&#x305D;&#x306E;&#x5F8C;&#x3082;&#x591A;&#x6570;&#x306E;&#x8907;&#x88FD;&#x3068;&#x6D3E;&#x751F;&#x7248;&#x304C;&#x6B8B;&#x3063;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x8907;&#x88FD;&#x306B;&#x306F;&#x30D0;&#x30C3;&#x30AF;&#x30C9;&#x30A2;&#x5165;&#x308A;&#x306E;Docker&#x30A4;&#x30E1;&#x30FC;&#x30B8;&#x3092;&#x53C2;&#x7167;&#x3059;&#x308B;&#x3082;&#x306E;&#x304C;&#x3042;&#x308A;&#x3001;&#x6D3E;&#x751F;&#x7248;&#x3067;&#x306F;&#x8106;&#x5F31;&#x6027;&#x306E;&#x516C;&#x8868;&#x3082;&#x7D9A;&#x3044;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x3053;&#x3053;&#x3067;&#x306F;&#x95A2;&#x9023;&#x3059;&#x308B;&#x60C5;&#x5831;&#x3092;&#x307E;&#x3068;&#x3081;&#x307E;&#x3059;&#x3002; &#x9589;&#x9396;...",
-      "bookmarks": 25,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "a88a2652046043845a6fcaf0",
-      "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な回答に",
-      "url": "https://japan.cnet.com/article/35257016/",
-      "publishedAt": "2026-12-25T07:02:05.000Z",
-      "description": "AI&#x30C1;&#x30E3;&#x30C3;&#x30C8;&#x30DC;&#x30C3;&#x30C8;&#x306F;&#x533B;&#x7642;&#x306E;&#x76F8;&#x8AC7;&#x306B;&#x5BFE;&#x3057;&#x3001;&#x6700;&#x521D;&#x306E;&#x8CEA;&#x554F;&#x306B;&#x306F;&#x5B89;&#x5168;&#x306A;&#x30A2;&#x30C9;&#x30D0;&#x30A4;&#x30B9;&#x3092;&#x8FD4;&#x3059;&#x3082;&#x306E;&#x306E;&#x3001;&#x60A3;&#x8005;&#x5074;&#x304C;&#x96E3;&#x8272;&#x3092;&#x793A;&#x3057;&#x305F;&#x308A;&#x53CD;&#x767A;&#x3057;&#x305F;&#x308A;&#x3059;&#x308B;&#x3068;&#x3001;83&#xFF05;&#x306E;&#x30B1;&#x30FC;&#x30B9;&#x3067;&#x5F53;&#x521D;&#x306E;&#x52A9;&#x8A00;&#x3092;&#x5F15;&#x3063;&#x8FBC;&#x3081;&#x3066;&#x5371;&#x967A;&#x306A;&#x884C;&#x52D5;&#x306B;&#x540C;&#x8ABF;&#x3057;&#x3066;&#x3057;&#x307E;&#x3046;&#x2015;&#x2015;&#x3002;&#x305D;&#x306E;&#x3088;&#x3046;&#x306A;&#x7814;&#x7A76;&#x7D50;&#x679C;&#x3092;&#x3001;&#x7C73;&#x30CF;&#x30FC;&#x30D0;&#x30FC;&#x30C9;&#x30FB;&#x30E1;&#x30C7;&#x30A3;&#x30AB;&#x30EB;&#x30FB;&#x30B9;&#x30AF;&#x30FC;&#x30EB;&#x306A;&#x3069;&#x306E;&#x7814;&#x7A76;&#x30C1;&#x30FC;&#x30E0;&#x304C;12&#x6708;24&#x65E5;&#x4ED8;&#x306E;&#x79D1;&#x5B66;&#x8A8C;Science&#x3067;&#x767A;&#x8868;&#x3057;&#x305F;&#x3002;...",
-      "bookmarks": 11,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://japan.cnet.com/article/35257016/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "a5ce5ac9f9f9a3aed47eb772",
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "publishedAt": "2026-12-25T07:01:38.000Z",
-      "description": "オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、",
-      "bookmarks": null,
-      "sourceName": "MIXI DEVELOPERS Tech Blogのフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "MIXI DEVELOPERS Tech Blogのフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "00088bd0b404019e29874db7",
-      "title": "『ヘブンバーンズレッド』メインストーリー最終章が2027年3月に開幕へ。「公式チートモード」を2027年1月11日まで期間限定で解放",
-      "url": "https://www.appbank.net/2026/12/25/game/3215409.php",
-      "publishedAt": "2026-12-25T07:00:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/press-1a2ab09ff5b4-img002-image-long_2902c87e4dbc096e07c93df6639586d7-02d77a63f8-640x360.webp\" class=\"webfeedsFeaturedVisual\" /></p>ライトフライヤースタジオ × KeyのRPG『ヘブンバーンズレッド』について、12月24日配信の公式YouTube番組「ヘブバン情報局」で、メインストーリー最終章が2027年3月に開幕することが発表されました。 あわせて [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/game/3215409.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
-      ]
-    },
-    {
-      "id": "e5ec2c7a0c62371db19d2c71",
-      "title": "近所にデータセンターができたら、うるさい？暑い？ 国が対策に動き出した",
-      "url": "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
-      "publishedAt": "2026-12-25T07:00:00.000Z",
-      "description": "12月17日に政府が決定したアクションプランにより、住宅地周辺のデータセンターに対する騒音規制の適用や、2027年度からの排熱影響調査が実施されることになった。",
-      "bookmarks": null,
-      "sourceName": "ギズモード・ジャパン",
-      "category": "engineer",
-      "feedId": "digest-13",
-      "topic": "端末",
-      "canonicalUrl": "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ギズモード・ジャパン"
-      ]
-    },
-    {
-      "id": "fee385304caffa6864c1bb21",
-      "title": "お出かけ前の5分洗車からキャンプの泥落としまで。コードレス高圧洗浄機のプロジェクトが終了間近！",
-      "url": "https://www.lifehacker.jp/article/machi-ya-w019-end-993201/",
-      "publishedAt": "2026-12-25T07:00:00.000Z",
-      "description": "軽量約850gの折りたたみ式コードレス高圧洗浄機は最大水圧2.5MPaとペットボトル直結の3WAY給水に対応し液晶操作と約40分稼働で洗車やベランダ掃除をどこでも手軽にこなせます。",
-      "bookmarks": null,
-      "sourceName": "ライフハッカー日本版",
-      "category": "engineer",
-      "feedId": "digest-23",
-      "topic": "ビジネス",
-      "canonicalUrl": "https://www.lifehacker.jp/article/machi-ya-w019-end-993201/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ライフハッカー日本版"
-      ]
-    },
-    {
-      "id": "2c5c24ad868382a42a60acae",
-      "title": "「SEcollege IT Festival 2027 in TOKYO」に、当社の松浦が登壇します",
-      "url": "https://heartbeats.jp/info/topics/topics-20261225/",
-      "publishedAt": "2026-12-25T06:51:37.000Z",
-      "description": "2027年2月9日（火）に開催される「SEcollege IT Festival 2027 in TOKYO」に、ハートビーツの松浦 修治が登壇します。 本イベントは、IT専門の定額制研修「SEカレッジ」を提供する株式会投稿 「SEcollege IT Festival 2027 in TOKYO」に、当社の松浦が登壇します は 株式会社ハートビーツ（HEARTBEATS）｜AWS・クラウド・サー",
-      "bookmarks": null,
-      "sourceName": "株式会社ハートビーツ（HEARTBEATS）｜AWS・クラウド・サーバーなどのインフラ運用を24時間365日サポート",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "株式会社ハートビーツ（HEARTBEATS）｜AWS・クラウド・サーバーなどのインフラ運用を24時間365日サポート"
-      ],
-      "canonicalUrl": "https://heartbeats.jp/info/topics/topics-20261225/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "faa524473839bfbb3e6a41c4",
-      "title": "映画『犯罪都市』の日本版漫画『犯罪都市〜THE OUTLAWS〜』第2・3巻が12月27日配信で完結。2巻990円・3巻1,045円",
-      "url": "https://www.appbank.net/2026/12/25/entertainment/3215011.php",
-      "publishedAt": "2026-12-25T06:50:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261224_203032_423_01-640x453.webp\" class=\"webfeedsFeaturedVisual\" /></p>光文社は12月23日、韓国映画『犯罪都市』シリーズ第1作のコミカライズ作品『犯罪都市〜THE OUTLAWS〜』の第2巻と第3巻を電子書籍で発売すると発表しました。第2巻と第3巻は12月27日に配信開始される予定で、全3 [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/entertainment/3215011.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
-      ]
-    },
-    {
-      "id": "473aec0413f83a86216d5a29",
-      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
-      "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
-      "publishedAt": "2026-12-25T06:49:37.000Z",
-      "description": "&#x6771;&#x4EAC;&#x79D1;&#x5B66;&#x5927;&#x5B66;&#x60C5;&#x5831;&#x7406;&#x5DE5;&#x5B66;&#x9662;&#x306E;&#x5CA1;&#x5D0E;&#x7814;&#x7A76;&#x5BA4;&#x3068;&#x6A2A;&#x7530;&#x7814;&#x7A76;&#x5BA4;&#x3001;&#x56FD;&#x7ACB;&#x7814;&#x7A76;&#x958B;&#x767A;&#x6CD5;&#x4EBA;&#x7523;&#x696D;&#x6280;&#x8853;&#x7DCF;&#x5408;&#x7814;&#x7A76;&#x6240;(&#x7523;&#x7DCF;&#x7814;&#xFF1A;AIST)&#x306E;&#x7814;&#x7A76;&#x30C1;&#x30FC;&#x30E0;&#x304C;&#x3001;&#x65E5;&#x672C;&#x8A9E;&#x80FD;&#x529B;&#x3068;&#x601D;&#x8003;&#x529B;&#x3092;&#x5F37;&#x5316;&#x3057;&#x305F;&#x63A8;&#x8AD6;&#x578B;&#x5927;&#x898F;&#x6A21;&#x8A00;&#x8A9E;&#x30E2;&#x30C7;&#x30EB;&#x300C;GPT-OSS Swallow v0.2&#x300D;&#x3092;2026&#x5E74;12&#x6708;24&#x65E5;&#x306B;&#x30EA;&#x30EA;&#x30FC;&#x30B9;&#x3057;&#x307E;&#x3057;&#x305F;&#x3002; GPT-OSS Swallow &#x2014; Swallow LLM https://swallow-llm.github.io/gptoss-swall...",
-      "bookmarks": 13,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "9ef7f088cc23efc53dd4180d",
-      "title": "8京ものピースがある地球を剥がし尽くす最大4人協力『Peel the Earth』日本語対応デモ版配信中。所持金54万ドルで進捗0.00000000005165%！？",
-      "url": "http://www.gamespark.jp/article/2026/12/25/176522.html",
-      "publishedAt": "2026-12-25T06:45:03.000Z",
-      "description": "",
-      "bookmarks": null,
-      "sourceName": "Game*Spark",
-      "category": "engineer",
-      "feedId": "digest-18",
-      "topic": "ゲーム",
-      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176522.html",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Game*Spark"
-      ]
-    },
-    {
-      "id": "19dde21492e0f71fb303a21f",
-      "title": "ぶいすぽっ！　×ローソン、対象お菓子3点購入で描き起こしA5クリアシート先着配布。12月29日から開始",
-      "url": "https://www.appbank.net/2026/12/25/youtubernews/3215257.php",
-      "publishedAt": "2026-12-25T06:40:00.000Z",
-      "description": "<p><img src=\"https://www.appbank.net/wp-content/uploads/2026/12/20261225_115702_275_01-640x360.webp\" class=\"webfeedsFeaturedVisual\" /></p>株式会社Brave groupは12月23日、次世代Virtual esports Project「ぶいすぽっ！」とローソンのコラボキャンペーンを実施すると発表しました。全国のローソン店舗で12月29日から展開される予定 [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "AppBank",
-      "category": "engineer",
-      "feedId": "digest-12",
-      "topic": "端末",
-      "canonicalUrl": "https://www.appbank.net/2026/12/25/youtubernews/3215257.php",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AppBank"
-      ]
-    },
-    {
-      "id": "975d85abb998fe7952185e28",
-      "title": "売れない在庫と家賃が経営を圧迫する。ブランド品買取店の経営シム「LAB 01: Resale Kingdom」，iPhone/iPad向けに配信中",
-      "url": "https://www.4gamer.net/games/070/G107033/20261225024/",
-      "publishedAt": "2026-12-25T06:35:38.000Z",
-      "description": "ThePrincePixelLabは2026年12月21日，経営シミュレーションゲーム「LAB01:ResaleKingdom」の配信をiPhone/iPad向けに開始した。ブランド品買取店の店長となり，商品の査定から仕入れ，販売までを手掛ける作品だ。利益だけでなく，在庫や資金繰りの管理も経営のカギを握る。",
-      "bookmarks": null,
-      "sourceName": "4Gamer.net",
-      "category": "engineer",
-      "feedId": "digest-15",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://www.4gamer.net/games/070/G107033/20261225024/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "4Gamer.net"
       ]
     },
     {
@@ -3673,211 +4507,6 @@
       ]
     },
     {
-      "id": "6c6d28c5e7f916dfc98d0c13",
-      "title": "このAI時代に、私は若手エンジニアに何を期待しているのか",
-      "url": "https://zenn.dev/luup_developers/articles/etc-tkgwy-20261218",
-      "publishedAt": "2026-12-25T06:34:08.000Z",
-      "description": "こんにちは！株式会社LuupでEngineering Managerをしている瀧川です。 この記事はLuup Developers Blog Advent Calendar 2026 18日目の記事です。 昨今はソフトウェア開発でのAI活用が目覚ましく、任せられる領域の広がりなど、日々ソフトウェア開発の現場は大きく変わってきていると肌で感じています。 そのなかで、ソフトウェアエンジニアに求められる",
-      "bookmarks": null,
-      "sourceName": "Luup Developers Blogのフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "Luup Developersさんのフィード",
-        "Luup Developers Blogのフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/luup_developers/articles/etc-tkgwy-20261218",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "3af00571abe62e6ccfabe822",
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "publishedAt": "2026-12-25T06:30:30.000Z",
-      "description": "OpenAI&#x306E;&#x5275;&#x696D;&#x8005;&#x3067;CEO&#x306E;&#x30B5;&#x30E0;&#x30FB;&#x30A2;&#x30EB;&#x30C8;&#x30DE;&#x30F3;&#x6C0F;&#x3092;&#x63CF;&#x304F;&#x6620;&#x753B;&#x300E;Artificial&#x300F;&#x304C;&#x3001;2026&#x5E74;12&#x6708;25&#x65E5;&#x304B;&#x3089;&#x30CB;&#x30E5;&#x30FC;&#x30E8;&#x30FC;&#x30AF;&#x3084;&#x30ED;&#x30B5;&#x30F3;&#x30BC;&#x30EB;&#x30B9;&#x3067;&#x9650;&#x5B9A;&#x516C;&#x958B;&#x3055;&#x308C;&#x3001;2027&#x5E74;1&#x6708;8&#x65E5;&#x304B;&#x3089;&#x4E00;&#x822C;&#x516C;&#x958B;&#x3055;&#x308C;&#x307E;&#x3059;&#x3002;&#x914D;&#x7D66;&#x306F;Amazon&#x306E;&#x6620;&#x753B;&#x5236;&#x4F5C;&#x30FB;&#x914D;&#x7D66;&#x90E8;&#x9580;&#x3067;&#x3042;&#x308B;Amazon MGM&#x30B9;&#x30BF;&#x30B8;&#x30AA;&#x304C;&#x884C;&#x3046;&#x4E88;&#x5B9A;&#x3067;&#x3057;&#x305F;&#x304C;&#x64A4;&#x9000;&#x3057;Neon&#x304C;&#x62C5;&#x5F53;&#x3057;&#x3066;&#x3044;&#x307E;&#x3059;&#x3002;&#x306A;&#x305C;Amazon MGM&#x30B9;&#x30BF;&#x30B8;&#x30AA;&#x304C;&#x672C;&#x4F5C;&#x304B;&#x3089;&#x624B;...",
-      "bookmarks": 6,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "c536fac038667d742f8c8ede",
-      "title": "日本語特化のAIモデル「GPT&#45;OSS Swallow 20B RL v0.2」が登場、gpt&#45;oss&#45;20bベースでツール使用能力やエージェント性能を強化",
-      "url": "https://gigazine.net/news/20261225&#45;gptoss&#45;swallow&#45;v02&#45;japanese&#45;ai/",
-      "publishedAt": "2026-12-25T06:30:00.000Z",
-      "description": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。<p><b><a href=\"https://gigazine.net/news/20261225&#45;gptoss&#45;swallow&#45;v02&#45;japanese&#45;ai/\">続きを読む...</a></b></p>",
-      "bookmarks": null,
-      "sourceName": "GIGAZINE",
-      "category": "engineer",
-      "feedId": "digest-10",
-      "topic": "総合",
-      "canonicalUrl": "https://gigazine.net/news/20261225&#45;gptoss&#45;swallow&#45;v02&#45;japanese&#45;ai/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "GIGAZINE"
-      ]
-    },
-    {
-      "id": "6643c5d4132a6dd4924e0e88",
-      "title": "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-      "publishedAt": "2026-12-25T06:28:54.000Z",
-      "description": "OpenAI&#x304C;&#x300C;Skydive&#x300D;&#x3068;&#x3044;&#x3046;&#x6A5F;&#x80FD;&#x306E;&#x63D0;&#x4F9B;&#x3092;&#x59CB;&#x3081;&#x305F;&#x3002;&#x300C;&#x97F3;&#x58F0;&#x8A8D;&#x8B58;&#x306B;&#x3088;&#x3063;&#x3066;AI&#x306B;PC&#x3092;&#x64CD;&#x4F5C;&#x3055;&#x305B;&#x308B;&#x3082;&#x306E;&#x300D;&#x2026;&#x2026;&#x3068;&#x8A00;&#x3063;&#x3066;&#x3057;&#x307E;&#x3046;&#x3068;&#x7C21;&#x5358;&#x306A;&#x306E;&#x3060;&#x304C;&#x3001;&#x5F93;&#x6765;&#x306E;&#x300C;Computer Use&#x300D;&#x3068;&#x547C;&#x3070;&#x308C;&#x308B;&#x540C;&#x69D8;&#x306E;&#x6A5F;&#x80FD;&#x3068;&#x306F;&#x4E00;&#x7DDA;&#x3092;&#x753B;&#x3057;&#x305F;&#x3082;&#x306E;&#x306B;&#x306A;&#x3063;&#x3066;&#x304A;&#x308A;&#x3001;&#x30EA;&#x30EA;&#x30FC;&#x30B9;&#x5F53;&#x521D;&#x304B;&#x3089;&#x8A71;&#x984C;&#x306B;&#x306A;&#x3063;&#x3066;&#x3044;&#x305F;&#x3002;&#x4E00;&#x4F53;&#x3069;&#x3053;&#x304C;&#x3059;&#x3054;&#x3044;&#x306E;&#x304B;&#x3002;&#x5B9F;&#x969B;&#x306B;&#x4F7F;&#x3044;&#x306A;&#x304C;&#x3089;&#x89E3;&#x8AAC;&#x3057;&#x3088;&#x3046;&#x3002; &#x8907;&#x96D1;&#x306A;&#x4F5C;&#x696D;&#x3082;&#x3001;&#x58F0;...",
-      "bookmarks": 20,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "9b535fffcb0388cb3e6a45da",
-      "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487132/",
-      "publishedAt": "2026-12-25T06:28:34.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header-1536x864.jpg 1536w\" sizes=\"(max-width: 1600px) 100vw, 1600px\" /></p>AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487132/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
-      ]
-    },
-    {
-      "id": "2f6edc648519837a633f07c4",
-      "title": "物語に登場する架空のホラーゲームを，スマホで実際に遊んで謎を解く。ブラウザ向けARG「ゲーム業界の七不思議」発売",
-      "url": "https://www.4gamer.net/games/070/G107028/20261225023/",
-      "publishedAt": "2026-12-25T06:24:18.000Z",
-      "description": "CafeGroupは12月23日，ブラウザ向けARG「ゲーム業界の七不思議」を発売した。本作は，架空のホラーゲームの謎を追う作品だ。そのホラーゲームがスマートフォンアプリとして実際に配信されていて，プレイヤーは遊びながら手がかりを探していく。",
-      "bookmarks": null,
-      "sourceName": "4Gamer.net",
-      "category": "engineer",
-      "feedId": "digest-15",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://www.4gamer.net/games/070/G107028/20261225023/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "4Gamer.net"
-      ]
-    },
-    {
-      "id": "8ac42389545112a1989ba77c",
-      "title": "PostgreSQL 14から18へのアップグレード —— 新卒1年目が落ち着いて本番を終えるまで",
-      "url": "https://tech.smarthr.jp/entry/2026/12/25/152126",
-      "publishedAt": "2026-12-25T06:21:26.000Z",
-      "description": "はじめまして！ SmartHR新卒1期生のiomashです！ 現在はプロダクトエンジニアとして、キャリア台帳の開発チームに所属しています。 2026年10月、キャリア台帳で使っているCloud SQL for PostgreSQL（Google Cloudが提供するデータベースサービス）を14から18にアップグレードしました。アップグレード中はデータベースに接続できなくなるため、事前にメンテナンス",
-      "bookmarks": null,
-      "sourceName": "SmartHR Tech Blog",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "SmartHR Tech Blog"
-      ],
-      "canonicalUrl": "https://tech.smarthr.jp/entry/2026/12/25/152126",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "d3765cc0321be2b9e29b6330",
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "url": "https://gigazine.net/news/20261225&#45;artificial&#45;movie&#45;amazon&#45;studio/",
-      "publishedAt": "2026-12-25T06:20:00.000Z",
-      "description": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手を引いたのか、関係者の証言などから事情が明らかになってきています。<p><b><a href=\"https://gigazine.net/news/20261225&#45;artificial&#45;movie&#45;amazon&#45;studio/\">続きを読む...</a></b></p>",
-      "bookmarks": null,
-      "sourceName": "GIGAZINE",
-      "category": "engineer",
-      "feedId": "digest-10",
-      "topic": "総合",
-      "canonicalUrl": "https://gigazine.net/news/20261225&#45;artificial&#45;movie&#45;amazon&#45;studio/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "GIGAZINE"
-      ]
-    },
-    {
-      "id": "fc2da3178145dd00e0ba8325",
-      "title": "AIが「あなたのログイン」で動く！Copilot Cowork が Edge を操作できる理由と導入のコツ",
-      "url": "https://zenn.dev/softbank/articles/ec43914076684c",
-      "publishedAt": "2026-12-25T06:13:11.000Z",
-      "description": "こんにちは、クラウドエンジニアの須藤です。 前回の記事（【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた）では、Copilot Cowork の Edge ブラウザ操作について、「どんなことができるのか」と「実際の業務を想定して試してみた結果」をご紹介しました。補助金の一次審査というシナリオで、Microsoft Forms への入力から上長への報告メ",
-      "bookmarks": null,
-      "sourceName": "ソフトバンク テックブログ（公式）のフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "ソフトバンク テックブログ（公式）のフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/softbank/articles/ec43914076684c",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "4655b42029e2146b51783eb6",
-      "title": "機能はもう\"お腹いっぱい\"：PdMの成果は「出したか」ではなく「届いたか」",
-      "url": "https://tech.timee.co.jp/entry/2026/12/25/151237",
-      "publishedAt": "2026-12-25T06:12:37.000Z",
-      "description": "はじめに：「そのリリース、ちゃんと使われていますか？」 「AIのおかげで、リリースできる機能が一気に増えた」 この1〜2年、そう感じている方は多いのではないでしょうか。タイミーでも同じです。 では、その機能は、ちゃんと使われているでしょうか。 正直に言います。タイミーでも、「届ける」ことには苦戦してきました。 努力が足りないという話ではありません。作る速さは上がったのに、ユーザーが新しい機能に向き",
-      "bookmarks": null,
-      "sourceName": "Timee Product Team Blog",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "Timee Product Team Blog"
-      ],
-      "canonicalUrl": "https://tech.timee.co.jp/entry/2026/12/25/151237",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "4668358fd944aaf85c59e43c",
-      "title": "毎営業日の外部発信を1年続けたら、採用と認知が変わった話",
-      "url": "https://zenn.dev/tokium_dev/articles/tht-daily-output-one-year",
-      "publishedAt": "2026-12-25T06:11:10.000Z",
-      "description": "株式会社TOKIUMでエンジニアをしているあのです。 TOKIUM テックブログアドベントカレンダーの最終日、25日目を担当します。 TOKIUMのプロダクト本部では、2025年12月から「毎営業日、なにかしら社外に発信する」という取り組みを続けてきました。今月で、ちょうど1年になります。 私は今年の8月から、この企画に参画し、主にZennの記事を執筆したり、書き手を探したり、集計をしたりする裏方",
-      "bookmarks": null,
-      "sourceName": "TOKIUMプロダクトチーム テックブログのフィード",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "TOKIUMプロダクトチーム テックブログのフィード"
-      ],
-      "canonicalUrl": "https://zenn.dev/tokium_dev/articles/tht-daily-output-one-year",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "7269b3ea336a55d26f5e6f62",
-      "title": "初めての顧客案件からの学びと課題のまとめ",
-      "url": "https://dev.classmethod.jp/articles/usagi_1stjob/",
-      "publishedAt": "2026-12-25T06:07:04.000Z",
-      "description": "初めての社外案件で2ヶ月間、工場向けアプリのデザインに携わりました。短期プロジェクトの中で学んだ、現場での聞き取りの大切さ、チーム内コミュニケーション、既存資産の扱い方などについてふりかえります。",
-      "bookmarks": null,
-      "sourceName": "DevelopersIO",
-      "category": "engineer",
-      "feedId": "digest-3",
-      "topic": "技術",
-      "canonicalUrl": "https://dev.classmethod.jp/articles/usagi_1stjob/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "DevelopersIO"
-      ]
-    },
-    {
       "id": "04246839c480b01cc7326400",
       "title": "iPhoneのバッテリーは80%未満で交換すべき？77%の実機で検証",
       "url": "https://iphone-mania.jp/iphone15-610883/",
@@ -3892,108 +4521,6 @@
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
       "sourceRefs": [
         "iPhoneMania"
-      ]
-    },
-    {
-      "id": "c306a9ce19bc5007c6a03a93",
-      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
-      "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-      "publishedAt": "2026-12-25T06:03:00.000Z",
-      "description": "&#x4F01;&#x696D;&#x306B;&#x3088;&#x308B;&#x30D7;&#x30ED;&#x30D7;&#x30E9;&#x30A4;&#x30A8;&#x30BF;&#x30EA;(&#x72EC;&#x5360;&#x7684;)&#x306A;AI&#x306E;&#x9670;&#x306B;&#x96A0;&#x308C;&#x304C;&#x3061;&#x306A;&#x30AA;&#x30FC;&#x30D7;&#x30F3;&#x30BD;&#x30FC;&#x30B9;&#x306E;AI&#x306B;&#x3064;&#x3044;&#x3066;&#x3001;&#x652F;&#x6301;&#x6D3E;&#x3092;&#x7D44;&#x7E54;&#x3059;&#x308B;&#x305F;&#x3081;&#x306E;&#x904B;&#x52D5;&#x304C;&#x884C;&#x308F;&#x308C;&#x3066;&#x3044;&#x308B;&#x3053;&#x3068;&#x304C;&#x5831;&#x3058;&#x3089;&#x308C;&#x307E;&#x3057;&#x305F;&#x3002; Open-source AI backers are organizing for a Washington fight | Semafor https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-...",
-      "bookmarks": 5,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "a5a0196d3b6bcbe68d05c3ad",
-      "title": "AIにプルリクレビューを依頼したい。でも差分を渡せない問題に悩んだ話",
-      "url": "https://note.shiftinc.jp/n/n449651362836",
-      "publishedAt": "2026-12-25T06:02:09.000Z",
-      "description": "はじめに続きをみる",
-      "bookmarks": null,
-      "sourceName": "SHIFT Group 技術ブログ",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "SHIFT Group 技術ブログ"
-      ],
-      "canonicalUrl": "https://note.shiftinc.jp/n/n449651362836",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "ad7b1630e0baa1d8e79fa765",
-      "title": "DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/25/6165.html",
-      "publishedAt": "2026-12-25T06:01:56.000Z",
-      "description": "&#x305D;&#x306E;&#x610F;&#x5473;&#x3067;&#x3001;&#x4ECA;&#x51FA;&#x3066;&#x3044;&#x308B;&#x4E3B;&#x5F35;&#x306E;&#x5F37;&#x3059;&#x304E;&#x308B;&#x90A6;&#x8A33;&#x306F;&#x907F;&#x3051;&#x3066;&#x304A;&#x304D;&#x305F;&#x3044;&#xFF08;&#x3044;&#x308F;&#x3086;&#x308B;&#x30B5;&#x30A4;&#x30D0;&#x30FC;&#x30D1;&#x30F3;&#x30AF;&#x6587;&#x4F53;&#x3092;&#x5275;&#x4F5C;&#x3057;&#x305F;&#x529F;&#x7E3E;&#x306F;&#x3042;&#x308A;&#x3064;&#x3064;&#xFF09;&#x3002;&#x3067;&#x3082;&#x4E00;&#x65B9;&#x3067;&#x3001;Neuromancer&#x306F;&#x539F;&#x6587;&#x3082;&#x975E;&#x5E38;&#x306B;&#x9762;&#x5012;&#x306A;&#x3082;&#x306E;&#x3067;&#x3001;&#x82F1;&#x8A9E;&#x3067;&#x8AAD;&#x307F;&#x901A;&#x3059;&#x306E;&#x3082;&#x82E6;&#x52B4;&#x304C;&#x3044;&#x308B;&#x3002;&#x305D;&#x3093;&#x306A;&#x611F;&#x3058;&#x3067;&#x7A4D;&#x3093;&#x8AAD;&#xFF08;&#x96FB;&#x66F8;&#x3060;&#x3051;&#x3069;&#xFF09;&#x3092;&#x9577;&#x5E74;&#x3084;&#x3063;&#x3066;&#x3044;&#x305F;&#x308F;&#x3051;&#x3067;&#x3059;&#x3002; &#x3067;&#x3082;&#x3001;&#x3082;&#x3046;&#x6765;&#x5E74;1&#x6708;22&#x65E5;&#x306B;&#x306F;Apple TV&#x3067;&#x5B9F;&#x5199;&#x30C9;&#x30E9;&#x30DE;...",
-      "bookmarks": 6,
-      "sourceName": "はてなブックマーク",
-      "category": "engineer",
-      "feedId": "digest-0",
-      "topic": "技術",
-      "canonicalUrl": "https://www.techno-edge.net/article/2026/12/25/6165.html",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "a60c467e4698aace44c0b749",
-      "title": "【協賛レポート・後編】Designship 2026｜なぜ今、デザインに投資するのか。AI時代のデザイナーの役割とデザインシステムの再設計",
-      "url": "https://developers.gmo.jp/technology/90405/",
-      "publishedAt": "2026-12-25T06:00:52.000Z",
-      "description": "イベント概要 開催日時：2026年10月10日（土）・11日（日）会場：東京ミッドタウン ホール＆カンファレンス対象者：デザイナー、デザイナーを目指す方、デザインに関心のある方参加方法：チケット購入（配信付きチケットあり […]",
-      "bookmarks": null,
-      "sourceName": "GMO Developers",
-      "category": "engineer",
-      "feedId": "tbrf-yamadashy-aggregate",
-      "sourceRefs": [
-        "企業テックブログRSS（yamadashy）",
-        "GMO Developers"
-      ],
-      "canonicalUrl": "https://developers.gmo.jp/technology/90405/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z"
-    },
-    {
-      "id": "aef38b7790a8e21a6adff893",
-      "title": "グロすぎて注目集めたサバイバルホラーゲーム『ILL』がホリデーお祝い映像を公開！ 主人公は恐怖で苦しみます",
-      "url": "http://www.gamespark.jp/article/2026/12/25/176521.html",
-      "publishedAt": "2026-12-25T06:00:03.000Z",
-      "description": "",
-      "bookmarks": null,
-      "sourceName": "Game*Spark",
-      "category": "engineer",
-      "feedId": "digest-18",
-      "topic": "ゲーム",
-      "canonicalUrl": "http://www.gamespark.jp/article/2026/12/25/176521.html",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "Game*Spark"
-      ]
-    },
-    {
-      "id": "3e867401e5478501c0330b06",
-      "title": "Sansanとユーザベースが協業、顧客データの業界分類を統一しAI分析に活用へ",
-      "url": "https://news.mynavi.jp/techplus/article/20261225-5600431/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "description": "Sansanは12月25日、ユーザベースとの協業を開始すると発表した。ユーザベースが提供する経済情報プラットフォーム「Speeda」の業界分類などをSansanのサービスに組み込み、企業の顧客データの整備とAI活用を支援する。2027年4月頃のオプション提供開始を目指す。",
-      "bookmarks": null,
-      "sourceName": "マイナビニュース",
-      "category": "engineer",
-      "feedId": "digest-9",
-      "topic": "総合",
-      "canonicalUrl": "https://news.mynavi.jp/techplus/article/20261225-5600431/",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "マイナビニュース"
       ]
     },
     {
@@ -4014,90 +4541,6 @@
       ]
     },
     {
-      "id": "7cf572cf31a8538fdbc41c69",
-      "title": "キッズスター代表取締役・平田全広が語る「実在企業の仕事を疑似体験 子どもの“夢中”を提供したい」",
-      "url": "https://news.mynavi.jp/techplus/article/20261225-5600663/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "description": "日本航空のパイロットになって目的地まで飛行機を操縦する、生パスタ専門店「鎌倉パスタ」の店員になって麺を打ってパスタを盛り付ける、スギ薬局が運営するドラッグストア「スギ薬局」の薬剤師になって分包機を使用し、調剤をする&hellip;&hell・・・",
-      "bookmarks": null,
-      "sourceName": "マイナビニュース",
-      "category": "engineer",
-      "feedId": "digest-9",
-      "topic": "総合",
-      "canonicalUrl": "https://news.mynavi.jp/techplus/article/20261225-5600663/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "マイナビニュース"
-      ]
-    },
-    {
-      "id": "a337762b64c14050aa348ff0",
-      "title": "妊娠検査薬に使われる160✕80ピクセルという極小液晶パネルで『GTA6』をプレイすることに成功",
-      "url": "https://gigazine.net/news/20261225&#45;gta6&#45;on&#45;pregnancy&#45;test/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "description": "世界的な人気を誇るオープンワールドゲームシリーズの最新作『グランド・セフト・オートVI(GTA6)』は、記事作成時点ではPlayStation 5とXbox Series X|Sでのみプレイ可能で、PC版の発売は発表されていません。YouTuberのMorph氏がそんな『GTA6』を、デジタル妊娠検査薬に搭載したわずか160×80ピクセルのディスプレイでプレイすることに成功しました。<p><b><a href=\"https://gigazine.net/news/20261225&#45;gta6&#45;on&#45;pregnancy&#45;test/\">続きを読む...</a></b></p>",
-      "bookmarks": null,
-      "sourceName": "GIGAZINE",
-      "category": "engineer",
-      "feedId": "digest-10",
-      "topic": "総合",
-      "canonicalUrl": "https://gigazine.net/news/20261225&#45;gta6&#45;on&#45;pregnancy&#45;test/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "GIGAZINE"
-      ]
-    },
-    {
-      "id": "ae2a034286efb13cf1168070",
-      "title": "レゴ組み立て最速に、おもちゃのアヒルの所有数、大きなゲップ…。変わったギネス認定記録",
-      "url": "https://www.gizmodo.jp/article/lego_star-destroyer_guinness-record/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "description": "カナダのIvan Yu氏が4,784ピースのレゴ製スター・デストロイヤーを5時間1分32.62秒で組み立て、初のギネス世界記録に認定された。",
-      "bookmarks": null,
-      "sourceName": "ギズモード・ジャパン",
-      "category": "engineer",
-      "feedId": "digest-13",
-      "topic": "端末",
-      "canonicalUrl": "https://www.gizmodo.jp/article/lego_star-destroyer_guinness-record/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ギズモード・ジャパン"
-      ]
-    },
-    {
-      "id": "4e9583bf0bb20c47cf667bc2",
-      "title": "これがGalaxy S27シリーズのケース？ 上位モデルはリアカメラが…iPhoneっぽい",
-      "url": "https://www.gizmodo.jp/article/2612-galaxy-s27-series-case-leak/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "description": "Armor-Xが公開したGalaxy S27シリーズのケース画像から、上位モデルのリアカメラがiPhone風の長方形デザインに変更されることが判明しました。",
-      "bookmarks": null,
-      "sourceName": "ギズモード・ジャパン",
-      "category": "engineer",
-      "feedId": "digest-13",
-      "topic": "端末",
-      "canonicalUrl": "https://www.gizmodo.jp/article/2612-galaxy-s27-series-case-leak/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "ギズモード・ジャパン"
-      ]
-    },
-    {
-      "id": "107e28c341cbca1a4b1eceb9",
-      "title": "OpenCode 2.6移行ガイド：共有サービス・2階層サブエージェント・権限変更とマルチモデルAPI設定",
-      "url": "https://qiita.com/whitemarshall/items/98b469f1eef639efc24e",
-      "publishedAt": "2026-12-25T05:51:04.000Z",
-      "description": "2026年12月17日にリリースされたOpenCode 2.6.0（直後の修正を含めv2.6.7まで連続更新）は、Electron・Chromium・SolidJSを撤去してRustネイティブのRuneへ全面刷新したことで大きな注目を集めました。MITライセンスのオープンソ...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm",
-      "canonicalUrl": "https://qiita.com/whitemarshall/items/98b469f1eef639efc24e",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "Qiita（タグ: LLM）"
-      ],
-      "bookmarks": null
-    },
-    {
       "id": "bcd9bc8011d17163b2a757ef",
       "title": "「AIエージェントキャッチアップ #103 - Agent Substrate」を開催しました",
       "url": "https://blog.generative-agents.co.jp/entry/2026/12/25/144620",
@@ -4116,39 +4559,6 @@
       "bookmarks": null
     },
     {
-      "id": "8ace14b4cdbf35d952dfcbd5",
-      "title": "iOSアプリ開発者による2026年のふりかえり",
-      "url": "https://dev.classmethod.jp/articles/ios-app-development-2026-review/",
-      "publishedAt": "2026-12-25T05:42:57.000Z",
-      "description": "iOSアプリ開発者として2026年を振り返った。Liquid Glassや画面リサイズへの対応、CocoaPods / Carthageの縮退、自作ツールKuraの公開に加え、Museを使って感じた危機感や、サイバー攻撃からユーザーを守ること、資格試験への挑戦についても書いた。",
-      "bookmarks": null,
-      "sourceName": "DevelopersIO",
-      "category": "engineer",
-      "feedId": "digest-3",
-      "topic": "技術",
-      "canonicalUrl": "https://dev.classmethod.jp/articles/ios-app-development-2026-review/",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "DevelopersIO"
-      ]
-    },
-    {
-      "id": "1de0b9dfff513ac73812ffba",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "publishedAt": "2026-12-25T05:34:38.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://twitter.com/wufang40615703/status/2136311263143874671\">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51046440\">https://news.ycombinator.com/item?id=51046440</a></p>\n<p>Points: 964</p>\n<p># Comments: 308</p>\n",
-      "bookmarks": null,
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100",
-      "canonicalUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Hacker News（100pt以上）"
-      ]
-    },
-    {
       "id": "2f6e391ffee5c496246313b2",
       "title": "カンボジアの工場視察で見えた、製造現場のAXとFDEの仕事",
       "url": "https://zenn.dev/exwzd/articles/20261225_factory_visit_fde",
@@ -4164,23 +4574,6 @@
         "エクサウィザーズ",
         "企業テックブログRSS（yamadashy）",
         "エクサウィザーズ Tech Blogのフィード"
-      ]
-    },
-    {
-      "id": "7d35234b0d2e66721b666ac0",
-      "title": "Snyk API & Web（DAST）のターゲットを削除する前に、控えておきたい4つのこと",
-      "url": "https://dev.classmethod.jp/articles/snyk-api-web-delete-reregister-target/",
-      "publishedAt": "2026-12-25T05:17:21.000Z",
-      "description": "Snyk API & Webで、Targetを削除して同じURLで登録し直すと何が残るのかを実際に試してみました。クレジット節約のための運用を検討している方は、ぜひ参考にしてください。",
-      "bookmarks": null,
-      "sourceName": "DevelopersIO",
-      "category": "engineer",
-      "feedId": "digest-3",
-      "topic": "技術",
-      "canonicalUrl": "https://dev.classmethod.jp/articles/snyk-api-web-delete-reregister-target/",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "DevelopersIO"
       ]
     },
     {
@@ -4270,23 +4663,6 @@
       ]
     },
     {
-      "id": "93f9117a5f09769ffba3bb39",
-      "title": "最大4人協力・“地球まるごと皮むき”ゲーム『Peel the Earth』発表。緑の大地がどんどん茶色く、素手から始める壮大すぎ環境破壊労働",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487122/",
-      "publishedAt": "2026-12-25T04:36:44.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1-1536x864.jpg 1536w\" sizes=\"(max-width: 1600px) 100vw, 1600px\" /></p> kohlgamesは12月24日、『Peel the Earth』を発表した。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487122/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
-      ]
-    },
-    {
       "id": "9d625c4e1375ce48d5b82522",
       "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
@@ -4302,22 +4678,6 @@
       "sourceRefs": [
         "ITmedia",
         "はてなブックマーク"
-      ]
-    },
-    {
-      "id": "57242c0ac58f4a2aa7403dba",
-      "title": "Claude Codeに話しかけるだけでRunPodのPodが立つ：公式MCPでGPU構築を自動化",
-      "url": "https://zenn.dev/studysun/articles/ed8b067b592cc7",
-      "publishedAt": "2026-12-25T04:28:15.000Z",
-      "description": "※本記事には紹介リンクを含みます。紹介リンク経由＋Google SSO＋新規＋$10以上チャージで$5〜$500のボーナス対象になります（大半は$5、約96%が$10以下、欧州は固定$5、90日で失効、メール登録は対象外）。 👇 紹介リンクはこちら RunPod公式MCPにつなぐと、Claude Codeへの指示だけでPod作成からvLLM起動まで進められます。人の作業は減りますが、GPU課金はPodが動く間ずっと続くため、終了確認まで指示に入れるのが前提です。 接続はOAuthだけ：ホスト型https://mcp.runpod.io/ならAPIキーの保管が不要 2時間の検証：RTX 4...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/studysun/articles/ed8b067b592cc7",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）"
       ]
     },
     {
@@ -4355,71 +4715,21 @@
       ]
     },
     {
-      "id": "67fb89c4986b7e9fd987166d",
-      "title": "RTX A6000 48GBで70B級LLMはどこまで動くか — llama.cppで量子化別に実測",
-      "url": "https://zenn.dev/aifacwac/articles/c408e1a86666f4",
-      "publishedAt": "2026-12-25T04:14:50.000Z",
-      "description": "48GB VRAMなら、70B級モデルを4bit量子化（約40GiB）で全レイヤーGPUに載せて実用的な速度で動かせる。 Llama-3.3-70B-Instruct Q4_K_M で生成 15.75 tok/s、4Kプロンプト処理 574.56 tok/s。 生成速度は重みサイズにほぼ反比例した。8B: 122.13 → 32B: 32.66 → 70B(Q4): 15.75 → 72B(Q4): 13.84 tok/s。実測tok/s×重みサイズで求めた実効メモリ帯域は約610〜670GB/sで、公称768GB/sの8〜9割だった。 48GiBの境界は Qwen2.5-72B Q4_...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
+      "id": "2f40a04a6539fc5ade3481ab",
+      "title": "「ドパるダーツ」を作らせた",
+      "url": "https://qiita.com/piro_to9854/items/6d2b889aa350e5c64581?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "publishedAt": "2026-12-25T04:07:41.000Z",
+      "description": "はじめに\nこの記事はクソアプリ Advent Calendar 2026の23日目の記事です。\n大遅刻してすみませんでした🙇‍♂️\n今年一年はダーツにハマって、ダーツの一年と言ってもいいほどダーツばかりしていました。それで、AI に 3D の「クソドパるダーツゲーム」を作...",
+      "sourceName": "Qiita人気投稿",
       "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/aifacwac/articles/c408e1a86666f4",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
+      "feedId": "digest-5",
+      "topic": "技術",
+      "canonicalUrl": "https://qiita.com/piro_to9854/items/6d2b889aa350e5c64581",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
       "sourceRefs": [
-        "Zenn（トピック: LLM）"
-      ]
-    },
-    {
-      "id": "96f8581d14c974a58716946b",
-      "title": "「圧倒的に好評」な個性派ダンスバトル『亜電』の続編、『萌学亜電』発表。今度はダンスの力で学園から脱出",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487112/",
-      "publishedAt": "2026-12-25T04:14:38.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>鷹館氏は12月25日、『萌学亜電』を発表した。本作は2024年12月にリリースされたSFダンスバトル『亜電』の続編となる。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487112/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
-      ]
-    },
-    {
-      "id": "487ff22c686423a97b0d285a",
-      "title": "RTX 5090単体＋96GB RAMでDeepSeek-V4.1-Flash-1214を最適化し、3ルーティングモードで品質計測",
-      "url": "https://zenn.dev/jugoyen/articles/6329449f2c7818",
-      "publishedAt": "2026-12-25T04:12:45.000Z",
-      "description": "763B パラメータ（バックボーン 552B + Engram 196B、384 エキスパート MoE）の DeepSeek-V4.1-Flash-1214 を、シングル GPU（RTX 5090 32GB）＋ 96GB DDR5 ＋ デュアル NVMe という個人 PC 構成で実運用レベルまで高速化するため、Indras-Mirror/Xolotl に独自パッチを当てた最適化環境を構築しました。 MoE のハイブリッド階層推論（VRAM / Pinned RAM / NVMe）では、VRAM 常駐エキスパートを優先選択するルーティングバイアス（route_bias）を掛けることで De...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/jugoyen/articles/6329449f2c7818",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）"
-      ]
-    },
-    {
-      "id": "87abab1623778a10d90d4d5b",
-      "title": "LLMによるトピック付与の費用は、JEV型モデルで大幅に削減できる",
-      "url": "https://zenn.dev/nttdata_tech/articles/3a351c4e5e377a",
-      "publishedAt": "2026-12-25T04:05:54.000Z",
-      "description": "こんにちは！株式会社NTTデータで生成AI関連の業務に携わっている大貫 豪と美濃岡 知樹です。 前回の記事「TADE: LLMによる階層トピックモデル手法の紹介」では、LLM を使ってたくさんの文章から「どんなトピックがあるか」を見つける、トピックモデリングという技術を紹介しました。その記事の最後に、筆者（大貫）は次のような課題を残していました。 現時点では大規模な文献に対しては LLM のコストが課題となります 今回はこの課題の続きです。LLM を使ったトピックモデリングのうち、トピックを各文章に付ける「トピック付与」の工程に注目します。そして、選択肢ごとの確率だけを返す新しい種類のモ...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/nttdata_tech/articles/3a351c4e5e377a",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）",
-        "企業テックブログRSS（yamadashy）",
-        "NTT DATA TECHのフィード"
-      ]
+        "Qiita人気投稿"
+      ],
+      "bookmarks": null
     },
     {
       "id": "25dfd91aee900829885a3616",
@@ -4427,7 +4737,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
       "publishedAt": "2026-12-25T03:49:11.000Z",
       "description": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
-      "bookmarks": 243,
+      "bookmarks": 277,
       "sourceName": "ITmedia",
       "category": "engineer",
       "feedId": "digest-4",
@@ -4437,23 +4747,6 @@
       "sourceRefs": [
         "はてなブックマーク",
         "ITmedia"
-      ]
-    },
-    {
-      "id": "d94bc2e686dd812b72498ed5",
-      "title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける",
-      "url": "https://automaton-media.com/articles/newsjp/20261225-487101/",
-      "publishedAt": "2026-12-25T03:45:04.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>Quantum Quirksは12月24日、『Zeverland』を2027年2月17日に早期アクセス配信すると発表した。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261225-487101/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
       ]
     },
     {
@@ -4475,185 +4768,6 @@
       ]
     },
     {
-      "id": "b1610cc4b09e82e69475fcd8",
-      "title": "AI開発の費用はどこで増えるか（測定記録）",
-      "url": "https://zenn.dev/moritashoten/articles/710a4a1b564745",
-      "publishedAt": "2026-12-25T03:34:35.000Z",
-      "description": "著者：森田商店 AI開発の費用が増える主因は、過去文脈の再送、20万トークン超の割増帯、そして画像とブラウザ操作の3か所にありました。本記事は、その内訳を測った記録です。 本記事は個人の内部測定に基づき、推定を含みます。料金に関する前提は2026-09-06時点のものです。 2026-09-06の測定では、推定費用の77%が過去文脈の読み取りでした。さらに、その66%が20万トークン超の割増帯に該当していました。つまり、会話や作業が長くなるほど、過去の文脈を繰り返し読み込むコストが支配的になります。 また、ツール結果の93%が画像でした。画像は見た目以上にトークンを消費します。 画像トー...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/moritashoten/articles/710a4a1b564745",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）"
-      ]
-    },
-    {
-      "id": "531182aad531558835392ba0",
-      "title": "AIに任せる量を増やしても崩れにくい役割分担の型",
-      "url": "https://zenn.dev/moritashoten/articles/fe5403f1152f33",
-      "publishedAt": "2026-12-25T03:33:15.000Z",
-      "description": "著者：森田商店 AIに任せる作業量を増やしても開発が崩れにくくなる鍵は、判断する役・作る役・確認する役を分け、例外を閉じた一覧で管理する役割分担の型にあります。 AIに一度に多くのことを任せると、仕様の解釈、実装、自己評価が同じ流れの中で完結してしまいます。すると、誤った前提のまま作業が進み、成果物は一見整っていても、目的から少しずつずれていきます。問題はAIの能力不足だけではありません。誰が何を決め、誰が確かめるのかが曖昧なまま作業量だけが増えることが、崩れの原因になります。 目的、優先順位、許容できる範囲を決める役です。人間が担う場合もあれば、承認済みのルールに基づいてAIが提案する...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/moritashoten/articles/fe5403f1152f33",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）"
-      ]
-    },
-    {
-      "id": "9c08c0c0bc94b77562992706",
-      "title": "ChatGPTで普段の文章入力を補完するアプリ「Tsuzuki」を作った【Windows/Mac対応】",
-      "url": "https://qiita.com/yoh_okuno/items/e79ccdfd7b719da5c329",
-      "publishedAt": "2026-12-25T03:22:19.000Z",
-      "description": "はじめに\nChatGPTを使ってメールやチャットの文章を作成することが増えてきました。一方で、文章を書くたびにChatGPTを開き、背景を説明して、生成された文章をコピー＆ペーストするのは少し面倒です。\nコードを書いているときは、GitHub CopilotのようなAIが...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm",
-      "canonicalUrl": "https://qiita.com/yoh_okuno/items/e79ccdfd7b719da5c329",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "Qiita（タグ: LLM）"
-      ],
-      "bookmarks": null
-    },
-    {
-      "id": "58ba69fa15842eba847e9223",
-      "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
-      "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
-      "publishedAt": "2026-12-25T03:11:21.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>『SNKクロスオーバー』の先行プレイレポートをお届けする。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
-      ]
-    },
-    {
-      "id": "5e5abe97cc3dfbfca185c96e",
-      "title": "【Day 35】プライベート LLM の使い方：そのまま使う・RAG・ファインチューニングの選び方",
-      "url": "https://qiita.com/FPT_Oshima/items/e4e7d1df809c5b53fd90",
-      "publishedAt": "2026-12-25T03:09:20.000Z",
-      "description": "連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第35回\n〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜\n\nファインチュー...",
-      "sourceName": "Qiita（タグ: LLM）",
-      "category": "engineer",
-      "feedId": "oai-qiita-llm",
-      "canonicalUrl": "https://qiita.com/FPT_Oshima/items/e4e7d1df809c5b53fd90",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "Qiita（タグ: LLM）"
-      ],
-      "bookmarks": null
-    },
-    {
-      "id": "5670ce612513c59a798b4b8f",
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "publishedAt": "2026-12-25T03:05:17.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/\">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51045657\">https://news.ycombinator.com/item?id=51045657</a></p>\n<p>Points: 134</p>\n<p># Comments: 92</p>\n",
-      "bookmarks": null,
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100",
-      "canonicalUrl": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Hacker News（100pt以上）"
-      ]
-    },
-    {
-      "id": "6b54c52fe76d956e63fd8def",
-      "title": "基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃない。太ももやタイツとスリルが入り混じるガチミステリー",
-      "url": "https://automaton-media.com/articles/columnjp/20261225-487061/",
-      "publishedAt": "2026-12-25T03:00:08.000Z",
-      "description": "<p><img width=\"1600\" height=\"900\" src=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header.jpg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header.jpg 1600w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header-380x214.jpg 380w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header-1080x608.jpg 1080w, https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header-1536x864.jpg 1536w\" sizes=\"auto, (max-width: 1600px) 100vw, 1600px\" /></p>『白銀の城』のストーリーやサブクエストの“容赦ない作り”に肝を冷やすことになった。",
-      "bookmarks": null,
-      "sourceName": "AUTOMATON",
-      "category": "engineer",
-      "feedId": "digest-21",
-      "topic": "ゲーム",
-      "canonicalUrl": "https://automaton-media.com/articles/columnjp/20261225-487061/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "AUTOMATON"
-      ]
-    },
-    {
-      "id": "0206d0d0d19e4aa3ebe63b8f",
-      "title": "生成AIの現在地：補助線としての自動車史",
-      "url": "https://zenn.dev/edash_tech_blog/articles/1ebfdb2989ec82",
-      "publishedAt": "2026-12-25T03:00:07.000Z",
-      "description": "TL;DR 自動車の140年と同じく、AIも機能やUIはいずれそろい、責任は機械に移りません。この先の差はツール選定よりも、AIにどこまで任せられるかでつくはずです。任せられる範囲は人・統制・データの基盤を整えた分しか広がらないため、基盤は自社で守り、ツールは捨てる前提で付き合う必要があります。 この記事は、自社でAIの活用を進める立場の方を主な読者に想定しています。 エンジニアやプロダクトマネージャー、AI推進担当者など幅広く読んでいただけるように書いています。 ChatGPTの公開から2026年11月で丸4年がたちました。 新しいモデルやサービスが毎月のように出て、先月できなかったこ...",
-      "bookmarks": null,
-      "sourceName": "Zenn（トピック: LLM）",
-      "category": "engineer",
-      "feedId": "oai-zenn-llm",
-      "canonicalUrl": "https://zenn.dev/edash_tech_blog/articles/1ebfdb2989ec82",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Zenn（トピック: LLM）"
-      ]
-    },
-    {
-      "id": "c6ce3d5b87104ca19f97e452",
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "publishedAt": "2026-12-25T02:58:54.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://nithinbekal.com/posts/ruby-4-1/\">https://nithinbekal.com/posts/ruby-4-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51045612\">https://news.ycombinator.com/item?id=51045612</a></p>\n<p>Points: 214</p>\n<p># Comments: 79</p>\n",
-      "bookmarks": null,
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100",
-      "canonicalUrl": "https://nithinbekal.com/posts/ruby-4-1/",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Hacker News（100pt以上）"
-      ]
-    },
-    {
-      "id": "853bd2de5ec8f997af39473a",
-      "title": "iPhone20 Proの4辺曲面ガラスが流出か〜Apple Watchに似た構造？",
-      "url": "https://iphone-mania.jp/apple-610876/",
-      "publishedAt": "2026-12-25T02:53:04.000Z",
-      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/25/iPhone20-Pro-glass-IU_1.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2027年秋に発売されると噂のiPhone20 Pro向けの4辺曲面カバーガラスが、Foxconnの工場から流出したと称する画像が、中国SNS「Weibo」に出回っています。 画像に写るカバーガラスには、Dynamic  [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "iPhoneMania",
-      "category": "engineer",
-      "feedId": "digest-14",
-      "topic": "端末",
-      "canonicalUrl": "https://iphone-mania.jp/apple-610876/",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "iPhoneMania"
-      ]
-    },
-    {
-      "id": "3edafbee37f96a8eda60d3d5",
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "publishedAt": "2026-12-25T02:49:27.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://status.zerotier.com/posts/details/PEAUZTB\">https://status.zerotier.com/posts/details/PEAUZTB</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51045551\">https://news.ycombinator.com/item?id=51045551</a></p>\n<p>Points: 152</p>\n<p># Comments: 59</p>\n",
-      "bookmarks": null,
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100",
-      "canonicalUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Hacker News（100pt以上）"
-      ]
-    },
-    {
       "id": "3a4c30c122b743279cbf1c2f",
       "title": "【アドカレ完走】アウトプット苦手な新卒1年目が、28本書いて週間1位になった発信を続けるコツ",
       "url": "https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -4665,6 +4779,23 @@
       "topic": "技術",
       "canonicalUrl": "https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc",
       "firstSeenAt": "2026-12-25T13:47:56.229Z",
+      "sourceRefs": [
+        "Qiita人気投稿"
+      ],
+      "bookmarks": null
+    },
+    {
+      "id": "3b46ee819c28cee48c2738fc",
+      "title": "Slackの通知がここまで変わる。文字だけのメッセージを、Block Kitで表とボタン付きに作り直してみた",
+      "url": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "publishedAt": "2026-12-25T01:03:14.000Z",
+      "description": "Slackの通知がここまで変わる。文字だけの通知を、Block Kitで表とボタン付きに作り直してみた\n\nはじめに\nSlackに流れてくる通知が文字だけで、パッと見て何が書かれているのか見づらいと感じたことはありませんか。\nたとえば、CIのテストが落ちたときの通知です。画...",
+      "sourceName": "Qiita人気投稿",
+      "category": "engineer",
+      "feedId": "digest-5",
+      "topic": "技術",
+      "canonicalUrl": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
       "sourceRefs": [
         "Qiita人気投稿"
       ],
@@ -4761,139 +4892,21 @@
       "bookmarks": null
     },
     {
-      "id": "b8e2a4e5bee2fdeef936e087",
-      "title": "Jira AI「Rovo」が結構やるやつだった",
-      "url": "https://qiita.com/QA_Demon/items/dd1d5574732dd8c50dbb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "publishedAt": "2026-12-24T22:13:26.000Z",
-      "description": "1. はじめに\nメリークリスマス！グリーグループ品質管理 Advent Calendar 2026最終日を担当させていただきます。\nみなさん業務でAI使ってますよね？私ももうAIがない状態は考えられないですし、今年はAIによるテスト設計などの記事が多くなっていますね。\n私...",
+      "id": "fa9f7987af09d3a9b0403ba6",
+      "title": "GPM主衛星が観測した降水を3Dで可視化してみる",
+      "url": "https://qiita.com/satoshi7190/items/f2630fa8c3304f63e0b5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "publishedAt": "2026-12-24T22:56:40.000Z",
+      "description": "これは MIERUNE Advent Calendar 2026 の25日目の記事です。\n昨日は @LocationTech さんによる 論文 “On the Detectability of Conflict” を再現してみた (1/3) — 火災検出編 でした。\n\n...",
       "sourceName": "Qiita人気投稿",
       "category": "engineer",
       "feedId": "digest-5",
       "topic": "技術",
-      "canonicalUrl": "https://qiita.com/QA_Demon/items/dd1d5574732dd8c50dbb",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
+      "canonicalUrl": "https://qiita.com/satoshi7190/items/f2630fa8c3304f63e0b5",
+      "firstSeenAt": "2026-12-25T22:56:10.276Z",
       "sourceRefs": [
         "Qiita人気投稿"
       ],
       "bookmarks": null
-    },
-    {
-      "id": "db8b09ae1a7f0924d9cc31a4",
-      "title": "新卒2年目、決められない私が「判断」について考えたこと",
-      "url": "https://qiita.com/futomaru/items/0c03e518537d512d8212?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "publishedAt": "2026-12-24T22:09:23.000Z",
-      "description": "はじめに\nこんにちは！\n新卒2年目になり、仕事にも少しずつ慣れてきました。。と言いたいところですが、正直なところ、まだまだ未熟だなと感じております。\nもちろん、知識や経験が足りないのは大きいです。ただ、最近になって、原因は別のところにもあるのでは、と思っています。\nそれは...",
-      "sourceName": "Qiita人気投稿",
-      "category": "engineer",
-      "feedId": "digest-5",
-      "topic": "技術",
-      "canonicalUrl": "https://qiita.com/futomaru/items/0c03e518537d512d8212",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Qiita人気投稿"
-      ],
-      "bookmarks": null
-    },
-    {
-      "id": "b5b6f98e8b60beeaf86dea80",
-      "title": "【本気で学ぶOCI】結局OCIはどんなときに選べばいいの？",
-      "url": "https://qiita.com/na-tamura/items/3182c7ee5e4f18114879?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "publishedAt": "2026-12-24T22:08:45.000Z",
-      "description": "はじめに\nこんにちは！\n本記事は「本気で学ぶOCI」シリーズの第25回、最終回です。\n【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた\nこれまで24回にわたって、コンパートメントや IAM、VCN といった土台か...",
-      "sourceName": "Qiita人気投稿",
-      "category": "engineer",
-      "feedId": "digest-5",
-      "topic": "技術",
-      "canonicalUrl": "https://qiita.com/na-tamura/items/3182c7ee5e4f18114879",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Qiita人気投稿"
-      ],
-      "bookmarks": null
-    },
-    {
-      "id": "fff12f8040866b6269d960ec",
-      "title": "Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）",
-      "url": "https://qiita.com/akimasanishida/items/939e53a56625661ce052?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "publishedAt": "2026-12-24T22:08:42.000Z",
-      "description": "Happy Holidays! 🎉🎉🎉\n\nこんにちは、Sapeet のアルゴリズム・エンジニアの西田です。私の趣味の一つは Blender での 3D 制作です。しかし、忙しい現代人がまとまった時間を取るのは中々難しく、一つの制作物に沢山の時間は掛けられない状況でした。\n...",
-      "sourceName": "Qiita人気投稿",
-      "category": "engineer",
-      "feedId": "digest-5",
-      "topic": "技術",
-      "canonicalUrl": "https://qiita.com/akimasanishida/items/939e53a56625661ce052",
-      "firstSeenAt": "2026-12-25T13:47:56.229Z",
-      "sourceRefs": [
-        "Qiita人気投稿"
-      ],
-      "bookmarks": null
-    },
-    {
-      "id": "e77571a7e610f099ea596278",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "publishedAt": "2026-12-24T21:58:46.000Z",
-      "description": "\n<p>Article URL: <a href=\"https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043296\">https://news.ycombinator.com/item?id=51043296</a></p>\n<p>Points: 258</p>\n<p># Comments: 69</p>\n",
-      "bookmarks": null,
-      "sourceName": "Hacker News（100pt以上）",
-      "category": "engineer",
-      "feedId": "oai-hn-100",
-      "canonicalUrl": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "firstSeenAt": "2026-12-25T06:00:28.833Z",
-      "sourceRefs": [
-        "Hacker News（100pt以上）"
-      ]
-    },
-    {
-      "id": "9895b72c237f26bf4ad15de3",
-      "title": "MacBook Neo 512GBモデルの在庫復活〜Mac整備済製品【12/25】",
-      "url": "https://iphone-mania.jp/sale-610871/",
-      "publishedAt": "2026-12-24T16:42:51.000Z",
-      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/25/Macbook-Neo-refurb-1225.jpg\" class=\"webfeedsFeaturedVisual\" /></p>Appleオンラインストアで販売されているMac整備済製品において、昨日まではブラッシュの256GBモデルだけだったMacBook Neo整備済製品の在庫が、512GBモデルも含めて合計6モデルに増加しています。 Mac [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "iPhoneMania",
-      "category": "engineer",
-      "feedId": "digest-14",
-      "topic": "端末",
-      "canonicalUrl": "https://iphone-mania.jp/sale-610871/",
-      "firstSeenAt": "2026-12-24T22:55:53.223Z",
-      "sourceRefs": [
-        "iPhoneMania"
-      ]
-    },
-    {
-      "id": "f14624be6cf874e18d463ceb",
-      "title": "iPhoneの天気予報、気象庁と違うのはなぜ？Apple子会社が許可取得",
-      "url": "https://iphone-mania.jp/apple-610870/",
-      "publishedAt": "2026-12-24T16:25:40.000Z",
-      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/24/Apple-Weather-0.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2026年12月24日、Appleの日本子会社であるiTunesが、気象庁から予報業務許可を取得しました。iPhoneの標準「天気」アプリと気象庁の東京の天気予報を比較すると、iPhoneでは雪、気象庁では晴れ後くもりと [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "iPhoneMania",
-      "category": "engineer",
-      "feedId": "digest-14",
-      "topic": "端末",
-      "canonicalUrl": "https://iphone-mania.jp/apple-610870/",
-      "firstSeenAt": "2026-12-24T22:55:53.223Z",
-      "sourceRefs": [
-        "iPhoneMania"
-      ]
-    },
-    {
-      "id": "c01c1d2ea72a8afbb4b93a27",
-      "title": "Apple Watchの限定バッジを獲得〜2027年謹賀新年チャレンジの達成条件",
-      "url": "https://iphone-mania.jp/iwatch-610853/",
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "description": "<p><img src=\"https://iphone-mania.jp/wp-content/uploads/2026/12/24/new-year-2027-challenge-9to5mac_1200.jpg\" class=\"webfeedsFeaturedVisual\" /></p>2027年1月1日（金）から、例年通りApple Watchのアクティビティチャレンジ「謹賀新年チャレンジ（Ring in the New Year）」が開催されると、MacRumorsが伝えています。 1月中に7日間連 [&#8230;]",
-      "bookmarks": null,
-      "sourceName": "iPhoneMania",
-      "category": "engineer",
-      "feedId": "digest-14",
-      "topic": "端末",
-      "canonicalUrl": "https://iphone-mania.jp/iwatch-610853/",
-      "firstSeenAt": "2026-12-24T22:55:53.223Z",
-      "sourceRefs": [
-        "iPhoneMania"
-      ]
     },
     {
       "id": "b7fc22061a36965f0177bcc2",
@@ -6149,22 +6162,6 @@
       "firstSeenAt": "2026-12-24T13:54:05.314Z",
       "sourceRefs": [
         "Google AI Blog"
-      ]
-    },
-    {
-      "id": "b16f1143c8c6ece24c927784",
-      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
-      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "publishedAt": "2026-12-16T15:00:08.000Z",
-      "description": "株式会社 松尾研究所の楳野です。本記事は、松尾研究所 Advent Calendar 2026の17日目の記事です。 2026年7月に松尾研究所に入社してから、それ以前とは比較にならないくらいエージェントを活用する場面が増えました。ただ、当初はエージェントを上手に扱うのが難しく、次々に出てくる大量の情報に理解が追いつかないことも多くありました。 エージェントにどこまで任せるかは、使い慣れるにつれて変わっていくようです。Claude Codeの利用記録を分析した報告では、使い慣れた人ほど承認なしで進めさせる場面が増え、途中で止める割合も増えていました。 私の場合、任せていい範囲が広がったの...",
-      "bookmarks": null,
-      "sourceName": "松尾研究所",
-      "category": "engineer",
-      "feedId": "tbrf-matsuo-lab",
-      "canonicalUrl": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "firstSeenAt": "2026-12-24T06:05:47.870Z",
-      "sourceRefs": [
-        "松尾研究所"
       ]
     },
     {

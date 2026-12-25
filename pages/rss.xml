@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-25</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</guid><description>7記事 / AI要約 0件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</guid><description>15記事 / AI要約 6件
+[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent（AI要約未生成）
+AAuthをめぐるAIエージェントの認可設計の議論（AI要約未生成）
+Claude APIのResumable Messages、使うか様子見か｜公式ドキュメントで整理（AI要約未生成）
+LLMを声帯に位置づけた完全ローカル人工生命「Meu」が公開：LLMにシステムプロンプトで性格を演技させる従来手法の弱点に対応するため、LLMを脳ではなく声帯として位置づけた完全ローカル人工生命Meuが個人PC1台向けに実装・公開された。未経験の過去捏造や無関係な記憶混入といった課題の解決を図っている。
+セカスト通販でクレカ情報5.4万件漏えい、ログに半年間記録：セカスト通販において、クレジットカード番号全ケタやセキュリティコードを含む情報5.4万件の漏えいが判明した。ログに6カ月間不適切に記録されていたことが原因とされ、同社はカード再発行費用の負担や見舞金の用意を予定している。</description></item>
+<item><title>技術ニュース 2026-12-25</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-25</guid><description>7記事 / AI要約 0件
 The Physical AI Toolchain on AWSでG1サンタのそりをGo2トナカイに引かせる（AI要約未生成）
 【事業部責任者インタビュー④】ー「企業OS」をデータ＆AI時代に。生活のすぐ隣にある「無形の価値」に向き合うー消費者サービス事業部の面白さとは（AI要約未生成）
 小型のオープンウェイトモデルでAIペネトレーションテストを試したら沼った話（AI要約未生成）
@@ -172,10 +178,4 @@ LLMに渡すWebデータを見直したら、21万トークンが約2,800に！�
 個性(ペルソナ)と感情をもった対話AI「FureAI ペルソナ」を作ってみた（第2回/全6回）（AI要約未生成）
 The group chat where your AI talks behind your back（AI要約未生成）
 Figwright（Figma用のOSS MCP）を、公式MCPと比べて使ってみた（AI要約未生成）
-The need for a formally verifiable mainstream programming language（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-11-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-26</guid><description>5記事 / AI要約 0件
-自動運転の予測軌跡の可視化動画を誰でも高速に作れるようにする（AI要約未生成）
-Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング（AI要約未生成）
-quantGAIクオンツプラットフォームの更新日記-2026-11-25（AI要約未生成）
-多数決効果の考察（AI要約未生成）
-Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference（AI要約未生成）</description></item></channel></rss>
+The need for a formally verifiable mainstream programming language（AI要約未生成）</description></item></channel></rss>

@@ -1,0 +1,781 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 前日までの注目記事｜2026-12-26",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
+          "rankScore": 87,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡単な依頼は安価なモデルへ自動で振り分けて生成AIのコストを抑えます。導入手順と、コストを最大71%削減したmonday.comの検証結果も紹介します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・根拠抜粋との不一致",
+          "summaryReason": "EVIDENCE_MISMATCH"
+        },
+        {
+          "headline": "AAuthをめぐるAIエージェントの認可設計の議論",
+          "rankScore": 87,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "この記事は、松尾研究所アドベントカレンダー2026の記事です。 AIエージェントに外部サービスの情報を参照させる使い方が身近になってきました。 CodexにSlackやGoogle Driveのプラグインを入れて接続させれば、Codexから簡単に資料を探させることができ、ユーザはAIエージェントが裏側でどう動いているかをあまり意識せずに便益を受けられます。 当然ながらAIエージェントがサービス内の情報を参照するには、ユーザがAIエージェ",
+          "sourceMetadata": {
+            "sourceName": "松尾研究所",
+            "sourceRefs": [
+              "松尾研究所"
+            ]
+          },
+          "facts": [
+            {
+              "text": "松尾研究所 で確認",
+              "source_url": "https://zenn.dev/mkj/articles/f3095b2f7698ff",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・根拠抜粋との不一致",
+          "summaryReason": "EVIDENCE_MISMATCH"
+        },
+        {
+          "headline": "Claude APIのResumable Messages、使うか様子見か｜公式ドキュメントで整理",
+          "rankScore": 85,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": ":::message 🐹🦜 この記事に登場する2匹 🐹 もっちー （ハムスター）… AI はまだ勉強中。「それどういうこと？」と素朴に質問する生徒役 🦜 きなこ （セキセイインコ）… AI で調べものをこなす解説役。やさしく深掘りして教える先生役 この記事は2匹の掛け...",
+          "sourceMetadata": {
+            "sourceName": "Qiita（タグ: LLM）",
+            "sourceRefs": [
+              "Qiita（タグ: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） で確認",
+              "source_url": "https://qiita.com/kinamocchi_tech/items/b953366e849b43350397",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "LLMを声帯に位置づけた完全ローカル人工生命「Meu」が公開",
+          "rankScore": 84,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶を出すな」と指示しても、与えられた記憶を",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/o0l/articles/741c50440ac198",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "LLMに直接人格を担わせず外部制御するアーキテクチャ設計の実践例となる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "LLMにシステムプロンプトで性格を演技させる従来手法の弱点に対応するため、LLMを脳ではなく声帯として位置づけた完全ローカル人工生命Meuが個人PC1台向けに実装・公開された。未経験の過去捏造や無関係な記憶混入といった課題の解決を図っている。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "人工生命Meuが個人PC1台向けに実装・公開された。",
+                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話"
+              },
+              {
+                "text": "GitHub上でMIT Licenseにてv21.2からv23.0が公開されている。",
+                "evidence": "GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中）"
+              },
+              {
+                "text": "LLMに性格を演技させる人格エージェントには過去の捏造など3つの構造的弱点があると指摘されている。",
+                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "LLMを声帯として扱いCB5Tと自由エネルギー原理を組み合わせている。",
+                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
+              },
+              {
+                "text": "システムプロンプトによる性格演技では指示に関わらず関係ない記憶をねじ込む弱点がある。",
+                "evidence": "質問と無関係な記憶を別話題へ混入させる（「関係ない記憶を出すな」と指示しても、与えられた記憶を無理やりねじ込む）"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "LLMに性格を演技させる従来手法に対し、LLMを脳から声帯へ降格させている。",
+                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話"
+              }
+            ],
+            "impact": [
+              {
+                "text": "人格エージェント開発においてLLMの役割を限定し外部モデルと併用する設計が広がる可能性がある。",
+                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "公開されているGitHubリポジトリを確認しローカルでの動作仕様を検証する。",
+                "evidence": "GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中）"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "LLM",
+                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
+              },
+              {
+                "text": "自由エネルギー原理",
+                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
+              },
+              {
+                "text": "人工生命",
+                "evidence": "完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
+              },
+              {
+                "text": "人格エージェント",
+                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
+              },
+              {
+                "text": "CB5T",
+                "evidence": "完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
+              }
+            ]
+          },
+          "reportedFact": "LLMを脳から声帯へ降格させた完全ローカル人工生命Meuが個人PC1台向けに実装されGitHubで公開された。",
+          "why_it_matters": "LLMを用いた人格エージェントにおける構造的弱点の回避策を確認できるため。"
+        },
+        {
+          "headline": "セカスト通販でクレカ情報5.4万件漏えい、ログに半年間記録",
+          "rankScore": 83,
+          "importance": "S",
+          "rankReasons": [
+            "開発",
+            "安全",
+            "技術",
+            "はてブ 277件"
+          ],
+          "sourceExcerpt": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "はてなブックマーク",
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "アプリケーションログへの機微情報出力抑止や定期的なログ監査の徹底が改めて重視される可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "セカスト通販において、クレジットカード番号全ケタやセキュリティコードを含む情報5.4万件の漏えいが判明した。ログに6カ月間不適切に記録されていたことが原因とされ、同社はカード再発行費用の負担や見舞金の用意を予定している。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "セカスト通販でクレカ情報5.4万件の漏えいが発生した。",
+                "evidence": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」"
+              },
+              {
+                "text": "漏えい情報にはカード番号全ケタやセキュリティコードが含まれている。",
+                "evidence": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。"
+              },
+              {
+                "text": "同社は再発行費用の負担と見舞金の用意を予定している。",
+                "evidence": "同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "クレジットカード情報がログに6カ月間記録されていた。",
+                "evidence": "ログに6カ月間記録「適切でなかった」"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "ログ設計において機微データのマスキングや保存期間ルールの見直しが求められる可能性がある。",
+                "evidence": "ログに6カ月間記録「適切でなかった」"
+              }
+            ],
+            "actions": [
+              {
+                "text": "自社サービスのログ出力内容を点検しカード情報等の機微情報が含まれていないか確認する。",
+                "evidence": "ログに6カ月間記録「適切でなかった」"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "クレジットカード番号",
+                "evidence": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。"
+              },
+              {
+                "text": "セキュリティコード",
+                "evidence": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。"
+              },
+              {
+                "text": "ログ",
+                "evidence": "ログに6カ月間記録「適切でなかった」"
+              }
+            ]
+          },
+          "reportedFact": "セカスト通販でクレジットカード番号全ケタやセキュリティコードを含む5.4万件の情報が漏えいした。",
+          "why_it_matters": "決済情報を取り扱うWebサービスにおけるログ出力管理の重要事例であるため。"
+        },
+        {
+          "headline": "「シブヤスクランブルストーリーズ」CFが開始7日で1000万円突破",
+          "rankScore": 83,
+          "importance": "S",
+          "rankReasons": [
+            "開発",
+            "基盤",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "イシイジロウ氏は本日，実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディングで，支援額が募集開始から7日目に1000万円を突破したと発表した。過去3回分を含む累計支援額は1億4000万円を超えた。",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "4Gamer.net",
+            "sourceRefs": [
+              "4Gamer.net"
+            ]
+          },
+          "facts": [
+            {
+              "text": "4Gamer.net で確認",
+              "source_url": "https://www.4gamer.net/games/905/G090534/20261225049/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "完全新作のアドベンチャーゲーム開発においてクラウドファンディングによる大型資金調達モデルの有効性が示された可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "イシイジロウ氏による実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディング支援額が開始7日目に1000万円を突破した。過去3回分を含めた累計支援額は1億4000万円を超え、国内の完全新作ゲーム開発で最高記録を更新した。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "クラウドファンディング支援額が募集開始7日目に1000万円を突破した。",
+                "evidence": "支援額が募集開始から7日目に1000万円を突破したと発表した。"
+              },
+              {
+                "text": "過去3回分を含む累計支援額は1億4000万円を超えた。",
+                "evidence": "過去3回分を含む累計支援額は1億4000万円を超えた。"
+              },
+              {
+                "text": "国内の完全新作ゲーム開発クラウドファンディングで最高記録を更新した。",
+                "evidence": "累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新"
+              }
+            ],
+            "technical": [],
+            "comparison": [
+              {
+                "text": "国内の完全新作ゲーム開発におけるクラウドファンディング最高記録を更新した。",
+                "evidence": "累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新"
+              }
+            ],
+            "impact": [
+              {
+                "text": "ゲーム企画におけるクラウドファンディング活用の判断基準や調達規模の想定に影響を与える可能性がある。",
+                "evidence": "累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "実写群像劇ADV",
+                "evidence": "実写群像劇ADV「シブヤスクランブルストーリーズ」"
+              },
+              {
+                "text": "クラウドファンディング",
+                "evidence": "クラウドファンディングで，支援額が募集開始から"
+              }
+            ]
+          },
+          "reportedFact": "実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディング累計支援額が1億4000万円を超え、国内完全新作ゲーム開発の最高記録を更新した。",
+          "why_it_matters": "国内ゲーム開発におけるクラウドファンディング支援の最高水準の動向を把握できるため。"
+        },
+        {
+          "headline": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術",
+            "はてブ 87件"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "GitHub Copilot CanvasによるAIエージェントの進捗管理",
+          "rankScore": 81,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "OSS",
+            "開発"
+          ],
+          "sourceExcerpt": "こんにちは。マイクロアドでアプリケーションエンジニアをしている大石です。 AIエージェントを使った開発が広がり、複数のエージェントに実装を並行して任せる機会が増えました。 一方で、並行して進める作業が増えるほど、新たな課題も見えてきました。 まず、進捗がそれぞれのチャット履歴に散らばります。 作業を再開するたびに、「どこまで終わったか」「何をレビューすればよいか」を探さなければなりません。 途中で",
+          "sourceMetadata": {
+            "sourceName": "MicroAd Developers Blog",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "MicroAd Developers Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "MicroAd Developers Blog で確認",
+              "source_url": "https://developers.microad.co.jp/entry/2026/12/25/180000",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "複数のAIエージェントを並行運用する開発現場では、チャット単位ではなく一元化された実装計画や進捗管理手法の導入が求められる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AIエージェントに実装を並行して任せる開発が増える中、進捗がチャット履歴に散らばり作業再開時の確認が難しくなる課題に対し、GitHub Copilot Canvasを用いた実装計画や進捗管理の活用が取り上げられています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "複数のAIエージェントに実装を並行して任せる開発機会が増加しています。",
+                "evidence": "AIエージェントを使った開発が広がり、複数のエージェントに実装を並行して任せる機会が増えました。"
+              },
+              {
+                "text": "並行作業の増加に伴い進捗が個々のチャット履歴に散らばる課題が生じています。",
+                "evidence": "まず、進捗がそれぞれのチャット履歴に散らばります。"
+              },
+              {
+                "text": "作業再開時に終了箇所やレビュー対象を探す手間が発生しています。",
+                "evidence": "作業を再開するたびに、「どこまで終わったか」「何をレビューすればよいか」を探さなければなりません。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "GitHub Copilot Canvasを用いてAIエージェントの実装計画や進捗を管理します。",
+                "evidence": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "複数エージェント運用の進捗確認やレビュー対象の特定にかかる手間の削減につながる可能性があります。",
+                "evidence": "作業を再開するたびに、「どこまで終わったか」「何をレビューすればよいか」を探さなければなりません。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "GitHub Copilot Canvasを用いた実装計画や進捗管理の適用を検討します。",
+                "evidence": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "GitHub Copilot Canvas",
+                "evidence": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する"
+              },
+              {
+                "text": "AIエージェント",
+                "evidence": "AIエージェントを使った開発が広がり、複数のエージェントに実装を並行して任せる機会が増えました。"
+              }
+            ]
+          },
+          "reportedFact": "複数のAIエージェントに並行して実装を任せると進捗が個々のチャット履歴に散らばり、作業再開時に進捗やレビュー対象を探す課題が生じます。",
+          "why_it_matters": "複数AIエージェントの並行実装における進捗管理の課題と、GitHub Copilot Canvasによる整理手法を確認するため。"
+        },
+        {
+          "headline": "【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう",
+          "rankScore": 81,
+          "importance": "S",
+          "rankReasons": [
+            "OSS",
+            "開発"
+          ],
+          "sourceExcerpt": "今回は、GitHub CopilotやGitHubの機能を使って、会話・調査結果・開発に関する情報をHTMLで見やすくする方法を紹介します。",
+          "sourceMetadata": {
+            "sourceName": "APC 技術ブログ",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "APC 技術ブログ"
+            ]
+          },
+          "facts": [
+            {
+              "text": "APC 技術ブログ で確認",
+              "source_url": "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "AudiのCtrl-RとAWSのPhysical AI Production Designer",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "AWS re:Invent 2026でAudiが発表した「Ctrl-R」プロジェクトについてのセッションレポートです。計算機を設備から分離し、デジタルツインと現場のループを閉じることで、ロボット工場の自動化をどう変えるのか、AWSが開発した「Physical AI Production Designer」がどのように機能するのかをまとめました。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/audi-aws-reinvent-2026-session/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "ロボット工場の自動化において、計算機分離やデジタルツイン連携のアーキテクチャ設計が重要になる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AWS re:Invent 2026にてAudiのCtrl-Rプロジェクトが報告され、計算機を設備から分離しデジタルツインと現場のループを閉じる手法や、AWSのPhysical AI Production Designerの機能が紹介されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "Audiはロボット同士の待ち時間をなくすためのCtrl-Rプロジェクトを発表しました。",
+                "evidence": "Audiがロボットどうしの待ち時間をなくすために進めるCtrl-R"
+              },
+              {
+                "text": "計算機を設備から分離しデジタルツインと現場のループを閉じる取り組みが進められています。",
+                "evidence": "計算機を設備から分離し、デジタルツインと現場のループを閉じることで、ロボット工場の自動化をどう変えるのか"
+              },
+              {
+                "text": "AWSが開発したPhysical AI Production Designerの機能についてまとめられています。",
+                "evidence": "AWSが開発した「Physical AI Production Designer」がどのように機能するのかをまとめました。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "計算機を設備から分離し、デジタルツインと現場のループを閉じます。",
+                "evidence": "計算機を設備から分離し、デジタルツインと現場のループを閉じることで、ロボット工場の自動化をどう変えるのか"
+              },
+              {
+                "text": "AWSが開発したPhysical AI Production Designerが機能します。",
+                "evidence": "AWSが開発した「Physical AI Production Designer」がどのように機能するのかをまとめました。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "ロボット工場における設備と計算機の分離やデジタルツイン連携による自動化プロセスの変革が進む可能性があります。",
+                "evidence": "計算機を設備から分離し、デジタルツインと現場のループを閉じることで、ロボット工場の自動化をどう変えるのか"
+              }
+            ],
+            "actions": [
+              {
+                "text": "Ctrl-RプロジェクトやPhysical AI Production Designerの機能詳細を確認します。",
+                "evidence": "「Physical AI Production Designer」がどのように機能するのかをまとめました。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Ctrl-R",
+                "evidence": "Audiがロボットどうしの待ち時間をなくすために進めるCtrl-R"
+              },
+              {
+                "text": "Physical AI Production Designer",
+                "evidence": "AWSが開発した「Physical AI Production Designer」がどのように機能するのかをまとめました。"
+              },
+              {
+                "text": "デジタルツイン",
+                "evidence": "計算機を設備から分離し、デジタルツインと現場のループを閉じることで、ロボット工場の自動化をどう変えるのか"
+              },
+              {
+                "text": "AWS re:Invent 2026",
+                "evidence": "AWS re:Invent 2026でAudiが発表した「Ctrl-R」プロジェクトについてのセッションレポートです。"
+              }
+            ]
+          },
+          "reportedFact": "Audiはロボット同士の待ち時間をなくすCtrl-Rプロジェクトを進めており、計算機と設備の分離やデジタルツインと現場のループ確立に取り組んでいます。",
+          "why_it_matters": "ロボット工場の待ち時間解消に向けたAudiの最新アプローチとAWSの関連ツールの概要を把握するため。"
+        },
+        {
+          "headline": "セカンドストリートで5.4万件の情報漏洩　カード番号・セキュリティコードも",
+          "rankScore": 77,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "安全",
+            "技術"
+          ],
+          "sourceExcerpt": "セカンドリテイリングは25日、「セカンドストリート」公式サイトへの不正アクセスにより、ECサイト利用者のクレジットカード情報や個人情報54,059件が漏えいしたと発表した。対象者にはクレジットカードの再発行を求めており、再発行費用は同社が負担する。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168078.html",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・根拠にない数値",
+          "summaryReason": "UNSUPPORTED_NUMBER"
+        },
+        {
+          "headline": "AIで個人開発したアプリを自信満々にエンジニアに見せる度ボロクソに言われて直してもらってる件",
+          "rankScore": 77,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術"
+          ],
+          "sourceExcerpt": "こんにちは。サービスデザイナーのつむです。 現在私は個人で初のスマホアプリを開発しており、リリースへ向けて全てのプライベート時間とリソースを投入している日々です。 UIUX・サービスデザインを専門でやっていることもあり、その分野では一定自信があるのですが、エンジニアは全くの...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/tsumura_design/items/7b1fb987b635a3ded002?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "楽天ウォレットがGoogle Authenticatorを廃止しパスキー認証へ完全移行",
+          "rankScore": 75,
+          "importance": "A",
+          "rankReasons": [
+            "安全",
+            "技術",
+            "はてブ 183件"
+          ],
+          "sourceExcerpt": "平素より「楽天ウォレット」をご利用いただき、誠にありがとうございます。 当社では、昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み、お客様の大切な資産を不正アクセス等のリスクから守るため、認証基盤を「パスキー認証」へ完全移行することといたしました。 つきましては、誠に恐れ入りますが、以...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [
+            {
+              "text": "暗号資産取引サービスなどを担当する開発者は、二要素認証の手段としてパスキー認証への移行設計を迫られる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "楽天ウォレットは、暗号資産取引をめぐるセキュリティ環境の急変を受け、不正アクセス等のリスクから資産を守るためGoogle Authenticatorを廃止し、認証基盤をパスキー認証へ完全移行することを発表しました。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "楽天ウォレットがGoogle Authenticatorを廃止する",
+                "evidence": "緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット"
+              },
+              {
+                "text": "認証基盤をパスキー認証へ完全移行する",
+                "evidence": "認証基盤を「パスキー認証」へ完全移行することといたしました。"
+              },
+              {
+                "text": "暗号資産取引環境のセキュリティ変化に伴う緊急対応である",
+                "evidence": "昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み、お客様の大切な資産を不正アクセス等のリスクから守るため"
+              }
+            ],
+            "technical": [
+              {
+                "text": "認証基盤をパスキー認証へ完全移行する",
+                "evidence": "認証基盤を「パスキー認証」へ完全移行することといたしました。"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "Google Authenticatorを廃止してパスキー認証へ移行する",
+                "evidence": "緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ"
+              }
+            ],
+            "impact": [
+              {
+                "text": "従来の認証アプリ運用からパスキー認証基盤への刷新が進む可能性がある",
+                "evidence": "認証基盤を「パスキー認証」へ完全移行することといたしました。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "認証基盤におけるパスキー認証への移行方針を確認する",
+                "evidence": "認証基盤を「パスキー認証」へ完全移行することといたしました。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Google Authenticator",
+                "evidence": "緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ"
+              },
+              {
+                "text": "パスキー認証",
+                "evidence": "認証基盤を「パスキー認証」へ完全移行することといたしました。"
+              },
+              {
+                "text": "暗号資産取引",
+                "evidence": "昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み"
+              }
+            ]
+          },
+          "reportedFact": "楽天ウォレットはGoogle Authenticatorを廃止し認証基盤をパスキー認証へ完全移行する。",
+          "why_it_matters": "認証基盤におけるGoogle Authenticator廃止とパスキー認証完全移行のセキュリティ動向を確認するため。"
+        },
+        {
+          "headline": "ボクセル終末サバイバル『PESTBOUND』発表からわずか2週間でウィッシュリスト8万件到達！ 開発者も「最高のクリスマスプレゼント」と大喜び",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "Game*Spark",
+            "sourceRefs": [
+              "Game*Spark"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Game*Spark で確認",
+              "source_url": "http://www.gamespark.jp/article/2026/12/25/176539.html",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "カメラ付きAirPodsがAppleの主力AI機器に？撮影できない強み",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Appleの動向に詳しいBloombergのマーク・ガーマン記者が、自身のポッドキャストで、カメラ付きAirPodsがAppleの主力AIデバイスになる可能性を指摘しました。すでに普及しているワイヤレスイヤホンという形態 […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "iPhoneMania",
+            "sourceRefs": [
+              "iPhoneMania"
+            ]
+          },
+          "facts": [
+            {
+              "text": "iPhoneMania で確認",
+              "source_url": "https://iphone-mania.jp/airpods-610899/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ],
+  "summarizedBy": "gemini-3.8-flash"
+}
