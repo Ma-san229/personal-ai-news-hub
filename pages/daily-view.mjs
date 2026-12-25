@@ -1,3 +1,4 @@
+import { renderStructuredSummary } from "./structured-summary-view.mjs";
 import { selectPickups, classifyGenre, GENRES } from "./editorial-picks.mjs";
 
 import { articleTags } from "./article-tags.mjs";
@@ -106,10 +107,11 @@ export function renderDigest(report, { articles = [], dates = [], root = "./" } 
       ? '<details class="digest-detail"><summary>事実・示唆の詳細</summary>' +
       (it.reportedFact ? '<p>' + escapeHtml(it.reportedFact) + '</p>' : '') +
       (implications.length ? '<ul>' + implications.map((i) => '<li>' + escapeHtml(i.text) + ' <small>（仮説）</small></li>').join("") + '</ul>' : '') + '</details>' : '';
-    const summaryHtml = summary
+    const structured = summary ? renderStructuredSummary(it.structuredSummary, escapeHtml) : "";
+    const summaryHtml = structured || (summary
       ? '<p class="digest-summary">' + escapeHtml(summary) + '</p>'
       : '<p class="digest-unavailable">AI要約未生成（' + escapeHtml(it.summaryStatus || "未実行または未確認") + '）</p>' +
-        (excerpt ? '<p class="digest-excerpt"><small>配信元の抜粋（AI要約ではありません）</small><br>' + escapeHtml(excerpt) + '</p>' : '<p class="muted">本文・抜粋の情報が不足しています。原文をご確認ください。</p>');
+        (excerpt ? '<p class="digest-excerpt"><small>配信元の抜粋（AI要約ではありません）</small><br>' + escapeHtml(excerpt) + '</p>' : '<p class="muted">本文・抜粋の情報が不足しています。原文をご確認ください。</p>'));
     return '<article class="digest-card" id="' + it.anchor + '"><div class="digest-meta">' + rank + '<span>' + escapeHtml(category) + '</span>' +
       ((it.rankReasons || []).length ? '<span>' + escapeHtml(it.rankReasons.join(" · ")) + '</span>' : '') + '</div>' +
       '<h3>' + escapeHtml(it.headline || "無題") + '</h3>' + renderTags(it) + summaryHtml +
