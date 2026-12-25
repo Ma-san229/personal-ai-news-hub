@@ -10,7 +10,7 @@
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="./" aria-label="Signal Shelf ホーム">
+      <a class="brand" href="./" data-local-link aria-label="Signal Shelf ホーム">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Signal Shelf</span>
       </a>
@@ -18,15 +18,15 @@
     </header>
 
     <main>
-      <nav class="news-mode-nav" aria-label="ニュースの表示切り替え"><button type="button" class="clear-read" id="dailyTab" aria-pressed="true">今日のニュース</button><button type="button" class="clear-read" id="allTab" aria-pressed="false">すべてのニュース</button></nav>
-      <section id="dailyDigest" class="daily-digest" aria-label="最新の日次ニュース" aria-busy="true"><div class="digest-head"><h1>今日のニュース</h1><p role="status">今日のニュースを読み込み中…</p></div></section>
+      <nav class="news-mode-nav" aria-label="ニュースの表示切り替え" data-i18n-aria="ニュースの表示切り替え"><button type="button" class="clear-read" id="dailyTab" aria-pressed="true"><span data-i18n="今日のニュース">今日のニュース</span></button><button type="button" class="clear-read" id="allTab" aria-pressed="false"><span data-i18n="すべてのニュース">すべてのニュース</span></button></nav>
+      <section id="dailyDigest" class="daily-digest" aria-label="最新の日次ニュース" data-i18n-aria="最新の日次ニュース" aria-busy="true"><div class="digest-head"><h1><span data-i18n="今日のニュース">今日のニュース</span></h1><p role="status"><span data-i18n="今日のニュースを読み込み中…">今日のニュースを読み込み中…</span></p></div></section>
       <div id="allNewsPanel" hidden>
       <section class="hero" id="allNews">
         <div>
           <p class="eyebrow">PERSONAL AI NEWS SYSTEM</p>
-          <h1><span>すべてのニュース</span></h1>
-          <p class="hero-copy">情報源ごとの収集記事を検索・絞り込みできます。</p>
-          <p class="hero-copy"><a class="open-link" id="dailyLink" href="./daily/" hidden>最新の日次レポートを開く ↗</a></p>
+          <h1><span><span data-i18n="すべてのニュース">すべてのニュース</span></span></h1>
+          <p class="hero-copy"><span data-i18n="情報源ごとの収集記事を検索・絞り込みできます。">情報源ごとの収集記事を検索・絞り込みできます。</span></p>
+          <p class="hero-copy"><a class="open-link" id="dailyLink" href="./daily/" hidden><span data-i18n="最新の日次レポートを開く ↗">最新の日次レポートを開く ↗</span></a></p>
         </div>
         <aside class="signal-panel" aria-label="ニュースの状況">
           <span class="live-dot"></span><span>FEED STATUS</span>
@@ -34,33 +34,33 @@
         </aside>
       </section>
 
-      <section class="controls" aria-label="記事を絞り込む">
-        <label class="genre-filter">ジャンル <select id="genreFilter"><option value="all">すべて</option></select></label>
-        <label class="genre-filter">タグ <select id="tagFilter"><option value="">すべて</option></select></label>
-        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・タグ・ソース名・URLを検索" autocomplete="off" /></label>
-        <button type="button" class="clear-read" id="clearFilters">絞り込みを解除</button>
+      <section class="controls" aria-label="記事を絞り込む" data-i18n-aria="記事を絞り込む">
+        <label class="genre-filter"><span data-i18n="ジャンル">ジャンル</span> <select id="genreFilter"><option value="all" data-i18n="すべて">すべて</option></select></label>
+        <label class="genre-filter"><span data-i18n="タグ">タグ</span> <select id="tagFilter"><option value="" data-i18n="すべて">すべて</option></select></label>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・タグ・ソース名・URLを検索" data-i18n-placeholder="タイトル・タグ・ソース名・URLを検索" autocomplete="off" /></label>
+        <button type="button" class="clear-read" id="clearFilters"><span data-i18n="絞り込みを解除">絞り込みを解除</span></button>
       </section>
 
-      <section class="feed-summary" id="feedSummary" aria-label="情報源の状態"></section>
+      <section class="feed-summary" id="feedSummary" aria-label="情報源の状態" data-i18n-aria="情報源の状態"></section>
 
       <section class="articles-section">
-        <div class="section-heading"><p id="resultLabel">記事を読み込み中</p><button class="clear-read" id="clearRead" type="button">既読をリセット</button></div>
+        <div class="section-heading"><p id="resultLabel"><span data-i18n="記事を読み込み中">記事を読み込み中</span></p><button class="clear-read" id="clearRead" type="button"><span data-i18n="既読をリセット">既読をリセット</span></button></div>
         <div class="article-grid" id="articleGrid" aria-live="polite"></div>
-        <button type="button" class="clear-read" id="moreArticles" hidden>さらに40件表示する</button>
+        <button type="button" class="clear-read" id="moreArticles" hidden><span data-i18n="さらに40件表示する">さらに40件表示する</span></button>
       </section>
       </div>
     </main>
 
     <template id="articleTemplate">
       <article class="article-card">
-        <div class="card-topline"><span class="category-badge"></span><button class="read-toggle" type="button" aria-label="既読を切り替える"></button></div>
+        <div class="card-topline"><span class="category-badge"></span><button class="read-toggle" type="button" aria-label="既読を切り替える" data-i18n-aria="既読を切り替える"></button></div>
         <h2></h2>
-        <div class="article-tags" aria-label="記事のタグ"></div>
+        <div class="article-tags" aria-label="記事のタグ" data-i18n-aria="記事のタグ"></div>
         <dl>
           <div><dt>URL</dt><dd class="url"></dd></div>
-          <div><dt>公開日</dt><dd class="published"></dd></div>
-          <div><dt>ソース名</dt><dd class="source"></dd></div>
-          <div><dt>配信元抜粋</dt><dd class="category"></dd></div>
+          <div><dt><span data-i18n="公開日">公開日</span></dt><dd class="published"></dd></div>
+          <div><dt><span data-i18n="ソース名">ソース名</span></dt><dd class="source"></dd></div>
+          <div><dt><span data-i18n="配信元抜粋">配信元抜粋</span></dt><dd class="category"></dd></div>
         </dl>
         <a class="open-link" target="_blank" rel="noreferrer">元記事を開く <span>↗</span></a>
       </article>

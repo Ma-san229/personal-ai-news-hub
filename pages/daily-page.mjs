@@ -1,11 +1,15 @@
+import {loadLocale,setupLocaleUI,message,hrefWithLanguage} from "./locale.mjs";
 import { fetchJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
-bindAdoptions(document);
+const locale=await loadLocale("../");
+setupLocaleUI(locale);
+const t=key=>message(locale,key);
+bindAdoptions(document,locale);
 import { validDate } from "./daily-view.mjs";
 import { installDailyNavigation } from "./daily-navigation.mjs";
 const digest = document.querySelector("#dailyDigest");
 const current = digest?.querySelector("#digestDate")?.value;
-if(validDate(current)) installDailyNavigation({target:digest,root:"../",initialDate:current,onReport:date=>{const status=document.querySelector(".topbar .status");if(status)status.textContent="DAILY / "+date;}});
+if(validDate(current)) installDailyNavigation({target:digest,root:"../",initialDate:current,locale,onReport:date=>{const status=document.querySelector(".topbar .status");if(status)status.textContent="DAILY / "+date;}});
 const archive = document.querySelector("#dailyArchive");
 if (archive) {
   fetchJson("../data/daily-index.json")
@@ -20,15 +24,15 @@ if (archive) {
       archive.replaceChildren(...[...months].map(([month,monthDates],i)=>{
         const item=document.createElement("li"), details=document.createElement("details");
         details.open=i===0;
-        const summary=Object.assign(document.createElement("summary"), {textContent:month+"（"+monthDates.length+"件）"});
+        const summary=Object.assign(document.createElement("summary"), {textContent:month+"（"+monthDates.length+t("件")+"）"});
         const list=document.createElement("ol");
         for(const date of monthDates) {
           const row=document.createElement("li");
-          row.append(Object.assign(document.createElement("a"),{href:"../?date="+date+"#dailyDigest",textContent:date}));
+          row.append(Object.assign(document.createElement("a"),{href:hrefWithLanguage("../?date="+date+"#dailyDigest",locale),textContent:date}));
           list.append(row);
         }
         details.append(summary,list); item.append(details);return item;
       }));
-      if (!dates.length) archive.textContent = "日次レポートはまだありません。";
-    }).catch(() => { archive.textContent = "アーカイブを読み込めませんでした。"; });
+      if (!dates.length) archive.textContent = t("日次レポートはまだありません。");
+    }).catch(() => { archive.textContent = t("アーカイブを読み込めませんでした。"); });
 }

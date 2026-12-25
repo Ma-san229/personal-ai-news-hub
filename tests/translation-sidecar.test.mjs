@@ -59,7 +59,7 @@ test("actual index generation advertises only current sidecars and leaves origin
   await cp("scripts",join(root,"scripts"),{recursive:true});
   await mkdir(join(root,"pages","daily"),{recursive:true});
   await mkdir(join(root,"pages","data"),{recursive:true});
-  for(const p of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs"]){
+  for(const p of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs","locale.mjs","news-data.mjs"]){
     await cp("pages/"+p,join(root,"pages",p));
   }
   const reportPath=join(root,"pages","daily",source.date+".json");

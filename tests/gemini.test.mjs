@@ -7,7 +7,7 @@ test("Gemini structured response and honest error/fallback through actual report
   t.after(() => rm(dir, { recursive: true, force: true }));
   await cp("scripts", dir + "/scripts", { recursive: true });
   await mkdir(dir + "/pages/data", { recursive: true });
-  for (const path of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs"]) {
+  for (const path of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs","locale.mjs","news-data.mjs"]) {
     await cp("pages/"+path, dir+"/pages/"+path).catch(e=>{if(e.code!=="ENOENT")throw e;});
   }
   const url = "https://example.org/article";
