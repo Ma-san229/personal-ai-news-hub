@@ -6,6 +6,9 @@ import { renderDigest } from "../pages/daily-view.mjs";
 test("article-specific multi-tags, aliases and normalized text",()=>{
   assert.deepEqual(articleTags({title:"Ｃｌａｕｄｅ ＣｏｄｅでMCPとAgent Skillsを活用する"}),["Claude Code","MCP","Agent Skills"]);
   assert.deepEqual(articleTags({title:"TLA+・モデル検査・形式手法"}),["形式検証"]);
+  assert.deepEqual(articleTags({title:"TLA-tsの紹介"}),["形式検証"]);
+  assert.deepEqual(articleTags({title:"量子アニーリング入門"}),["量子計算"]);
+  assert.deepEqual(articleTags({title:"モンハンNowの交流会"}),["ゲーム","イベント"]);
   assert.deepEqual(articleTags({title:"PostgresとSQLiteをPythonから操作"}),["PostgreSQL","SQLite","Python"]);
   assert.equal(articleTags({title:"ChatGPTとClaude Code・Gemini・MCP・Codex・GitHub"}).length,5);
 });
