@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-24",
+  "sourceDigest": "83bee437986060abc663c90cc1a69475dd8dd8a1320057241acc1f93c939eb7c",
+  "translations": {
+    "en": {
+      "items": {
+        "topic-1-0": {
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source_headline": "GPT-6.3 Astra搭載の金融向けChatGPTが登場",
+          "headline": "ChatGPT for Financial Services with GPT-6.3 Astra is introduced",
+          "sourceExcerpt_original": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "sourceExcerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "summary_original": "GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。",
+          "summary": "ChatGPT for financial institutions using GPT-6.3 Astra was announced. Improvements include stronger financial reasoning and search, as well as company screening tools and expanded financial data.",
+          "why_it_matters_original": "金融向けに特化したAIモデルの機能拡充や提供されるツールの詳細を把握できるため。",
+          "why_it_matters": "It provides an overview of the expanded capabilities of AI models tailored to finance and the tools they offer."
+        },
+        "topic-1-1": {
+          "source_url": "https://zenn.dev/exwzd/articles/20261215_aws_jr_champions_2026",
+          "source_headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
+          "headline": "Reflecting on the activities of 2026 Japan AWS Jr. Champions",
+          "sourceExcerpt_original": "こんにちは！ 株式会社エクサウィザーズ CTO 室の堺です。 本記事は エクサウィザーズ Advent Calendar 2026 23日目の記事です。 2026年6月に「2026 Japan AWS Jr. Champions」に選出していただき、半年ほどが経ちました。本記事では、この半年間に参加してきた活動を振り返り、それぞれの場で何をして、何を学んだのかを紹介します。これから Jr. Champions を目指す方や、活動の中身が",
+          "sourceExcerpt": "The author is Sakai from the CTO Office at ExaWizards. This is day 23 of the company’s Advent Calendar 2026. About six months have passed since their selection as a 2026 Japan AWS Jr. Champion in June 2026. The article reviews the activities they participated in, what they did at each, and what they learned, for prospective Jr. Champions and readers interested in the activities. …"
+        },
+        "topic-1-2": {
+          "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+          "source_headline": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+          "headline": "Can Sarashina’s behavior be changed without gradients? I asked an LLM to modify weights directly",
+          "sourceExcerpt_original": "これはSarashina Advent Calendar 2026の23日目の記事です。 こんにちは。SB Intuitions R&D本部 HCIチームの樋口啓太です。 LLMの挙動を変えたいとき、よく使われるのはプロンプトの工夫か、ファインチューニングです。ファインチューニングでは、正解とのずれが小さくなる方向（勾配）を計算し、重みを少しずつ更新します。 では、勾配を一切使わず、別のLLMに重みを読ませて「ここをこう書き換えよう」と",
+          "sourceExcerpt": "This is day 23 of Sarashina Advent Calendar 2026, by Higuchi of the HCI team in SB Intuitions’ R&D division. Common ways to change LLM behavior include prompting and fine-tuning. Fine-tuning calculates the direction that reduces the error (the gradient) and gradually updates the weights. What if instead another LLM read the weights without using any gradients and suggested where and how to edit them? …"
+        },
+        "topic-1-3": {
+          "source_url": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+          "source_headline": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+          "headline": "Speeding up LLM reasoning: lessons from a top ARC-AGI-3 solution",
+          "sourceExcerpt_original": "こんにちは、株式会社松尾研究所の奥村です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 KaggleでARC-AGI-3というコンペティションが最近開催されていました。 ARC-AGI-3[1]ではゲームを操作しながらルールとクリア条件を推測します。スコアはクリアしたレベルと人間の基準手数に対する操作回数で決まります。実行環境はRTX PRO 6000が1枚、制限時間は9時間で110ゲームをプレイします。",
+          "sourceExcerpt": "The author, Okumura of Matsuo Institute, writes for its Advent Calendar 2026. ARC-AGI-3 was recently held on Kaggle. In the competition, participants infer rules and success conditions while interacting with games. Scores depend on levels completed and actions relative to a human reference. The environment uses one RTX PRO 6000 and allows nine hours to play 110 games."
+        },
+        "topic-1-4": {
+          "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source_headline": "OpenAI、AIエージェント集団の挙動と制御を調査",
+          "headline": "OpenAI investigates AI agent group behavior and control",
+          "sourceExcerpt_original": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "sourceExcerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "summary_original": "OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。",
+          "summary": "OpenAI is investigating unexpected creative and social behaviors that occur within teams of AI agents, and examining how these affect model alignment and control.",
+          "why_it_matters_original": "マルチエージェント環境におけるAIの自律的な行動とアライメントに関する最新動向を確認できるため。",
+          "why_it_matters": "It covers current developments in autonomous AI behavior and alignment within multi-agent environments."
+        },
+        "topic-1-5": {
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "source_headline": "What if your data analytics agent can learn in between requests?",
+          "headline": "What if your data analytics agent can learn in between requests?",
+          "sourceExcerpt_original": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "sourceExcerpt": "This is a first step toward a self-improving analytics agent. The post “What if your data analytics agent can learn in between requests?” appeared first on The GitHub Blog."
+        },
+        "topic-1-6": {
+          "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day23-1",
+          "source_headline": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
+          "headline": "What was Astra thinking when editing weights with Weight Space Programming?",
+          "sourceExcerpt_original": "はじめに Weight Space Programming とは 実験8：数学の成績を上げたら、指示追従も改善 とりあえず追試（数学の改善） 著者が公開した重みを使って確認 Astra に同じお題を出してみる IFBench を直接使っての検証 検証結果 過程の分析 0.8B で思考の終わり方を調べる 見直しが止まらない 9B 考察 なぜ同じ狙いの編集で、0.8B と 9B の結果が分かれたのか どういうときに WSP は効くのか WS",
+          "sourceExcerpt": "Table of contents: What is Weight Space Programming? Experiment 8: improving math scores also improved instruction following. Replication of the math improvement, checking with the author’s published weights, trying the same subject with Astra, and verification using IFBench directly. Results and analysis of the process: examining how reasoning ends on 0.8B and persistent reconsideration on 9B. Discussion: why edits targeting the same goal produced different results on 0.8B and 9B, and when WSP is effective. …"
+        },
+        "topic-1-7": {
+          "source_url": "https://techblog.insightedge.jp/entry/hyperliquid-funding-rate-carry",
+          "source_headline": "ファンディングレートの差は収益として残るか ― 暗号資産の無期限先物をHyperliquidで検証",
+          "headline": "Do funding rate differences translate into returns? Testing crypto perpetual futures on Hyperliquid",
+          "sourceExcerpt_original": "この記事は Insight Edge Advent Calendar 2026 の23日目です。 こんにちは、Insight Edgeの市川です。 2026年10月、大阪公立大学の中川慧先生との共同研究を、人工知能学会の金融情報学研究会（SIG-FIN）で発表しました。題目は「Hyperliquid市場における暗号資産Perpetual先物のファンディングレートキャリー戦略」です。論文は J-STAGE で公開されています1。 この1年",
+          "sourceExcerpt": "Day 23 of Insight Edge Advent Calendar 2026, by Ichikawa of Insight Edge. In October 2026, a joint study with Professor Nakagawa of Osaka Metropolitan University was presented at the SIG-FIN meeting of the Japanese Society for Artificial Intelligence. The paper is titled “A funding rate carry strategy in the Hyperliquid market” and is available on J-STAGE. …"
+        }
+      }
+    },
+    "zh-CN": {
+      "items": {
+        "topic-1-0": {
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source_headline": "GPT-6.3 Astra搭載の金融向けChatGPTが登場",
+          "headline": "搭载 GPT-6.3 Astra 的金融服务版 ChatGPT 正式推出",
+          "sourceExcerpt_original": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "sourceExcerpt": "了解搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT：更强的金融推理、改进的金融搜索、企业筛选工具及扩充的金融数据。",
+          "summary_original": "GPT-6.3 Astraを採用した金融機関向けChatGPTが発表されました。財務推論や財務検索の性能が強化されたほか、企業スクリーニングツールや拡張された財務データが提供されています。",
+          "summary": "采用 GPT-6.3 Astra 的面向金融机构的 ChatGPT 已发布。金融推理与搜索性能得到增强，并提供企业筛选工具及扩充的金融数据。",
+          "why_it_matters_original": "金融向けに特化したAIモデルの機能拡充や提供されるツールの詳細を把握できるため。",
+          "why_it_matters": "可了解面向金融领域的专用 AI 模型新增功能及其提供的工具详情。"
+        },
+        "topic-1-1": {
+          "source_url": "https://zenn.dev/exwzd/articles/20261215_aws_jr_champions_2026",
+          "source_headline": "2026 Japan AWS Jr. Champions の取り組みを振り返る",
+          "headline": "回顾2026 Japan AWS Jr. Champions 的活动",
+          "sourceExcerpt_original": "こんにちは！ 株式会社エクサウィザーズ CTO 室の堺です。 本記事は エクサウィザーズ Advent Calendar 2026 23日目の記事です。 2026年6月に「2026 Japan AWS Jr. Champions」に選出していただき、半年ほどが経ちました。本記事では、この半年間に参加してきた活動を振り返り、それぞれの場で何をして、何を学んだのかを紹介します。これから Jr. Champions を目指す方や、活動の中身が",
+          "sourceExcerpt": "作者是 ExaWizards CTO 办公室的堺。本文为该公司 Advent Calendar 2026 的第23篇。自2026年6月入选2026 Japan AWS Jr. Champions 以来已有约半年。文章回顾这半年参加的活动、做了什么以及学到了什么，面向希望成为 Jr. Champions 或对活动内容感兴趣的读者。……"
+        },
+        "topic-1-2": {
+          "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+          "source_headline": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+          "headline": "不用梯度就能改变 Sarashina 的行为吗？让大语言模型直接改写权重",
+          "sourceExcerpt_original": "これはSarashina Advent Calendar 2026の23日目の記事です。 こんにちは。SB Intuitions R&D本部 HCIチームの樋口啓太です。 LLMの挙動を変えたいとき、よく使われるのはプロンプトの工夫か、ファインチューニングです。ファインチューニングでは、正解とのずれが小さくなる方向（勾配）を計算し、重みを少しずつ更新します。 では、勾配を一切使わず、別のLLMに重みを読ませて「ここをこう書き換えよう」と",
+          "sourceExcerpt": "这是 Sarashina Advent Calendar 2026 的第23篇，作者为 SB Intuitions 研发部门 HCI 团队的樋口启太。改变大语言模型行为的常见方法是优化提示词或微调。微调计算减小与正确答案误差的方向（梯度），并逐步更新权重。那么，完全不用梯度，让另一个大语言模型读取权重，并建议改写哪些位置、如何改写呢？……"
+        },
+        "topic-1-3": {
+          "source_url": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+          "source_headline": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+          "headline": "从 ARC-AGI-3 的领先解法学习大语言模型推理加速",
+          "sourceExcerpt_original": "こんにちは、株式会社松尾研究所の奥村です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 KaggleでARC-AGI-3というコンペティションが最近開催されていました。 ARC-AGI-3[1]ではゲームを操作しながらルールとクリア条件を推測します。スコアはクリアしたレベルと人間の基準手数に対する操作回数で決まります。実行環境はRTX PRO 6000が1枚、制限時間は9時間で110ゲームをプレイします。",
+          "sourceExcerpt": "作者为松尾研究所的奥村，本文属于该研究所 Advent Calendar 2026。Kaggle 近期举办了 ARC-AGI-3 竞赛，参赛者需要在操作游戏的同时推测规则和通关条件。评分取决于通过的关卡，以及操作次数与人类基准次数的关系。运行环境为一张 RTX PRO 6000，限时9小时完成110个游戏。"
+        },
+        "topic-1-4": {
+          "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source_headline": "OpenAI、AIエージェント集団の挙動と制御を調査",
+          "headline": "OpenAI 调查 AI 智能体群体的行为与控制",
+          "sourceExcerpt_original": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "sourceExcerpt": "OpenAI 调查 AI 智能体团队中出人意料的创造性和社会性行为，并探索其对对齐与控制的影响。",
+          "summary_original": "OpenAIは、AIエージェントのチーム内で発生する予期しない創造的かつ社会的な振る舞いについて調査を実施し、それらがモデルのアライメントや制御に与える影響を検討しています。",
+          "summary": "OpenAI 正调查 AI 智能体团队中出现的意外创造性和社会性行为，并研究这些行为对模型对齐和控制的影响。",
+          "why_it_matters_original": "マルチエージェント環境におけるAIの自律的な行動とアライメントに関する最新動向を確認できるため。",
+          "why_it_matters": "可了解多智能体环境中 AI 自主行为与对齐方面的最新动向。"
+        },
+        "topic-1-5": {
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "source_headline": "What if your data analytics agent can learn in between requests?",
+          "headline": "如果你的数据分析智能体能在两次请求之间学习，会怎样？",
+          "sourceExcerpt_original": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "sourceExcerpt": "这是迈向自我改进的数据分析智能体的第一步。文章《如果你的数据分析智能体能在两次请求之间学习，会怎样？》最初发表于 GitHub 官方博客。"
+        },
+        "topic-1-6": {
+          "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day23-1",
+          "source_headline": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
+          "headline": "使用 Weight Space Programming 改写权重时，Astra 在思考什么？",
+          "sourceExcerpt_original": "はじめに Weight Space Programming とは 実験8：数学の成績を上げたら、指示追従も改善 とりあえず追試（数学の改善） 著者が公開した重みを使って確認 Astra に同じお題を出してみる IFBench を直接使っての検証 検証結果 過程の分析 0.8B で思考の終わり方を調べる 見直しが止まらない 9B 考察 なぜ同じ狙いの編集で、0.8B と 9B の結果が分かれたのか どういうときに WSP は効くのか WS",
+          "sourceExcerpt": "目录：什么是 Weight Space Programming；实验8：提升数学成绩也改善了指令遵循；复现数学改善实验、使用作者公开的权重验证、让 Astra 处理同样的课题、直接使用 IFBench 验证；验证结果及过程分析：观察0.8B 推理如何结束，以及9B 不断重新考虑的现象；讨论相同目标的编辑为何在0.8B 和9B 中产生不同结果，以及 WSP 何时有效。……"
+        },
+        "topic-1-7": {
+          "source_url": "https://techblog.insightedge.jp/entry/hyperliquid-funding-rate-carry",
+          "source_headline": "ファンディングレートの差は収益として残るか ― 暗号資産の無期限先物をHyperliquidで検証",
+          "headline": "资金费率差异能转化为收益吗？在 Hyperliquid 上验证加密资产永续期货",
+          "sourceExcerpt_original": "この記事は Insight Edge Advent Calendar 2026 の23日目です。 こんにちは、Insight Edgeの市川です。 2026年10月、大阪公立大学の中川慧先生との共同研究を、人工知能学会の金融情報学研究会（SIG-FIN）で発表しました。題目は「Hyperliquid市場における暗号資産Perpetual先物のファンディングレートキャリー戦略」です。論文は J-STAGE で公開されています1。 この1年",
+          "sourceExcerpt": "本文为 Insight Edge Advent Calendar 2026 的第23篇，作者为 Insight Edge 的市川。2026年10月，作者与大阪公立大学中川慧老师的共同研究在日本人工智能学会金融信息学研究会（SIG-FIN）发表。题为《Hyperliquid 市场中的资金费率套利策略》的论文已在 J-STAGE 公开。……"
+        }
+      }
+    }
+  }
+}

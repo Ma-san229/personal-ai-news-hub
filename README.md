@@ -70,3 +70,11 @@ Engineer's Digestの「具体的なテーマと複数の関連記事」を参考
 
 ### 配信用アセットの軽量化
 公開時のみ `scripts/prepare-pages.mjs` が既存esbuildでCSSを縮小し、`app.js`、`daily-page.mjs`、`review-page.mjs` の各入口を依存込みで1ファイルにします。入口のURLと全HTML・JSON・RSS・元モジュールを維持し、ソースは変更しません。CIは各入口の非圧縮/ gzipサイズと依存リクエスト数、公開物の同等性を確認します。GitHub PagesのHTTPキャッシュ有効期限（Cache-Control）はサイトファイルから変更していません。CSSは別ファイルを維持し、HTML間でのキャッシュ共有を保ちます。
+
+## 多言語の日次レポート（日本語・English・简体中文）
+
+元の日次JSONを正本とし、英語・簡体字中国語の翻訳は `pages/daily/YYYY-MM-DD.i18n.json` に分離します。2026-12-24/25分のみ、既存タイトル・有効な原文抜粋・既存AI要約を翻訳済みです。未生成のAI要約は追加していません。未翻訳日・項目・原文が変更された項目は日本語（原文）へフォールバックします。
+
+翻訳追加時は `sourceDigest(report)`（`scripts/lib/daily-translations.mjs`）で元のレポートに紐づけ、各記事の `topic-S-I` を元の配列順、`source_url` と `source_headline` を原文、翻訳を付けるフィールドには対応する `_original` を入れてください。新規・更新時は `node scripts/validate-translations.mjs --strict` で元データとの一致を検証（通常検証は stale を警告してスキップ、危険な構造は常に拒否）し、`node scripts/update-daily-index.mjs` で有効な言語を公開用indexに反映します。古くなった翻訳は元データとの一致を確認して更新するまでindexに掲載しません。
+
+翻訳は手動追加方式です。既存の日本語Gemini要約・収集スケジュールは変更せず、追加の翻訳API、モデル、課金はありません。
