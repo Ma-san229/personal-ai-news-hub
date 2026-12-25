@@ -113,3 +113,5 @@ button { cursor:pointer; }
 .news-mode-nav{display:flex;gap:.5rem;margin:1rem 0;flex-wrap:wrap}
 .news-mode-nav button[aria-pressed=true]{font-weight:700;border-color:currentColor;text-decoration:underline;text-underline-offset:.25em}
 #moreArticles{display:block;margin:1rem auto}
+
+.digest-load-status{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--mint);color:var(--pine);font-size:14px;margin:10px 0}.digest-load-status[hidden]{display:none}.digest-load-status button{margin-left:8px;min-height:32px;border:1px solid var(--pine);border-radius:4px;background:white;color:var(--pine)}

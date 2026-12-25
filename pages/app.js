@@ -1,6 +1,6 @@
 import { fetchJson } from "./news-data.mjs";
-import { bindAdoptions } from "./adoption-ui.mjs";
-import { renderDigest, enrichDigest, needsDigestEnrichment, safeUrl, validDate } from "./daily-view.mjs";
+import { installDailyNavigation } from "./daily-navigation.mjs";
+import { safeUrl } from "./daily-view.mjs";
 import { classifyGenre, genreLabel, GENRES, cleanListingExcerpt } from "./editorial-picks.mjs";
 import { articleTags, tagCounts, matchesNews, TAGS } from "./article-tags.mjs";
 let storedReads;
@@ -115,32 +115,6 @@ for (const [id,label] of GENRES) genreFilter.add(new Option(label,id));
 genreFilter.addEventListener("change", () => { selectedCategory = genreFilter.value; displayLimit = PAGE_SIZE; render(); });
 document.querySelector("#searchInput").addEventListener("input", (event) => { searchTerm = event.target.value.trim(); displayLimit = PAGE_SIZE; render(); });
 document.querySelector("#clearRead").addEventListener("click", () => { storedReads.clear(); persistReads(); render(); });
-async function loadDigest() {
-  const target = document.querySelector("#dailyDigest");
-  try {
-    const index = await fetchJson("./data/daily-index.json");
-    renderDailyLink(index);
-    if (!validDate(index.latest)) throw Error("no report");
-    const dates = (index.dates || []).filter(validDate);
-    const requested = new URLSearchParams(location.search).get("date");
-    const date = validDate(requested) && dates.includes(requested) ? requested : index.latest;
-    const report = await fetchJson("./daily/" + date + ".json");
-    if (report.date !== date) throw Error("mismatched report");
-    target.innerHTML = renderDigest(report, { dates, month:new URLSearchParams(location.search).get("month")||"", counts:index.counts||{} });
-    bindAdoptions(target);
-    if (needsDigestEnrichment(report)) {
-      fetchJson("./data/news.json", {priority:"low"}).then(news=>enrichDigest(target, report, news.articles||[])).catch(()=>{});
-    }
-    const calendar=target.querySelector("#dateCalendar");
-    if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
-    if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
-    target.querySelector("#digestDate")?.addEventListener("change", (event) => {
-      if (validDate(event.target.value) && dates.includes(event.target.value)) location.href = "?date=" + event.target.value + "#dailyDigest";
-    });
-  } catch {
-    target.innerHTML = '<h1>今日の技術ニュース</h1><p>日次レポートを読み込めませんでした。<a href="./daily/">アーカイブ</a>または「すべてのニュース」タブをご覧ください。</p>';
-  } finally { target.setAttribute("aria-busy", "false"); }
-}
 moreButton.addEventListener("click", () => { displayLimit += PAGE_SIZE; render(); if (moreButton.hidden) articleGrid.lastElementChild?.querySelector(".open-link")?.focus(); });
 function showTab(all) {
   dailyPanel.hidden = all;
@@ -163,4 +137,4 @@ allTab.addEventListener("click",()=>changeTab(true));
 window.addEventListener("popstate",tabFromLocation);
 window.addEventListener("hashchange",tabFromLocation);
 tabFromLocation();
-loadDigest();
+installDailyNavigation({target:dailyPanel,onIndex:renderDailyLink});

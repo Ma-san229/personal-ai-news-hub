@@ -13,6 +13,7 @@ class Node {
   addEventListener(name,fn){this.handlers[name]=fn;}
   setAttribute(){}
   removeAttribute(){}
+  before(){}
   focus(){}
   scrollIntoView(){}
 }
@@ -23,7 +24,7 @@ test("homepage shows daily report before delayed full news; fetches shared, list
   document.createDocumentFragment=()=>Object.assign(new Node(),{isBatch:true});
   document.querySelector("#articleTemplate").content={cloneNode:()=>new Node()};
   globalThis.document=document;
-  globalThis.location={search:"",hash:""};
+  globalThis.location={href:"https://example.test/news/",search:"",hash:""};
   globalThis.window=new Node();
   globalThis.history={pushState(_s,_t,hash){location.hash=hash;}};
   globalThis.localStorage={getItem:()=>null,setItem(){}};

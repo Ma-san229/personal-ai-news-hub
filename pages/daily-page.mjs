@@ -1,36 +1,11 @@
 import { fetchJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
 bindAdoptions(document);
-import { validDate, renderDigest, enrichDigest, needsDigestEnrichment } from "./daily-view.mjs";
+import { validDate } from "./daily-view.mjs";
+import { installDailyNavigation } from "./daily-navigation.mjs";
 const digest = document.querySelector("#dailyDigest");
-// Older HTML exports keep their original markup as a fallback if JSON is missing.
-async function refreshDigest() {
-  const current = digest?.querySelector("#digestDate")?.value;
-  if (!validDate(current)) return;
-  try {
-    const [report,index] = await Promise.all([fetchJson("./" + current + ".json"),fetchJson("../data/daily-index.json").catch(()=>null)]);
-    if (report.date !== current) return;
-    digest.innerHTML = renderDigest(report, {root:"../",dates:index?.dates||[],counts:index?.counts||{},month:new URLSearchParams(location.search).get("month")||""});
-    bindAdoptions(digest);
-    if(needsDigestEnrichment(report)) fetchJson("../data/news.json", {priority:"low"}).then(news=>enrichDigest(digest,report,news.articles||[],"../")).catch(()=>{});
-    const calendar=digest.querySelector("#dateCalendar");
-    if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
-    if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
-  } catch { /* existing static content remains readable */ }
-}
-await refreshDigest();
-const select = document.querySelector("#digestDate");
-if (select) {
-  fetchJson("../data/daily-index.json")
-    .then((index) => {
-      const current = select.value;
-      const dates = [...new Set([current, ...(index.dates || []).filter(validDate)])].sort().reverse();
-      select.replaceChildren(...dates.map((d) => Object.assign(document.createElement("option"), {value:d, textContent:d, selected:d===current})));
-    }).catch(() => {});
-  select.addEventListener("change", () => {
-    if (validDate(select.value)) location.href = "../?date=" + select.value + "#dailyDigest";
-  });
-}
+const current = digest?.querySelector("#digestDate")?.value;
+if(validDate(current)) installDailyNavigation({target:digest,root:"../",initialDate:current});
 const archive = document.querySelector("#dailyArchive");
 if (archive) {
   fetchJson("../data/daily-index.json")
