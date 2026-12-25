@@ -60,4 +60,7 @@ export const reasonText = {
   EMPTY_CANDIDATE: "生成候補なし",
   FINISH_MAX_TOKENS: "出力上限到達",
   FINISH_SAFETY: "安全性による生成停止",
+  REQUEST_LIMIT: "要約保留・リクエスト上限",
+  TIME_BUDGET: "要約保留・実行時間上限",
+  PROVIDER_STOP: "要約保留・API異常のため中止",
 };
