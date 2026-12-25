@@ -1,3 +1,4 @@
+import { JAPANESE, normalizeLanguage, message } from "./locale.mjs";
 import { fetchJson, forgetJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
 import { renderDigest, renderDateCalendar, enrichDigest, needsDigestEnrichment, validDate } from "./daily-view.mjs";
@@ -9,9 +10,10 @@ export function parseDailyLink(href, base) {
     const url=new URL(href,base), site=new URL(base);
     if(url.origin!==site.origin || url.pathname!==site.pathname ||
        !["#dailyDigest","#dateCalendar"].includes(url.hash) ||
-       [...url.searchParams.keys()].some(k=>!["date","month"].includes(k))) return null;
+       [...url.searchParams.keys()].some(k=>!["date","month","lang"].includes(k))) return null;
     const date=url.searchParams.get("date"),month=url.searchParams.get("month")||"";
-    return validDate(date) && (!month||/^\d{4}-(?:0[1-9]|1[0-2])$/.test(month)) ? {date,month,hash:url.hash,url} : null;
+    const lang=normalizeLanguage(url.searchParams.get("lang"));
+    return validDate(date) && (!month||/^\d{4}-(?:0[1-9]|1[0-2])$/.test(month)) ? {date,month,lang,hash:url.hash,url} : null;
   } catch{return null;}
 }
 
@@ -39,11 +41,12 @@ export function createDailyLoader({indexPath,reportPath,newsPath,fetcher=fetchJs
   return {index,report,adjacent,news:()=>fetcher(newsPath,{priority:"low"})};
 }
 
-export function installDailyNavigation({target,root="./",initialDate="",onIndex,onReport,fetcher=fetchJson}) {
+export function installDailyNavigation({target,root="./",initialDate="",onIndex,onReport,fetcher=fetchJson,locale=JAPANESE}) {
   if(!target)return null;
   // Establish the base once: a direct historical page can navigate to the
   // canonical homepage URL without losing its data paths.
   const base=new URL(root,location.href);
+  const t=key=>message(locale,key);
   const dataPath=path=>root==="./"? "./"+path : new URL(path,base).href;
   const loader=createDailyLoader({indexPath:dataPath("data/daily-index.json"),reportPath:d=>dataPath("daily/"+d+".json"),newsPath:dataPath("data/news.json"),fetcher});
   let generation=0,current=null,indexData=null,idle;
@@ -69,7 +72,7 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
   }
   async function navigate(state,{push=false,initial=false,historyMove=false}={}) {
     const token=++generation;
-    if(current){status.textContent="レポートを読み込み中…";status.hidden=false;}
+    if(current){status.textContent=t("レポートを読み込み中…");status.hidden=false;}
     target.setAttribute("aria-busy","true");
     try{
       const index=indexData ||= await loader.index();
@@ -86,16 +89,21 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
         return true;
       }
       const report=await loader.report(date);
+      let translations={};
+      if(locale.lang!=="ja"&&Array.isArray(index.translations?.[date])&&index.translations[date].includes(locale.lang)){
+        const sidecar=await fetcher(dataPath("daily/"+date+".i18n.json"),{priority:"low"}).catch(()=>null);
+        if(sidecar?.date===date&&sidecar.translations?.[locale.lang]?.items)translations=sidecar.translations[locale.lang].items;
+      }
       if(token!==generation)return false;
       // Month browsing is only a sidebar update; preserve the article DOM,
       // expanded details, adoption/read state, and existing enrichment.
       const sidebar=current?.date===date?target.querySelector(".digest-sidebar"):null;
       if(sidebar){
         const currentCount=report.sections.reduce((n,s)=>n+(Array.isArray(s.items)?s.items.length:0),0);
-        sidebar.outerHTML=renderDateCalendar(date,index.dates,{root:base.href,month,counts:index.counts||{},currentCount});
+        sidebar.outerHTML=renderDateCalendar(date,index.dates,{root:base.href,month,counts:index.counts||{},currentCount,locale});
       }else{
-        target.innerHTML=renderDigest(report,{root:base.href,dates:index.dates,month,counts:index.counts||{}});
-        bindAdoptions(target);
+        target.innerHTML=renderDigest(report,{root:base.href,dates:index.dates,month,counts:index.counts||{},locale,translations});
+        bindAdoptions(target,locale);
       }
       if(push)history.pushState(null,"",state.url.href);
       current={date,month,report};
@@ -106,14 +114,14 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
       if(state.hash==="#dateCalendar"){calendar?.scrollIntoView({block:"start"});if(push)calendar?.querySelector("summary")?.focus({preventScroll:true});}
       else if(/^#(?:topic-|genre-|all-digest-topics)/.test(state.hash)){document.getElementById(state.hash.slice(1))?.scrollIntoView({block:"start"});}
       else if(push||historyMove){target.scrollIntoView({block:"start"});if(push){const heading=target.querySelector("h1");heading?.setAttribute("tabindex","-1");heading?.focus({preventScroll:true});}}
-      if(needsDigestEnrichment(report))loader.news().then(news=>{if(current?.report===report)enrichDigest(target,report,news.articles||[],base.href);}).catch(()=>{});
+      if(needsDigestEnrichment(report))loader.news().then(news=>{if(current?.report===report)enrichDigest(target,report,news.articles||[],base.href,locale);}).catch(()=>{});
       schedulePrefetch(date,token);
       return true;
     }catch{
       if(token!==generation)return false;
       if(!current&&!initialDate)target.innerHTML="<h1>技術ニュース</h1><p>日次レポートを読み込めませんでした。アーカイブまたはすべてのニュースをご覧ください。</p>";
-      status.textContent=current?"読み込みに失敗しました。表示中のレポートは変更していません。":"日次レポートを読み込めませんでした。";
-      const retry=document.createElement("button");retry.type="button";retry.textContent="再試行";retry.addEventListener("click",()=>navigate(state,{push,initial,historyMove}));status.append(" ",retry);status.hidden=false;
+      status.textContent=current?t("読み込みに失敗しました。表示中のレポートは変更していません。"):t("日次レポートを読み込めませんでした。");
+      const retry=document.createElement("button");retry.type="button";retry.textContent=t("再試行");retry.addEventListener("click",()=>navigate(state,{push,initial,historyMove}));status.append(" ",retry);status.hidden=false;
       return false;
     }finally{if(token===generation)target.setAttribute("aria-busy","false");}
   }
@@ -122,13 +130,13 @@ export function installDailyNavigation({target,root="./",initialDate="",onIndex,
     const a=event.target.closest?.("a[href]");
     if(!a||a.download||a.target&&a.target!=="_self")return;
     const state=parseDailyLink(a.href,base.href);
-    if(!state)return;
+    if(!state||state.lang!==locale.lang)return;
     event.preventDefault();navigate(state,{push:true});
   });
   target.addEventListener("change",event=>{
     if(event.target.id!=="digestDate"||!validDate(event.target.value))return;
     const date=event.target.value,url=new URL(base);
-    url.searchParams.set("date",date);url.hash="dailyDigest";
+    url.searchParams.set("date",date);if(locale.lang!=="ja")url.searchParams.set("lang",locale.lang);url.hash="dailyDigest";
     // Keep the visible selector consistent with the displayed report until success.
     if(current)event.target.value=current.date;
     navigate({date,month:"",hash:url.hash,url},{push:true});

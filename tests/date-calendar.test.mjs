@@ -49,7 +49,7 @@ test("index generation retains every valid report beyond 60 dates and RSS stays 
  await mkdir(join(folder,"pages/daily"),{recursive:true});
  await mkdir(join(folder,"pages/data"),{recursive:true});
  await cp("scripts",join(folder,"scripts"),{recursive:true});
- for(const f of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs"]) await cp("pages/"+f,join(folder,"pages",f));
+ for(const f of ["daily-view.mjs","editorial-picks.mjs","article-tags.mjs","structured-summary-view.mjs","locale.mjs","news-data.mjs"]) await cp("pages/"+f,join(folder,"pages",f));
  for(let n=0;n<70;n++){
    const date=new Date(Date.UTC(2026,0,n+1)).toISOString().slice(0,10);
    await writeFile(join(folder,"pages/daily",date+".json"),JSON.stringify({date,sections:[{items:n===0?[]:[{headline:"sample"}]}]}));

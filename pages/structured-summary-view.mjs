@@ -1,16 +1,18 @@
 // Render only known structured fields and escape every AI-provided string.
-export function renderStructuredSummary(summary, escapeHtml) {
+import {message,JAPANESE} from "./locale.mjs";
+export function renderStructuredSummary(summary, escapeHtml,locale=JAPANESE) {
+  const t=key=>message(locale,key);
   if (!summary || !Array.isArray(summary.threeLines) || summary.threeLines.length !== 3 ||
       summary.threeLines.some(e => typeof e?.text !== "string" || !e.text.trim())) return "";
   const section = (key, label, empty, prefix = "", checklist = false) => {
     const entries = Array.isArray(summary[key]) ? summary[key].filter(e => typeof e?.text === "string" && e.text.trim()) : [];
-    return '<section class="digest-structured-section"><h4>' + label + '</h4>' +
+    return '<section class="digest-structured-section"><h4>' + escapeHtml(t(label)) + '</h4>' +
       (entries.length ? '<ul>' + entries.map(e => '<li>' + (checklist ? '☐ ' : '') +
-        escapeHtml(prefix + e.text) + (typeof e.evidence === "string" && e.evidence.trim() ?
-        '<details><summary>根拠の抜粋</summary><p>' + escapeHtml(e.evidence) + '</p></details>' : '') + '</li>').join("") + '</ul>' :
-        '<p class="muted">' + empty + '</p>') + '</section>';
+        escapeHtml(t(prefix) + e.text) + (typeof e.evidence === "string" && e.evidence.trim() ?
+        '<details><summary>' + escapeHtml(t("根拠の抜粋")) + '</summary><p>' + escapeHtml(e.evidence) + '</p></details>' : '') + '</li>').join("") + '</ul>' :
+        '<p class="muted">' + escapeHtml(t(empty)) + '</p>') + '</section>';
   };
-  return '<div class="digest-structured"><p class="muted">AI要約（原文要確認）</p>' +
+  return '<div class="digest-structured"><p class="muted">'+escapeHtml(t("AI要約（原文要確認）"))+'</p>' +
     section("threeLines", "3行まとめ", "根拠不足") +
     section("technical", "重要ポイント（技術）", "技術的な詳細は抜粋から未確認") +
     section("comparison", "既存技術との違い", "比較に必要な記述は抜粋から未確認") +

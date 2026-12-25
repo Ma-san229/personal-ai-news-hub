@@ -120,3 +120,5 @@ button { cursor:pointer; }
 @media(prefers-reduced-motion:reduce){.article-card{transition:none}.article-card:hover{transform:none}}
 
 .digest-load-status{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--mint);color:var(--pine);font-size:14px;margin:10px 0}.digest-load-status[hidden]{display:none}.digest-load-status button{margin-left:8px;min-height:32px;border:1px solid var(--pine);border-radius:4px;background:white;color:var(--pine)}
+
+#languageSelect{font:inherit;font-size:13px;min-height:36px;max-width:120px;border:1px solid var(--line);border-radius:5px;color:var(--pine);background:white;padding:4px 7px}.topbar{gap:10px}.topbar .status{margin-left:auto}@media(max-width:640px){#languageSelect{max-width:105px}.topbar{gap:6px}}
