@@ -172,6 +172,6 @@ export function renderDigest(report, { articles = [], dates = [], root = "./", m
   const note = report.summarizedBy
     ? '要約・示唆: ' + escapeHtml(report.summarizedBy) + '（自動生成・原文要確認）'
     : 'AI要約が未生成の記事は、出典と利用可能な抜粋を表示しています。';
-  return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>今日の技術ニュース</h1><div class="digest-meta">' + tags +
+  return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>'+Number(report.date.slice(0,4))+'年'+Number(report.date.slice(5,7))+'月'+Number(report.date.slice(8,10))+'日の技術ニュース</h1><div class="digest-meta">' + tags +
     '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + '<div class="digest-layout">' + renderDateCalendar(report.date,dates,{root,month,counts,currentCount:items.length}) + '<div class="digest-reading">' + pickSection + genreNav + list + content + '</div></div>';
 }
