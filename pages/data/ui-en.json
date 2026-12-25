@@ -144,5 +144,15 @@
   "ゲーム・エンタメ": "Gaming / entertainment",
   "買い物・生活": "Shopping / lifestyle",
   "ビジネス・キャリア": "Business / careers",
-  "その他・未分類": "Other / unclassified"
+  "その他・未分類": "Other / unclassified",
+  "Gemini要約失敗・通信または応答形式エラー": "Gemini summary failed: communication or response-format error",
+  "抜粋不足": "Insufficient source excerpt",
+  "APIキー未設定": "API key not configured",
+  "形式不一致": "Response format mismatch",
+  "Gemini要約失敗・HTTP 429": "Gemini summary failed: HTTP 429",
+  "ニュースの状況": "News status",
+  "Signal Shelf ホーム": "Signal Shelf home",
+  "明示的に採用した記事だけを、このブラウザに保存します。外部へ送信しません。既読とは別です。": "Only explicitly saved articles are stored in this browser. They are not transmitted and are separate from read history.",
+  "日次レポートに掲載された記事の集計です。全体の流行・読者評価・事実検証を示すものではありません。": "This aggregates articles in the daily reports; it does not establish general trends, reader ratings or verified facts.",
+  "集計を読み込めませんでした。日次レポートへ戻って再試行してください。": "Unable to load the review. Return to the daily report and try again."
 }

@@ -42,7 +42,7 @@ async function refresh() {
     const result=aggregateReports(dates,reports);
     target.replaceChildren(el("h2",dates[0]+" ～ "+dates.at(-1)),el("p",result.observedDays+"/"+result.expectedDays+" 日取得・重複除外 "+result.entries.length+" 記事"));
     if(result.missingDates.length)target.append(el("p","未取得日（推測補完なし）："+result.missingDates.join("、")));
-    target.append(el("p","日次レポートに掲載された記事の集計です。全体の流行・読者評価・事実検証を示すものではありません。"));
+    target.append(el("p",t("日次レポートに掲載された記事の集計です。全体の流行・読者評価・事実検証を示すものではありません。")));
     for(const [heading,rows] of [[t("カテゴリ別"),result.categories],[t("掲載元別（見直しの参考）"),result.sources]]){
       const ul=el("ul"); for(const row of rows)ul.append(el("li",t(row.name)+"："+row.count+t("件")));
       target.append(el("h3",heading),ul);
@@ -57,7 +57,7 @@ async function refresh() {
       card.append(button);target.append(card);
     }
     refreshButtons();
-  }catch{if(token===generation)target.replaceChildren(el("p","集計を読み込めませんでした。日次レポートへ戻って再試行してください。"));}
+  }catch{if(token===generation)target.replaceChildren(el("p",t("集計を読み込めませんでした。日次レポートへ戻って再試行してください。")));}
 }
 document.querySelector("#export").addEventListener("click",()=>{
   const url=URL.createObjectURL(new Blob([JSON.stringify([...adoptions.values()],null,2)+"\n"],{type:"application/json"}));

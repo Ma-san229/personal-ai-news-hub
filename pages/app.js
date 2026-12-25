@@ -50,7 +50,7 @@ function render() {
     card.classList.toggle("is-read", read);
     fragment.querySelector(".category-badge").textContent = t(genreLabel(article.genreId));
     fragment.querySelector("h2").textContent = article.title;
-    if(locale.lang!=="ja"){const notice=document.createElement("small");notice.className="muted";notice.textContent=t("未翻訳・原文表示");fragment.querySelector(".article-tags").append(notice);}
+    if(locale.lang!=="ja"){const notice=document.createElement("small");notice.className="muted";notice.textContent=t("未翻訳・原文表示");fragment.querySelector("h2").after(notice);}
     const chips = fragment.querySelector(".article-tags");
     if (!article.articleTags.length) chips.textContent = t("タグなし");
     for (const tag of article.articleTags) {
