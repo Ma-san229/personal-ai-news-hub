@@ -13,15 +13,16 @@ const dates = files
   .reverse()
   .slice(0, 60);
 
-await writeFile(
-  new URL("pages/data/daily-index.json", root),
-  `${JSON.stringify({ updatedAt: new Date().toISOString(), latest: dates[0] ?? null, dates }, null, 2)}\n`,
-);
-const reports = await Promise.all(dates.slice(0,30).map(async date => {
+const reports = await Promise.all(dates.map(async date => {
   try {
     const report=JSON.parse(await readFile(new URL("pages/daily/"+date+".json",root),"utf8"));
     return report.date===date ? report : null;
   } catch { return null; }
 }));
-await writeFile(new URL("pages/rss.xml",root),renderDailyRss(reports));
+const counts = Object.fromEntries(reports.filter(report=>report && Array.isArray(report.sections)).map(report=>[report.date,report.sections.reduce((n,s)=>n+(Array.isArray(s.items)?s.items.length:0),0)]));
+await writeFile(
+  new URL("pages/data/daily-index.json", root),
+  `${JSON.stringify({ updatedAt: new Date().toISOString(), latest: dates[0] ?? null, dates, counts }, null, 2)}\n`,
+);
+await writeFile(new URL("pages/rss.xml",root),renderDailyRss(reports.slice(0,30)));
 console.log(JSON.stringify({ latest: dates[0] ?? null, count: dates.length }));

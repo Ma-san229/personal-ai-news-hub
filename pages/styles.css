@@ -71,3 +71,40 @@ button { cursor:pointer; }
 .controls { flex-wrap:wrap; }
 .controls select { max-width:100%; }
 @media (max-width: 640px) { .controls { align-items:stretch; } .controls .genre-filter { width:100%; } .controls .genre-filter select { flex:1; min-width:0; } }
+
+/* Reading layout: desktop side rail, compact mobile disclosure. */
+.daily-digest{max-width:1160px}
+.digest-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,275px);gap:28px;align-items:start;margin-top:22px}
+.digest-reading{min-width:0;grid-column:1;grid-row:1}
+.digest-sidebar{min-width:0;grid-column:2;grid-row:1;position:sticky;top:12px;max-height:calc(100dvh - 24px);overflow-y:auto;scrollbar-width:thin}
+.calendar-panel{border:1px solid var(--line);border-radius:10px;background:white}
+.calendar-panel>summary{cursor:pointer;padding:12px 14px;font-size:16px;font-weight:700}
+.calendar-panel>summary small{display:block;color:var(--muted);font-size:12px;font-weight:normal}
+.calendar-inner{padding:0 12px 12px;font-size:13px;line-height:1.55}
+.calendar-inner a{color:var(--pine)}
+.calendar-inner a:focus-visible,.calendar-panel summary:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+.report-neighbors,.calendar-month-nav{display:flex;justify-content:space-between;align-items:center;gap:4px;margin:10px 0;font-size:12px}
+.report-neighbors a,.report-neighbors span{max-width:49%;font-weight:600}
+.report-neighbors small{display:block;font-size:10px;white-space:nowrap}
+.calendar-month-nav span,.report-neighbors span{color:#89928c}
+.date-calendar{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:2px;text-align:center;font-variant-numeric:tabular-nums}
+.date-calendar th{font-size:11px;color:var(--muted);padding:2px}
+.date-calendar td{padding:0}
+.date-calendar td a,.date-calendar td span{display:flex;align-items:center;justify-content:center;min-height:30px;border-radius:4px;font-size:12px}
+.date-calendar td a{background:var(--mint);font-weight:700;text-decoration:none}
+.date-calendar td a[aria-current="date"]{background:var(--pine);color:white;outline:2px solid var(--pine);outline-offset:1px}
+.date-calendar td span{color:#929c95}
+.calendar-note{font-size:11px;color:var(--muted);margin:7px 0 12px}
+.calendar-inner h3{font-size:13px;margin:17px 0 7px}
+.calendar-inner ul{padding:0;list-style:none;margin:4px 0 8px}
+.calendar-inner li a{display:block;padding:5px 6px;border-radius:4px;text-decoration:underline;text-underline-offset:2px}
+.calendar-inner li a[aria-current]{background:var(--mint);font-weight:700}
+.calendar-inner li small{float:right;color:var(--muted)}
+.calendar-month-list summary,.calendar-year summary{cursor:pointer;font-weight:600;padding:5px 0}
+.digest-reading .editorial-picks{margin-top:0}
+.digest-reading .editorial-grid{grid-template-columns:1fr}
+.digest-reading .digest-card{padding:clamp(16px,3vw,26px);margin:16px 0 22px}
+.digest-reading .digest-group h2{font-size:20px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.digest-reading .digest-card p{line-height:1.85}
+.article-tag:hover,.article-tag:focus-visible,.article-tag[aria-pressed="true"]{color:var(--pine);background:var(--mint)}
+@media(max-width:900px){.digest-layout{display:flex;flex-direction:column;gap:22px}.digest-sidebar{position:static;max-height:none;overflow:visible;width:100%}.digest-reading{width:100%}.calendar-inner{max-width:420px;margin:auto}.date-calendar td a,.date-calendar td span{min-height:36px}.calendar-inner li small{float:none}}

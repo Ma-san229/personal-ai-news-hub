@@ -115,8 +115,11 @@ async function loadDigest() {
     const report = await fetch("./daily/" + date + ".json", { cache: "no-store" }).then((r) => { if (!r.ok) throw Error("report"); return r.json(); });
     if (report.date !== date) throw Error("mismatched report");
     const rawNews = await fetch("./data/news.json", {cache:"no-store"}).then((r) => r.ok ? r.json() : null).catch(() => null);
-    target.innerHTML = renderDigest(report, { articles: rawNews?.articles || [], dates });
+    target.innerHTML = renderDigest(report, { articles: rawNews?.articles || [], dates, month:new URLSearchParams(location.search).get("month")||"", counts:index.counts||{} });
     bindAdoptions(target);
+    const calendar=target.querySelector("#dateCalendar");
+    if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
+    if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
     target.querySelector("#digestDate")?.addEventListener("change", (event) => {
       if (validDate(event.target.value) && dates.includes(event.target.value)) location.href = "?date=" + event.target.value + "#dailyDigest";
     });

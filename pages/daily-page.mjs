@@ -9,9 +9,12 @@ async function refreshDigest() {
   try {
     const report = await fetch("./" + current + ".json").then(r => r.ok ? r.json() : Promise.reject());
     if (report.date !== current) return;
-    const news = await fetch("../data/news.json").then(r=>r.ok?r.json():null).catch(()=>null);
-    digest.innerHTML = renderDigest(report, {root:"../",articles:news?.articles||[]});
+    const [news,index] = await Promise.all([fetch("../data/news.json").then(r=>r.ok?r.json():null).catch(()=>null),fetch("../data/daily-index.json").then(r=>r.ok?r.json():null).catch(()=>null)]);
+    digest.innerHTML = renderDigest(report, {root:"../",articles:news?.articles||[],dates:index?.dates||[],counts:index?.counts||{},month:new URLSearchParams(location.search).get("month")||""});
     bindAdoptions(digest);
+    const calendar=digest.querySelector("#dateCalendar");
+    if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
+    if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
   } catch { /* existing static content remains readable */ }
 }
 await refreshDigest();
