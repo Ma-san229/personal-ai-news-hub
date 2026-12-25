@@ -75,8 +75,8 @@ export function renderDateCalendar(current, dates, {root="./",month="",counts={}
     '<div class="calendar-month-nav">'+monthLink(c.older,"← 前月")+'<strong>'+label(c.month)+'</strong>'+monthLink(c.newer,"翌月 →")+'</div>'+
     calendar+'<p class="calendar-note">'+c.monthDays.length+'日分のレポート · 色付きの日が公開済み</p>'+
     '<details class="calendar-month-list"><summary>この月の発行日（'+c.monthDays.length+'日）</summary><ul class="calendar-date-list">'+c.monthDays.map(date=>'<li>'+dateLink(date)+'</li>').join("")+'</ul></details>'+
-    '<h3>最近の発行日</h3><ul class="calendar-recent">'+c.all.slice(0,5).map(date=>'<li>'+dateLink(date)+'</li>').join("")+'</ul>'+
-    '<h3>年月アーカイブ</h3>'+years.map(y=>'<details class="calendar-year"'+(y===c.month.slice(0,4)?' open':'')+'><summary>'+y+'年</summary><ul>'+c.months.filter(m=>m.startsWith(y+"-")).map(m=>'<li><a href="'+monthPath(m)+'"'+(m===c.month?' aria-current="true"':'')+'>'+Number(m.slice(5,7))+'月（'+c.all.filter(d=>d.startsWith(m+"-")).length+'日）</a></li>').join("")+'</ul></details>').join("")+
+    '<h2>最近の発行日</h2><ul class="calendar-recent">'+c.all.slice(0,5).map(date=>'<li>'+dateLink(date)+'</li>').join("")+'</ul>'+
+    '<h2>年月アーカイブ</h2>'+years.map(y=>'<details class="calendar-year"'+(y===c.month.slice(0,4)?' open':'')+'><summary>'+y+'年</summary><ul>'+c.months.filter(m=>m.startsWith(y+"-")).map(m=>'<li><a href="'+monthPath(m)+'"'+(m===c.month?' aria-current="true"':'')+'>'+Number(m.slice(5,7))+'月（'+c.all.filter(d=>d.startsWith(m+"-")).length+'日）</a></li>').join("")+'</ul></details>').join("")+
     '<p><a href="'+root+'daily/">過去の要約一覧</a></p></div></details></aside>';
 }
 

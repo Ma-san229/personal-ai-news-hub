@@ -95,7 +95,7 @@ button { cursor:pointer; }
 .date-calendar td a[aria-current="date"]{background:var(--pine);color:white;outline:2px solid var(--pine);outline-offset:1px}
 .date-calendar td span{color:#929c95}
 .calendar-note{font-size:11px;color:var(--muted);margin:7px 0 12px}
-.calendar-inner h3{font-size:13px;margin:17px 0 7px}
+.calendar-inner h2{font-size:13px;margin:17px 0 7px}
 .calendar-inner ul{padding:0;list-style:none;margin:4px 0 8px}
 .calendar-inner li a{display:block;padding:5px 6px;border-radius:4px;text-decoration:underline;text-underline-offset:2px}
 .calendar-inner li a[aria-current]{background:var(--mint);font-weight:700}
