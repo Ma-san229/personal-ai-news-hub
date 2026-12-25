@@ -1,6 +1,19 @@
 import { bindAdoptions } from "./adoption-ui.mjs";
 bindAdoptions(document);
-import { validDate } from "./daily-view.mjs";
+import { validDate, renderDigest } from "./daily-view.mjs";
+const digest = document.querySelector("#dailyDigest");
+// Older HTML exports keep their original markup as a fallback if JSON is missing.
+async function refreshDigest() {
+  const current = digest?.querySelector("#digestDate")?.value;
+  if (!validDate(current)) return;
+  try {
+    const report = await fetch("./" + current + ".json").then(r => r.ok ? r.json() : Promise.reject());
+    if (report.date !== current) return;
+    digest.innerHTML = renderDigest(report, {root:"../"});
+    bindAdoptions(digest);
+  } catch { /* existing static content remains readable */ }
+}
+await refreshDigest();
 const select = document.querySelector("#digestDate");
 if (select) {
   fetch("../data/daily-index.json")
