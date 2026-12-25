@@ -1,3 +1,4 @@
+import { validateSidecar, validateSidecarShape, sourceDigest } from "./lib/daily-translations.mjs";
 import { renderDailyRss } from "./lib/daily-rss.mjs";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 
@@ -22,9 +23,24 @@ for(let offset=0;offset<candidates.length;offset+=20){
 }
 const dates=reports.map(report=>report.date);
 const counts = Object.fromEntries(reports.filter(report=>report && Array.isArray(report.sections)).map(report=>[report.date,report.sections.reduce((n,s)=>n+(Array.isArray(s.items)?s.items.length:0),0)]));
+const translations = {};
+for(const report of reports) {
+  const name=report.date+".i18n.json";
+  if (!files.includes(name)) continue;
+  try {
+    const sidecar=JSON.parse(await readFile(new URL("pages/daily/"+name,root),"utf8"));
+    if(!validateSidecarShape(sidecar)||sidecar.sourceDigest!==sourceDigest(report)){
+      console.warn(name+": invalid or stale translation sidecar, skipped");
+      continue;
+    }
+    const locales=validateSidecar(report,sidecar);
+    if (locales.length) translations[report.date]=locales;
+    else console.warn(name+": source provenance mismatch, skipped");
+  } catch { /* an unavailable sidecar must not hide original reports */ }
+}
 await writeFile(
   new URL("pages/data/daily-index.json", root),
-  `${JSON.stringify({ updatedAt: new Date().toISOString(), latest: dates[0] ?? null, dates, counts }, null, 2)}\n`,
+  `${JSON.stringify({ updatedAt: new Date().toISOString(), latest: dates[0] ?? null, dates, counts, translations }, null, 2)}\n`,
 );
 await writeFile(new URL("pages/rss.xml",root),renderDailyRss(reports.slice(0,30)));
 console.log(JSON.stringify({ latest: dates[0] ?? null, count: dates.length }));

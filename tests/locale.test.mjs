@@ -64,3 +64,27 @@ test("real controller requests only indexed selected-language sidecar; Japanese 
   assert.match(target.innerHTML,loc.lang==="en"?/MCP development/:/MCPの開発/);
  }
 });
+
+test("published EN and Chinese sidecars render real reports with original URL and honest AI status",async()=>{
+ const index=JSON.parse(await readFile("pages/data/daily-index.json","utf8"));
+ for(const date of ["2026-12-25","2026-12-24"]){
+  const original=JSON.parse(await readFile("pages/daily/"+date+".json","utf8"));
+  const sidecar=JSON.parse(await readFile("pages/daily/"+date+".i18n.json","utf8"));
+  for(const loc of [locale,zh]){
+   assert.ok(index.translations[date].includes(loc.lang));
+   const rows=sidecar.translations[loc.lang].items;
+   const html=renderDigest(original,{locale:loc,translations:rows,dates:index.dates});
+   const escaped=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+   for(const [i,section] of original.sections.entries())for(const [j,item] of section.items.entries()){
+    const anchor="topic-"+i+"-"+j,row=rows[anchor];
+    assert.equal(translatedFields(item,row,loc).headline,row.headline);
+    assert.ok(html.includes(escaped(row.headline)),anchor);
+    assert.ok(html.includes('id="'+anchor+'"'));
+    assert.ok(html.includes(escaped(item.facts[0].source_url)));
+    if(!item.summary)assert.equal(translatedFields(item,row,loc).summary,item.summary);
+   }
+   assert.match(html,loc.lang==="en"?/Translated source excerpt \(not an AI summary\)/:/翻译来源摘录（非AI摘要）/);
+   assert.match(html,loc.lang==="en"?/AI summary unavailable/:/AI摘要未生成/);
+  }
+ }
+});
