@@ -1,17 +1,18 @@
+import { fetchJson } from "./news-data.mjs";
 import { bindAdoptions } from "./adoption-ui.mjs";
 bindAdoptions(document);
-import { validDate, renderDigest } from "./daily-view.mjs";
+import { validDate, renderDigest, enrichDigest, needsDigestEnrichment } from "./daily-view.mjs";
 const digest = document.querySelector("#dailyDigest");
 // Older HTML exports keep their original markup as a fallback if JSON is missing.
 async function refreshDigest() {
   const current = digest?.querySelector("#digestDate")?.value;
   if (!validDate(current)) return;
   try {
-    const report = await fetch("./" + current + ".json").then(r => r.ok ? r.json() : Promise.reject());
+    const [report,index] = await Promise.all([fetchJson("./" + current + ".json"),fetchJson("../data/daily-index.json").catch(()=>null)]);
     if (report.date !== current) return;
-    const [news,index] = await Promise.all([fetch("../data/news.json").then(r=>r.ok?r.json():null).catch(()=>null),fetch("../data/daily-index.json").then(r=>r.ok?r.json():null).catch(()=>null)]);
-    digest.innerHTML = renderDigest(report, {root:"../",articles:news?.articles||[],dates:index?.dates||[],counts:index?.counts||{},month:new URLSearchParams(location.search).get("month")||""});
+    digest.innerHTML = renderDigest(report, {root:"../",dates:index?.dates||[],counts:index?.counts||{},month:new URLSearchParams(location.search).get("month")||""});
     bindAdoptions(digest);
+    if(needsDigestEnrichment(report)) fetchJson("../data/news.json", {priority:"low"}).then(news=>enrichDigest(digest,report,news.articles||[],"../")).catch(()=>{});
     const calendar=digest.querySelector("#dateCalendar");
     if(calendar && matchMedia("(max-width:900px)").matches && location.hash!=="#dateCalendar") calendar.open=false;
     if(location.hash==="#dateCalendar") calendar?.scrollIntoView({block:"start"});
@@ -20,8 +21,7 @@ async function refreshDigest() {
 await refreshDigest();
 const select = document.querySelector("#digestDate");
 if (select) {
-  fetch("../data/daily-index.json")
-    .then((r) => r.ok ? r.json() : Promise.reject())
+  fetchJson("../data/daily-index.json")
     .then((index) => {
       const current = select.value;
       const dates = [...new Set([current, ...(index.dates || []).filter(validDate)])].sort().reverse();
@@ -33,8 +33,7 @@ if (select) {
 }
 const archive = document.querySelector("#dailyArchive");
 if (archive) {
-  fetch("../data/daily-index.json", {cache:"no-store"})
-    .then((r) => r.ok ? r.json() : Promise.reject())
+  fetchJson("../data/daily-index.json")
     .then((index) => {
       const dates = [...new Set((index.dates || []).filter(validDate))].sort().reverse();
       const months = new Map();

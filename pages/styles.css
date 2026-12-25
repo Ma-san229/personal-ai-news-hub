@@ -108,3 +108,8 @@ button { cursor:pointer; }
 .digest-reading .digest-card p{line-height:1.85}
 .article-tag:hover,.article-tag:focus-visible,.article-tag[aria-pressed="true"]{color:var(--pine);background:var(--mint)}
 @media(max-width:900px){.digest-layout{display:flex;flex-direction:column;gap:22px}.digest-sidebar{position:static;max-height:none;overflow:visible;width:100%}.digest-reading{width:100%}.calendar-inner{max-width:420px;margin:auto}.date-calendar td a,.date-calendar td span{min-height:36px}.calendar-inner li small{float:none}}
+
+#dailyDigest[hidden],#allNewsPanel[hidden],#moreArticles[hidden]{display:none!important}
+.news-mode-nav{display:flex;gap:.5rem;margin:1rem 0;flex-wrap:wrap}
+.news-mode-nav button[aria-pressed=true]{font-weight:700;border-color:currentColor;text-decoration:underline;text-underline-offset:.25em}
+#moreArticles{display:block;margin:1rem auto}

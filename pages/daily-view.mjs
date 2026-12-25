@@ -1,5 +1,5 @@
 import { renderStructuredSummary } from "./structured-summary-view.mjs";
-import { selectPickups, classifyGenre, GENRES } from "./editorial-picks.mjs";
+import { selectPickups, classifyGenre, GENRES, cleanListingExcerpt } from "./editorial-picks.mjs";
 
 import { articleTags } from "./article-tags.mjs";
 
@@ -21,15 +21,9 @@ export const validDate = (value) => typeof value === "string" &&
   new Date(value + "T00:00:00Z").toISOString().slice(0, 10) === value;
 
 export function cleanExcerpt(value) {
-  return String(value || "")
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
-    .replace(/<[^>]*>/g, " ")
+  return cleanListingExcerpt(value, 1200)
     .replace(/https?:\/\/[^\s<>"']+/gi, " ")
     .replace(/(?:Article URL|Comments URL|Comments|Points):\s*\d*/gi, " ")
-    .replace(/&(?:amp|lt|gt|quot|apos|#39|nbsp);/g, (m) => ({
-      "&amp;":"&", "&lt;":"<", "&gt;":">", "&quot;":'"', "&apos;":"'", "&#39;":"'", "&nbsp;":" "
-    })[m])
     .replace(/\s+/g, " ").trim().slice(0, 1200);
 }
 
@@ -90,9 +84,8 @@ export function renderDigest(report, { articles = [], dates = [], root = "./", m
   const excerpts = new Map(articles.map((a) => [a.url, a.description]));
   const sourceArticles = new Map(articles.map(a=>[a.url,a]));
   function renderTags(it) {
-    const tags = articleTags(it,sourceArticles.get(it.facts?.[0]?.source_url));
-    return '<div class="article-tags" aria-label="記事のタグ">' +
-      (tags.length?tags.map(tag=>'<a class="article-tag" href="'+root+'?tag='+encodeURIComponent(tag)+'#allNews">#'+escapeHtml(tag)+'</a>').join(""):'<small class="muted">タグなし</small>')+'</div>';
+    const tags = articleTags(it,sourceArticles.get(it.facts?.[0]?.source_url) || it.sourceMetadata);
+    return '<div class="article-tags" data-digest-tags="'+it.anchor+'" aria-label="記事のタグ">' + tagLinks(tags,root) + '</div>';
   }
   const groups = report.sections.map((s, i) => ({
     label: String(s.label || s.id || "ニュース"),
@@ -158,7 +151,7 @@ export function renderDigest(report, { articles = [], dates = [], root = "./", m
     const summaryHtml = structured || (summary
       ? '<p class="digest-summary">' + escapeHtml(summary) + '</p>'
       : '<p class="digest-unavailable">AI要約未生成（' + escapeHtml(it.summaryStatus || "未実行または未確認") + '）</p>' +
-        (excerpt ? '<p class="digest-excerpt"><small>配信元の抜粋（AI要約ではありません）</small><br>' + escapeHtml(excerpt) + '</p>' : '<p class="muted">本文・抜粋の情報が不足しています。原文をご確認ください。</p>'));
+        (excerpt ? '<p class="digest-excerpt"><small>配信元の抜粋（AI要約ではありません）</small><br>' + escapeHtml(excerpt) + '</p>' : '<p class="muted digest-missing-excerpt">本文・抜粋の情報が不足しています。原文をご確認ください。</p>'));
     return '<article class="digest-card" id="' + it.anchor + '"><div class="digest-meta">' + rank + '<span>' + escapeHtml(category) + '</span>' +
       ((it.rankReasons || []).length ? '<span>' + escapeHtml(it.rankReasons.join(" · ")) + '</span>' : '') + '</div>' +
       '<h3>' + escapeHtml(it.headline || "無題") + '</h3>' + renderTags(it) + summaryHtml +
@@ -174,4 +167,34 @@ export function renderDigest(report, { articles = [], dates = [], root = "./", m
     : 'AI要約が未生成の記事は、出典と利用可能な抜粋を表示しています。';
   return '<div class="digest-head"><p class="eyebrow">DAILY TECH NEWS / ' + escapeHtml(report.date) + '</p><h1>'+Number(report.date.slice(0,4))+'年'+Number(report.date.slice(5,7))+'月'+Number(report.date.slice(8,10))+'日の技術ニュース</h1><div class="digest-meta">' + tags +
     '<span>' + items.length + '記事 / AI要約 ' + summarized + '件</span></div><p class="muted">' + note + '</p></div>' + archive + '<div class="digest-layout">' + renderDateCalendar(report.date,dates,{root,month,counts,currentCount:items.length}) + '<div class="digest-reading">' + pickSection + genreNav + list + content + '</div></div>';
+}
+
+function tagLinks(tags,root) {
+  return tags.length?tags.map(tag=>'<a class="article-tag" href="'+root+'?tag='+encodeURIComponent(tag)+'#allNews">#'+escapeHtml(tag)+'</a>').join(""):'<small class="muted">タグなし</small>';
+}
+
+// Supplement source metadata without replacing the digest or resetting
+// calendar/details state, adoption state, or scroll/focus.
+export function enrichDigest(target, report, articles, root="./") {
+  const source = new Map(articles.map(a=>[a.url,a]));
+  report.sections.forEach((section,i)=>(section.items||[]).forEach((it,j)=>{
+    const anchor="topic-"+i+"-"+j;
+    const article=source.get(it.facts?.[0]?.source_url);
+    if (!article) return;
+    const html=tagLinks(articleTags(it,article),root);
+    for(const element of target.querySelectorAll('[data-digest-tags="'+anchor+'"]')) {
+      if(element.innerHTML!==html && !element.contains(element.ownerDocument.activeElement)) element.innerHTML=html;
+    }
+    const excerpt=shortExcerpt(it.sourceExcerpt || article.description);
+    const missing=target.querySelector("#"+anchor+" .digest-missing-excerpt");
+    if(missing && excerpt) {
+      missing.className="digest-excerpt";
+      missing.innerHTML='<small>配信元の抜粋（AI要約ではありません）</small><br>'+escapeHtml(excerpt);
+    }
+  }));
+}
+
+// Old reports lack the source-side tags; supplement after the first daily render.
+export function needsDigestEnrichment(report) {
+  return report.sections.some(s=>s.items?.some(it=>it.facts?.[0]?.source_url && !it.sourceMetadata));
 }

@@ -22,7 +22,9 @@
     </header>
 
     <main>
+      <nav class="news-mode-nav" aria-label="ニュースの表示切り替え"><button type="button" class="clear-read" id="dailyTab" aria-pressed="true">今日のニュース</button><button type="button" class="clear-read" id="allTab" aria-pressed="false">すべてのニュース</button></nav>
       <section id="dailyDigest" class="daily-digest" aria-label="最新の日次ニュース" aria-busy="true"><p>今日のニュースを読み込み中…</p></section>
+      <div id="allNewsPanel" hidden>
       <section class="hero" id="allNews">
         <div>
           <p class="eyebrow">PERSONAL AI NEWS SYSTEM</p>
@@ -49,7 +51,9 @@
       <section class="articles-section">
         <div class="section-heading"><p id="resultLabel">記事を読み込み中</p><button class="clear-read" id="clearRead" type="button">既読をリセット</button></div>
         <div class="article-grid" id="articleGrid" aria-live="polite"></div>
+        <button type="button" class="clear-read" id="moreArticles" hidden>さらに40件表示する</button>
       </section>
+      </div>
     </main>
 
     <template id="articleTemplate">
