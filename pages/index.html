@@ -6,13 +6,9 @@
     <meta name="description" content="AI・ソフトウェア開発・技術ジャンル別ニュースを定期収集する個人用ニュースポータル" />
     <title>Signal Shelf — Personal AI News</title>
     <link rel="alternate" type="application/rss+xml" title="Signal Shelf 技術ニュース" href="./rss.xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="grain" aria-hidden="true"></div>
     <header class="topbar">
       <a class="brand" href="./" aria-label="Signal Shelf ホーム">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -23,7 +19,7 @@
 
     <main>
       <nav class="news-mode-nav" aria-label="ニュースの表示切り替え"><button type="button" class="clear-read" id="dailyTab" aria-pressed="true">今日のニュース</button><button type="button" class="clear-read" id="allTab" aria-pressed="false">すべてのニュース</button></nav>
-      <section id="dailyDigest" class="daily-digest" aria-label="最新の日次ニュース" aria-busy="true"><p>今日のニュースを読み込み中…</p></section>
+      <section id="dailyDigest" class="daily-digest" aria-label="最新の日次ニュース" aria-busy="true"><div class="digest-head"><h1>今日のニュース</h1><p role="status">今日のニュースを読み込み中…</p></div></section>
       <div id="allNewsPanel" hidden>
       <section class="hero" id="allNews">
         <div>
