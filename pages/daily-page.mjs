@@ -5,7 +5,7 @@ import { validDate } from "./daily-view.mjs";
 import { installDailyNavigation } from "./daily-navigation.mjs";
 const digest = document.querySelector("#dailyDigest");
 const current = digest?.querySelector("#digestDate")?.value;
-if(validDate(current)) installDailyNavigation({target:digest,root:"../",initialDate:current});
+if(validDate(current)) installDailyNavigation({target:digest,root:"../",initialDate:current,onReport:date=>{const status=document.querySelector(".topbar .status");if(status)status.textContent="DAILY / "+date;}});
 const archive = document.querySelector("#dailyArchive");
 if (archive) {
   fetchJson("../data/daily-index.json")
