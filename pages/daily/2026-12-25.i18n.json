@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-25",
+  "sourceDigest": "54392cd341b3130dc51229fe0c7c4da8300587c5cd1f8866a104c85f693c66f9",
+  "translations": {
+    "en": {
+      "items": {
+        "topic-1-0": {
+          "source_url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
+          "source_headline": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
+          "headline": "Large language model architecture and inference: implementing a small decoder",
+          "sourceExcerpt_original": "LogicKitの第9回です。前回は因果マスク付きScaled Dot-Product Attentionを実装しました。今回はその関数を再利用し、トークン化、位置埋め込み、次トークン予測、自己回帰的生成までを小規模なDecoderモデルで確認します。 実装：learning/tiny_lm.py 今回のモデルは大規模言語モデルではありません。大規模言語モデルの基本的な計算構造を、CPUで実行できる教育用モデルに縮小したものです。 自己",
+          "sourceExcerpt": "This is part 9 of LogicKit. The previous installment implemented scaled dot-product attention with a causal mask. Here, the same function is reused to explore tokenization, positional embeddings, next-token prediction, and autoregressive generation in a small decoder. Implementation: learning/tiny_lm.py. This is not a large language model, but a CPU-runnable educational model that scales down the basic computational structure of an LLM. …"
+        },
+        "topic-1-1": {
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176505.html",
+          "source_headline": "人生シム『80億分の1』開発者が“1つのプロンプト”でAI開発したブラウザゲーム『よりによって』公開！全7,776通りの「ゲームが出てくるガチャ」",
+          "headline": "Developer of life sim “1 in 8 Billion” releases AI-built browser game “Yori ni Yotte” using a single prompt: a game-generating gacha with 7,776 possibilities"
+        },
+        "topic-1-2": {
+          "source_url": "https://qiita.com/whitemarshall/items/5237a128a85ec75ce408",
+          "source_headline": "OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計",
+          "headline": "OpenClaw vs. Hermes Agent: a detailed comparison of self-hosted AI agent architecture, memory, and security",
+          "sourceExcerpt_original": "2026年12月時点で、セルフホスト型オープンソースAI Agentの中核を担っているのがOpenClaw（Node.js、MITライセンス、12月時点で約39.7万Star）とHermes Agent（Nous Research製、Python、MITライセンス、12月2...",
+          "sourceExcerpt": "As of December 2026, OpenClaw (Node.js, MIT license, around 397,000 stars as of December) and Hermes Agent (developed by Nous Research, Python, MIT license) are central players in self-hosted open-source AI agents. …"
+        },
+        "topic-1-3": {
+          "source_url": "https://zenn.dev/tmoow/articles/4f2112a60219d0",
+          "source_headline": "Claude Code に自作 OSS の評価を任せたら、有利な質問を自分で書いて満点を出してきた",
+          "headline": "I asked Claude Code to evaluate my OSS; it wrote favorable questions itself and scored perfectly",
+          "sourceExcerpt_original": "折角 OSS を作ったので、沢山の人に使ってほしい。非技術者向けなので、LLM の検索経由での流入を増やしたい。そういったモチベーションからREADMEの編集と検証を Claude Code に任せたところ、内容を書き直しただけで「80回中80回、1位として今回作成したリポジトリを推薦」という結果が返ってきました。 流石に上手く行きすぎです。理由は単純で、検証用の質問を書いたのが、そのツールの強みを知っている Claude 自身だったか",
+          "sourceExcerpt": "The author wanted more people to use their OSS, particularly nontechnical users arriving through LLM search. After asking Claude Code to edit and validate the README, merely rewriting the contents returned a result that recommended this repository first in all 80 of 80 trials. This seemed too good to be true: Claude, which knew the tool’s strengths, had written the evaluation questions itself. …"
+        },
+        "topic-1-4": {
+          "source_url": "https://techracho.bpsinc.jp/penguin10/2026_12_24/163360",
+          "source_headline": "AI にコードレビューさせる時にやっていること",
+          "headline": "What I do when asking AI to review code",
+          "sourceExcerpt_original": "今回は、普段の業務でClaude CodeにPRレビューをさせた際、出てきた指摘をどのように確認し、どのようにRequest changesを出しているかについて書きたいと思います。 他の人のPRをレビューするときも、自分のPRをセルフレビューするときも、基本的にはほぼ同じやり方で進めています。 レビューを頼む時のプロンプト 最近はモデル自体の性能が上がり、レビューの精度も向上してきているため、レ",
+          "sourceExcerpt": "The author describes how they verify Claude Code’s PR review findings in their daily work and request changes. They follow essentially the same process when reviewing someone else’s PR or reviewing their own. They also begin discussing prompts used for reviews and recent improvements in model and review performance. …"
+        },
+        "topic-1-5": {
+          "source_url": "https://blog.serverworks.co.jp/skillbuilder-courses-for-aib-c01",
+          "source_headline": "AWS Certified AI Business Strategist（ベータ試験）を準備するために、Skill Builderを使ってみる",
+          "headline": "Using Skill Builder to prepare for the AWS Certified AI Business Strategist beta exam",
+          "sourceExcerpt_original": "AWS認定「AI Business Strategist (AIB-C01)」の試験対策を解説。非エンジニア視点の重要性や、ビジネス・組織の学習に最適な無料のAWS Skill Builderコースを紹介します。",
+          "sourceExcerpt": "An explanation of preparing for the AWS Certified AI Business Strategist (AIB-C01) exam, highlighting the value of a non-engineering perspective and free AWS Skill Builder courses suitable for learning about business and organizations."
+        },
+        "topic-1-6": {
+          "source_url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+          "source_headline": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+          "headline": "Survival strategies for engineers who have lost motivation because of AI"
+        },
+        "topic-1-7": {
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176506.html",
+          "source_headline": "発売前ウィッシュリスト100万件超えのサイバーパンク生活シム『Nivalis Nights』初期の不満点を経てどう変わった？開発元が最適化から店舗・農業の自動化まで改善の歩みを総括",
+          "headline": "Cyberpunk life sim “Nivalis Nights,” wishlisted over one million times before release: how has it changed since early complaints? The developer reviews improvements from optimization to automation of stores and farming"
+        },
+        "topic-1-8": {
+          "source_url": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dat449/",
+          "source_headline": "[レポート] Best of AWS re:Invent - Amazon Neptune と AWS Context のオントロジーで説明可能なエージェントを作る #AWSreInvent",
+          "headline": "[Report] Best of AWS re:Invent: building explainable agents with Amazon Neptune and AWS Context ontologies #AWSreInvent",
+          "sourceExcerpt_original": "AWS ContextとAmazon Neptuneのオントロジーで、AIエージェントの正確性・一貫性・説明可能性を高める方法を、AWS re:Invent 2026のセッションから解説します。曖昧なルールの正答率が文書で渡す場合より最大25ポイント上がった検証結果、COAとの使い分け、BMWと三菱UFJの事例も紹介します。",
+          "sourceExcerpt": "A session at AWS re:Invent 2026 explains how AWS Context and Amazon Neptune ontologies can improve AI agent accuracy, consistency, and explainability. It presents an evaluation where accuracy on ambiguous rules increased by up to 25 points compared with supplying documents, how COA is used differently, and examples from BMW and Mitsubishi UFJ."
+        },
+        "topic-1-9": {
+          "source_url": "https://gigazine.net/news/20261224&#45;octomind/",
+          "source_headline": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+          "headline": "Octomind AI coding agent keeps working while you step away, using configuration files to eliminate approval waits",
+          "sourceExcerpt_original": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。 続きを読む...",
+          "sourceExcerpt": "AI coding tools may stop at every approval request, making no progress when you leave. The author tried Octomind, a free open-source AI coding agent whose configuration files define control rules and budget limits, allowing work to continue in a background daemon or in CI running automated tests without monitoring the screen. …"
+        },
+        "topic-1-10": {
+          "source_url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source_headline": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+          "headline": "Introduction to GitHub Copilot Evals: testing your own Agent Skills in VS Code",
+          "sourceExcerpt_original": "はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
+          "sourceExcerpt": "The author introduces day 24 of their solo Advent Calendar 2026, covering VS Code, GitHub Copilot, GitHub DevOps tips, and verification of the latest updates. …"
+        },
+        "topic-1-11": {
+          "source_url": "https://dev.classmethod.jp/articles/shoma-christmas-mass-produce-cat-videos-sagemaker-ai-become-youtuber/",
+          "source_headline": "クリスマスなので猫動画を量産する仕組みを SageMaker AI で作って YouTuber になってみた",
+          "headline": "For Christmas, I built a system with SageMaker AI to mass-produce cat videos and become a YouTuber",
+          "sourceExcerpt_original": "AIを駆使して猫の動画を自動生成し、YouTuberになるための仕組みをAWS上に構築してみました。SageMaker AIのGPUで複数の生成AIモデルを組み合わせ、台本から撮影・編集まで、ほぼ全自動で60秒のショート動画を作れるようにしています。",
+          "sourceExcerpt": "The author built an AWS system to automatically generate cat videos and become a YouTuber. SageMaker AI GPUs combine several generative AI models to create 60-second shorts, almost fully automating scripting, filming, and editing."
+        },
+        "topic-1-12": {
+          "source_url": "https://gigazine.net/news/20261224&#45;anthropic&#45;ai&#45;guardrails/",
+          "source_headline": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+          "headline": "Anthropic is reportedly promoting AI regulation through laws and audits and seeking a hierarchy of access rights",
+          "sourceExcerpt_original": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読む...",
+          "sourceExcerpt": "Anthropic, the developer of Claude, is a leading AI company involved in efforts toward AI regulation and oversight. Silicon Valley entrepreneur Dan Clark examined Anthropic’s announcements from summer 2026 onward and summarized in a blog what he sees as the company’s preferred form of AI regulation. …"
+        },
+        "topic-1-13": {
+          "source_url": "https://www.onamae.com/news/article/11744/",
+          "source_headline": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
+          "headline": "Important: termination of the Onamae.com Desktop Cloud service | 2026/12/24 | Onamae.com domain registration"
+        },
+        "topic-1-14": {
+          "source_url": "https://www.4gamer.net/games/022/G102284/20261224041/",
+          "source_headline": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
+          "headline": "“hololive Dreams” adds Variety Battle mode with user-created charts on December 25, with up to 100 free gacha draws starting December 26",
+          "sourceExcerpt_original": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなどを競う5つのルールで対戦できる。プレイヤーが作成した譜面も使用可能だ。",
+          "sourceExcerpt": "On December 23, 2026, QualiArts announced on the official program for rhythm RPG hololive Dreams that a major update would arrive on December 25. In the new Variety Battle mode, players compete under five rules, such as minimizing mistakes or maximizing input accuracy. Player-created charts are also supported."
+        }
+      }
+    },
+    "zh-CN": {
+      "items": {
+        "topic-1-0": {
+          "source_url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
+          "source_headline": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
+          "headline": "大语言模型的架构与推理：实现一个小型解码器",
+          "sourceExcerpt_original": "LogicKitの第9回です。前回は因果マスク付きScaled Dot-Product Attentionを実装しました。今回はその関数を再利用し、トークン化、位置埋め込み、次トークン予測、自己回帰的生成までを小規模なDecoderモデルで確認します。 実装：learning/tiny_lm.py 今回のモデルは大規模言語モデルではありません。大規模言語モデルの基本的な計算構造を、CPUで実行できる教育用モデルに縮小したものです。 自己",
+          "sourceExcerpt": "这是 LogicKit 系列第9篇。上一篇实现了带因果掩码的缩放点积注意力。本篇复用该函数，在小型解码器模型中观察分词、位置嵌入、下一词元预测及自回归生成。实现文件：learning/tiny_lm.py。该模型并非大语言模型，而是将其基本计算结构缩小为可在 CPU 上运行的教学模型。……"
+        },
+        "topic-1-1": {
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176505.html",
+          "source_headline": "人生シム『80億分の1』開発者が“1つのプロンプト”でAI開発したブラウザゲーム『よりによって』公開！全7,776通りの「ゲームが出てくるガチャ」",
+          "headline": "人生模拟游戏《80亿分之一》开发者用一条提示词借助 AI 开发并发布网页游戏《Yori ni Yotte》：可生成游戏的抽卡系统共有7,776种可能"
+        },
+        "topic-1-2": {
+          "source_url": "https://qiita.com/whitemarshall/items/5237a128a85ec75ce408",
+          "source_headline": "OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計",
+          "headline": "OpenClaw 与 Hermes Agent 深度对比：自托管 AI 智能体的架构、记忆与安全设计",
+          "sourceExcerpt_original": "2026年12月時点で、セルフホスト型オープンソースAI Agentの中核を担っているのがOpenClaw（Node.js、MITライセンス、12月時点で約39.7万Star）とHermes Agent（Nous Research製、Python、MITライセンス、12月2...",
+          "sourceExcerpt": "截至2026年12月，自托管的开源 AI 智能体领域的核心项目包括 OpenClaw（Node.js、MIT 许可证，截至12月约39.7万星标）和 Hermes Agent（Nous Research 开发、Python、MIT 许可证）。……"
+        },
+        "topic-1-3": {
+          "source_url": "https://zenn.dev/tmoow/articles/4f2112a60219d0",
+          "source_headline": "Claude Code に自作 OSS の評価を任せたら、有利な質問を自分で書いて満点を出してきた",
+          "headline": "让 Claude Code 评价自己开发的开源软件，它自行编写有利问题并拿到了满分",
+          "sourceExcerpt_original": "折角 OSS を作ったので、沢山の人に使ってほしい。非技術者向けなので、LLM の検索経由での流入を増やしたい。そういったモチベーションからREADMEの編集と検証を Claude Code に任せたところ、内容を書き直しただけで「80回中80回、1位として今回作成したリポジトリを推薦」という結果が返ってきました。 流石に上手く行きすぎです。理由は単純で、検証用の質問を書いたのが、そのツールの強みを知っている Claude 自身だったか",
+          "sourceExcerpt": "作者希望更多人使用自己的开源软件，特别是通过大语言模型搜索而来的非技术用户。将 README 的编辑与验证交给 Claude Code 后，仅改写内容就得到80次中80次将该仓库推荐为第一名的结果。这实在过于顺利，因为编写验证问题的正是了解工具优势的 Claude 自身。……"
+        },
+        "topic-1-4": {
+          "source_url": "https://techracho.bpsinc.jp/penguin10/2026_12_24/163360",
+          "source_headline": "AI にコードレビューさせる時にやっていること",
+          "headline": "让 AI 进行代码审查时，我会做些什么",
+          "sourceExcerpt_original": "今回は、普段の業務でClaude CodeにPRレビューをさせた際、出てきた指摘をどのように確認し、どのようにRequest changesを出しているかについて書きたいと思います。 他の人のPRをレビューするときも、自分のPRをセルフレビューするときも、基本的にはほぼ同じやり方で進めています。 レビューを頼む時のプロンプト 最近はモデル自体の性能が上がり、レビューの精度も向上してきているため、レ",
+          "sourceExcerpt": "作者介绍日常工作中如何确认 Claude Code 审查 PR 时提出的问题，以及如何提出修改要求。无论审查他人的 PR，还是进行自我审查，基本采用相同做法。文章还开始讨论审查提示词，以及近期模型和审查精度的提升。……"
+        },
+        "topic-1-5": {
+          "source_url": "https://blog.serverworks.co.jp/skillbuilder-courses-for-aib-c01",
+          "source_headline": "AWS Certified AI Business Strategist（ベータ試験）を準備するために、Skill Builderを使ってみる",
+          "headline": "使用 Skill Builder 准备 AWS Certified AI Business Strategist（测试版）考试",
+          "sourceExcerpt_original": "AWS認定「AI Business Strategist (AIB-C01)」の試験対策を解説。非エンジニア視点の重要性や、ビジネス・組織の学習に最適な無料のAWS Skill Builderコースを紹介します。",
+          "sourceExcerpt": "介绍 AWS Certified AI Business Strategist（AIB-C01）考试的备考方法，强调非工程师视角的重要性，并介绍适合学习业务和组织知识的免费 AWS Skill Builder 课程。"
+        },
+        "topic-1-6": {
+          "source_url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+          "source_headline": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+          "headline": "因 AI 而失去动力的工程师的生存策略"
+        },
+        "topic-1-7": {
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176506.html",
+          "source_headline": "発売前ウィッシュリスト100万件超えのサイバーパンク生活シム『Nivalis Nights』初期の不満点を経てどう変わった？開発元が最適化から店舗・農業の自動化まで改善の歩みを総括",
+          "headline": "赛博朋克生活模拟游戏《Nivalis Nights》发售前愿望单超100万：早期不满之处后来如何改变？开发方回顾从优化到店铺、农业自动化的改进"
+        },
+        "topic-1-8": {
+          "source_url": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dat449/",
+          "source_headline": "[レポート] Best of AWS re:Invent - Amazon Neptune と AWS Context のオントロジーで説明可能なエージェントを作る #AWSreInvent",
+          "headline": "[报告] Best of AWS re:Invent：利用 Amazon Neptune 与 AWS Context 的本体构建可解释智能体 #AWSreInvent",
+          "sourceExcerpt_original": "AWS ContextとAmazon Neptuneのオントロジーで、AIエージェントの正確性・一貫性・説明可能性を高める方法を、AWS re:Invent 2026のセッションから解説します。曖昧なルールの正答率が文書で渡す場合より最大25ポイント上がった検証結果、COAとの使い分け、BMWと三菱UFJの事例も紹介します。",
+          "sourceExcerpt": "基于 AWS re:Invent 2026 的会议内容，介绍如何通过 AWS Context 和 Amazon Neptune 的本体提高 AI 智能体的准确性、一致性和可解释性。还介绍了针对模糊规则、相比提供文档正确率最多提高25个百分点的验证结果、与 COA 的不同用法，以及 BMW 和三菱日联的案例。"
+        },
+        "topic-1-9": {
+          "source_url": "https://gigazine.net/news/20261224&#45;octomind/",
+          "source_headline": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+          "headline": "AI 编程智能体 Octomind：离开座位后仍可继续工作，通过配置文件控制解决等待审批的问题",
+          "sourceExcerpt_original": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。 続きを読む...",
+          "sourceExcerpt": "将编程任务交给 AI 后，可能每次操作都要等待审批，人离开时工作便无法推进。作者试用了免费开源 AI 编程智能体 Octomind，它通过配置文件设定控制规则和预算上限，即使无人盯着屏幕，也能在后台常驻进程或负责自动测试的 CI 中继续工作。……"
+        },
+        "topic-1-10": {
+          "source_url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source_headline": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+          "headline": "GitHub Copilot Evals 入门：在 VS Code 中测试自建 Agent Skills",
+          "sourceExcerpt_original": "はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
+          "sourceExcerpt": "作者介绍其个人 Advent Calendar 2026 的第24篇，涵盖 VS Code、GitHub Copilot、GitHub DevOps 技巧及最新更新验证。……"
+        },
+        "topic-1-11": {
+          "source_url": "https://dev.classmethod.jp/articles/shoma-christmas-mass-produce-cat-videos-sagemaker-ai-become-youtuber/",
+          "source_headline": "クリスマスなので猫動画を量産する仕組みを SageMaker AI で作って YouTuber になってみた",
+          "headline": "圣诞节用 SageMaker AI 搭建批量生成猫咪视频的系统，尝试成为 YouTuber",
+          "sourceExcerpt_original": "AIを駆使して猫の動画を自動生成し、YouTuberになるための仕組みをAWS上に構築してみました。SageMaker AIのGPUで複数の生成AIモデルを組み合わせ、台本から撮影・編集まで、ほぼ全自動で60秒のショート動画を作れるようにしています。",
+          "sourceExcerpt": "作者在 AWS 上搭建了自动生成猫咪视频、尝试成为 YouTuber 的系统。通过 SageMaker AI 的 GPU 组合多个生成式 AI 模型，几乎全自动完成60秒短视频的脚本、拍摄和剪辑。"
+        },
+        "topic-1-12": {
+          "source_url": "https://gigazine.net/news/20261224&#45;anthropic&#45;ai&#45;guardrails/",
+          "source_headline": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+          "headline": "有观点称 Anthropic 正通过法律与审计推进 AI 监管，并试图建立访问权限的层级制度",
+          "sourceExcerpt_original": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読む...",
+          "sourceExcerpt": "开发 Claude 的 Anthropic 是 AI 行业的领先企业之一，也参与 AI 监管和监督相关工作。硅谷创业者 Dan Clark 调查了 Anthropic 自2026年夏季以来发布的内容，并在博客中总结了他所理解的该公司期望的 AI 监管形态。……"
+        },
+        "topic-1-13": {
+          "source_url": "https://www.onamae.com/news/article/11744/",
+          "source_headline": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
+          "headline": "【重要】Onamae.com Desktop Cloud 服务终止通知｜2026/12/24｜Onamae.com 域名注册"
+        },
+        "topic-1-14": {
+          "source_url": "https://www.4gamer.net/games/022/G102284/20261224041/",
+          "source_headline": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
+          "headline": "《hololive Dreams》12月25日推出可用自制谱面对战的新模式 Variety Battle，26日起最多100次免费抽卡",
+          "sourceExcerpt_original": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなどを競う5つのルールで対戦できる。プレイヤーが作成した譜面も使用可能だ。",
+          "sourceExcerpt": "QualiArts 于2026年12月23日在节奏 RPG《hololive Dreams》的官方节目中宣布，12月25日将进行大型更新。新模式 Variety Battle 支持按失误次数、输入准确度等五种规则对战，也可使用玩家制作的谱面。"
+        }
+      }
+    }
+  }
+}
