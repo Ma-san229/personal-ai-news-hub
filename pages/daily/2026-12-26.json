@@ -13,34 +13,6 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
-          "rankScore": 87,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "基盤",
-            "技術"
-          ],
-          "sourceExcerpt": "Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡単な依頼は安価なモデルへ自動で振り分けて生成AIのコストを抑えます。導入手順と、コストを最大71%削減したmonday.comの検証結果も紹介します。",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
-            "sourceRefs": [
-              "DevelopersIO"
-            ]
-          },
-          "facts": [
-            {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
           "headline": "AAuthをめぐるAIエージェントの認可設計の議論",
           "rankScore": 87,
           "importance": "S",
@@ -69,24 +41,26 @@
           "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "Claude APIのResumable Messages、使うか様子見か｜公式ドキュメントで整理",
-          "rankScore": 85,
-          "importance": "S",
+          "headline": "AI に「どこまで任せるか」の設計図: Google Antigravity と Harness² で考える自律化",
+          "rankScore": 76,
+          "importance": "A",
           "rankReasons": [
             "AI",
             "開発"
           ],
-          "sourceExcerpt": ":::message 🐹🦜 この記事に登場する2匹 🐹 もっちー （ハムスター）… AI はまだ勉強中。「それどういうこと？」と素朴に質問する生徒役 🦜 きなこ （セキセイインコ）… AI で調べものをこなす解説役。やさしく深掘りして教える先生役 この記事は2匹の掛け...",
+          "sourceExcerpt": "本記事内のサムネイル、図版、ホリデーカードは Gemini Nano Banana 3 で生成しています。 本記事は Google の社員が個人の見解と実践に基づいて執筆したものであり、Google および Google Cloud の公式見解を代表するものではありません。記事内の機能・モデル・仕様は 2026 年 12 月時点の公開ドキュメントおよび外部公開版 (Antigravity 2.0 / CLI agy v1.6.2〜v1.",
           "sourceMetadata": {
-            "sourceName": "Qiita（タグ: LLM）",
+            "sourceName": "Google Cloud Japan",
             "sourceRefs": [
-              "Qiita（タグ: LLM）"
+              "Google Cloud Japan",
+              "企業テックブログRSS（yamadashy）",
+              "Google Cloud Japanのフィード"
             ]
           },
           "facts": [
             {
-              "text": "Qiita（タグ: LLM） で確認",
-              "source_url": "https://qiita.com/kinamocchi_tech/items/b953366e849b43350397",
+              "text": "Google Cloud Japan で確認",
+              "source_url": "https://zenn.dev/google_cloud_jp/articles/25c989d16aa7e9",
               "source_date": "2026-12-25"
             }
           ],
@@ -95,113 +69,14 @@
           "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "LLMを声帯に位置づけた完全ローカル人工生命「Meu」が公開",
-          "rankScore": 84,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶を出すな」と指示しても、与えられた記憶を",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/o0l/articles/741c50440ac198",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "summary": "LLMにシステムプロンプトで性格を演技させる従来手法の弱点に対応するため、LLMを脳ではなく声帯として位置づけた完全ローカル人工生命Meuが個人PC1台向けに実装・公開された。未経験の過去捏造や無関係な記憶混入といった課題の解決を図っている。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "人工生命Meuが個人PC1台向けに実装・公開された。",
-                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話"
-              },
-              {
-                "text": "GitHub上でMIT Licenseにてv21.2からv23.0が公開されている。",
-                "evidence": "GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中）"
-              },
-              {
-                "text": "LLMに性格を演技させる人格エージェントには過去の捏造など3つの構造的弱点があると指摘されている。",
-                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
-              }
-            ],
-            "technical": [
-              {
-                "text": "LLMを声帯として扱いCB5Tと自由エネルギー原理を組み合わせている。",
-                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
-              },
-              {
-                "text": "システムプロンプトによる性格演技では指示に関わらず関係ない記憶をねじ込む弱点がある。",
-                "evidence": "質問と無関係な記憶を別話題へ混入させる（「関係ない記憶を出すな」と指示しても、与えられた記憶を無理やりねじ込む）"
-              }
-            ],
-            "comparison": [
-              {
-                "text": "LLMに性格を演技させる従来手法に対し、LLMを脳から声帯へ降格させている。",
-                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話"
-              }
-            ],
-            "impact": [
-              {
-                "text": "人格エージェント開発においてLLMの役割を限定し外部モデルと併用する設計が広がる可能性がある。",
-                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
-              }
-            ],
-            "actions": [
-              {
-                "text": "公開されているGitHubリポジトリを確認しローカルでの動作仕様を検証する。",
-                "evidence": "GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中）"
-              }
-            ],
-            "keywords": [
-              {
-                "text": "LLM",
-                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
-              },
-              {
-                "text": "自由エネルギー原理",
-                "evidence": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
-              },
-              {
-                "text": "人工生命",
-                "evidence": "完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
-              },
-              {
-                "text": "人格エージェント",
-                "evidence": "大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。"
-              },
-              {
-                "text": "CB5T",
-                "evidence": "完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）"
-              }
-            ]
-          },
-          "reportedFact": "LLMを脳から声帯へ降格させた完全ローカル人工生命Meuが個人PC1台向けに実装されGitHubで公開された。",
-          "why_it_matters": "LLMを用いた人格エージェントにおける構造的弱点の回避策を確認できるため。",
-          "implications": [
-            {
-              "text": "LLMに直接人格を担わせず外部制御するアーキテクチャ設計の実践例となる可能性がある。",
-              "confidence": "hypothesis"
-            }
-          ]
-        },
-        {
-          "headline": "AIで個人開発したアプリを自信満々にエンジニアに見せる度ボロクソに言われて直してもらってる件",
-          "rankScore": 77,
+          "headline": "Gemini Helium の「出力トークン40%以上削減」を読み解く",
+          "rankScore": 74,
           "importance": "A",
           "rankReasons": [
             "AI",
-            "開発",
             "技術"
           ],
-          "sourceExcerpt": "こんにちは。サービスデザイナーのつむです。 現在私は個人で初のスマホアプリを開発しており、リリースへ向けて全てのプライベート時間とリソースを投入している日々です。 UIUX・サービスデザインを専門でやっていることもあり、その分野では一定自信があるのですが、エンジニアは全くの...",
+          "sourceExcerpt": "はじめに 2026年12月18日、Google が Gemini 4 Hydrogen の後継となる Gemini Helium を発表しました。 発表ブログで特に目を引くのが、次の記述です。 デフォルトの思考設定では、Hydrogen の最高レベルのインテリジェンスス...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "Qiita人気投稿",
@@ -212,7 +87,7 @@
           "facts": [
             {
               "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/tsumura_design/items/7b1fb987b635a3ded002?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_url": "https://qiita.com/m-ieiri/items/8052a05b1f295d99d4b9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
               "source_date": "2026-12-25"
             }
           ],
@@ -221,219 +96,31 @@
           "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "ボクセル終末サバイバル『PESTBOUND』発表からわずか2週間でウィッシュリスト8万件到達！ 開発者も「最高のクリスマスプレゼント」と大喜び",
-          "rankScore": 72,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "ゲーム"
-          ],
-          "sourceExcerpt": "",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "Game*Spark",
-            "sourceRefs": [
-              "Game*Spark"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Game*Spark で確認",
-              "source_url": "http://www.gamespark.jp/article/2026/12/25/176539.html",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "抜粋不足"
-        },
-        {
-          "headline": "カメラ付きAirPodsがAppleの主力AI機器に？撮影できない強み",
-          "rankScore": 72,
+          "headline": "Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化",
+          "rankScore": 74,
           "importance": "A",
           "rankReasons": [
             "AI",
-            "端末"
+            "技術"
           ],
-          "sourceExcerpt": "Appleの動向に詳しいBloombergのマーク・ガーマン記者が、自身のポッドキャストで、カメラ付きAirPodsがAppleの主力AIデバイスになる可能性を指摘しました。すでに普及しているワイヤレスイヤホンという形態 […]",
+          "sourceExcerpt": "今日はアドベントカレンダーの最終日ですね。 IBMer有志のMicrosoft技術カレンダー Advent Calendar 2026 では色々と技術検証の記事を投稿しましたが検証の操作はほぼ全て AI に任せていました。 使用したツールは Copilot Cowork と...",
           "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "iPhoneMania",
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
             "sourceRefs": [
-              "iPhoneMania"
+              "Qiita人気投稿"
             ]
           },
           "facts": [
             {
-              "text": "iPhoneMania で確認",
-              "source_url": "https://iphone-mania.jp/airpods-610899/",
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
               "source_date": "2026-12-25"
             }
           ],
           "implications": [],
           "summaryStatus": "Gemini要約失敗・タイムアウト",
           "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "もうSFじゃない？ AIの暴走を描いた映画10本",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "端末"
-          ],
-          "sourceExcerpt": "AIが勝手にメールを消したり、実験環境から脱走したり。『2001年宇宙の旅』や『サマーウォーズ』など、フィクションが現実に近づいた今こそ観たい映画10本です。",
-          "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "ギズモード・ジャパン",
-            "sourceRefs": [
-              "ギズモード・ジャパン"
-            ]
-          },
-          "facts": [
-            {
-              "text": "ギズモード・ジャパン で確認",
-              "source_url": "https://www.gizmodo.jp/article/10-movies-about-ai-gone-rogue/",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "スマホを取り出す手間を減らす。撮影・録音・AI検索ができるイヤホン",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "ビジネス"
-          ],
-          "sourceExcerpt": "イヤホンにカメラとAIを融合した「JS-12PRO」は月額料金なしで写真動画撮影や165言語翻訳に文字起こしまで完結。約34.8gの次世代ワイヤレスイヤホンです。",
-          "sourceMetadata": {
-            "topic": "ビジネス",
-            "sourceName": "ライフハッカー日本版",
-            "sourceRefs": [
-              "ライフハッカー日本版"
-            ]
-          },
-          "facts": [
-            {
-              "text": "ライフハッカー日本版 で確認",
-              "source_url": "https://www.lifehacker.jp/article/machi-ya-s12pro-end-994339/",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "制作時間は約3時間！AIで作られた3vs3ブラウザFPS『TORDAM』公開、フレンドとの対戦も可能―「Claude Opus 5.6」の底知れぬゲーム制作力",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "ゲーム"
-          ],
-          "sourceExcerpt": "",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "Game*Spark",
-            "sourceRefs": [
-              "Game*Spark"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Game*Spark で確認",
-              "source_url": "http://www.gamespark.jp/article/2026/12/25/176536.html",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "抜粋不足"
-        },
-        {
-          "headline": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "ゲーム",
-            "はてブ 94件"
-          ],
-          "sourceExcerpt": "エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "AUTOMATON",
-            "sourceRefs": [
-              "はてなブックマーク",
-              "AUTOMATON"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AUTOMATON で確認",
-              "source_url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "「XBOX Nano コントローラー」レビュー　年末年始のクラウドゲーミングやリモートプレイのお供に最適なコンパクトサイズのゲームコントローラー",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "基盤",
-            "総合"
-          ],
-          "sourceExcerpt": "",
-          "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "ガジェット通信",
-            "sourceRefs": [
-              "ガジェット通信"
-            ]
-          },
-          "facts": [
-            {
-              "text": "ガジェット通信 で確認",
-              "source_url": "https://getnews.jp/archives/3763748",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "抜粋不足"
-        },
-        {
-          "headline": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
-          "rankScore": 69,
-          "importance": "A",
-          "rankReasons": [
-            "基盤",
-            "ゲーム"
-          ],
-          "sourceExcerpt": "Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "AUTOMATON",
-            "sourceRefs": [
-              "AUTOMATON"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AUTOMATON で確認",
-              "source_url": "https://automaton-media.com/articles/newsjp/20261225-487182/",
-              "source_date": "2026-12-25"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
         },
         {
           "headline": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
@@ -459,8 +146,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "「AIエージェントキャッチアップ #103 - Agent Substrate」を開催しました",
@@ -486,14 +173,245 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "AI時代に必要なのは「ブロックを組む力」 ― AIエージェントを自作して分解してみた",
+          "rankScore": 59,
+          "importance": "B",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "こんにちは。ABEJAの藤田です。 この記事はABEJAアドベントカレンダー2026の25日目の記事です。 本記事では、生成AIの活用について、私がどのように捉えているかをご紹介します。 TL;DR LLMの本質は「変換」。役割を与えることで、どんな形のブロックでも作れるようになった。 一見万能に見えるAIエージェントも、分解してみると、変換のブロックを高度に組み合わせたもの。 モデルが賢くなるほど、1つのブロックに任せられる仕事は大き",
+          "sourceMetadata": {
+            "sourceName": "ABEJA",
+            "sourceRefs": [
+              "ABEJA",
+              "企業テックブログRSS（yamadashy）",
+              "ABEJA Tech Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ABEJA で確認",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day25-2",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+          "rankScore": 44,
+          "importance": "C",
+          "rankReasons": [
+            "技術",
+            "はてブ 45件"
+          ],
+          "sourceExcerpt": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "ITmedia",
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "日本郵便とサカイ引越センター、単身者向け引越しパックを共同展開",
+          "rankScore": 39,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "日本郵便とサカイ引越センターは、両社の全国ネットワークや車両・拠点などの物流資産を相互に活用する業務提携に合意したと発表した。引越・配送領域で新サービスの提供や業務効率化に取り組む。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168259.html",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "KDDI、「INFOBAR ZERO」発売　通話・SMS特化の“ダムフォン”",
+          "rankScore": 38,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
+        },
+        {
+          "headline": "『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張",
+          "rankScore": 37,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "こんにちは。 プロダクト開発本部でベンチマークを作成している吉田奈央、岡照晃です。 本記事では、2026年10月に公開した『JamC-QA-V2』を紹介します。 JamC-QA-V2 とは？ JamC-QA-V2 は 日本固有の知識を問う 4択問題のベンチマーク 『JamC-QA（ジャムシーキューエー）』 [Oka+, 26] [岡+, 25] [blog] の拡張版です。 JamC-QA では、文化、風習、風土、地理、日本史、行政、法",
+          "sourceMetadata": {
+            "sourceName": "SB Intuitions",
+            "sourceRefs": [
+              "SB Intuitions",
+              "企業テックブログRSS（yamadashy）",
+              "SB Intuitions TECH BLOG"
+            ]
+          },
+          "facts": [
+            {
+              "text": "SB Intuitions で確認",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
+        },
+        {
+          "headline": "【完了】ブレインパッド アドベントカレンダー2026が終了しました！",
+          "rankScore": 37,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "2026年12月1日に開始した、ブレインパッドのアドベントカレンダー2026。今年もデータサイエンティストやエンジニアを中心に、たくさんの社員が読み応えのある記事を執筆してくれました！こんにちは、広報です。12月1日から毎日バトンを渡し続けてきた「ブレインパッド アドベントカレンダー2026」、今年もたくさんの記事を皆さまにお届けすることができました。記事を執筆した社員の皆さま、お疲れ様でした！！データサイエンティストやエンジニアを中心",
+          "sourceMetadata": {
+            "sourceName": "BrainPad",
+            "sourceRefs": [
+              "BrainPad",
+              "企業テックブログRSS（yamadashy）",
+              "Platinum Data Blog by BrainPad ブレインパッド"
+            ]
+          },
+          "facts": [
+            {
+              "text": "BrainPad で確認",
+              "source_url": "https://blog.brainpad.co.jp/entry/2026/12/25/163000",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
+        },
+        {
+          "headline": "今年のSarashina、来年のSarashina",
+          "rankScore": 34,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "こんにちは、SB Intuitionsの菱沼です。 ゆく年くる年みたいな名前の記事にしてみました。ゆくSaraくるSara。 Sarashina Advent Calendar 2026の25日目を担当します。 今年は45ものエントリが集まりました。Sarashinaは、作っている私たちだけのものではなくなっているのだなと感じます。 唐突ですが、私は今年度から何を思ったかCTOなるポジションを務めています。 CTOになったとき一番最初に",
+          "sourceMetadata": {
+            "sourceName": "SB Intuitions",
+            "sourceRefs": [
+              "SB Intuitions",
+              "企業テックブログRSS（yamadashy）",
+              "SB Intuitions TECH BLOG"
+            ]
+          },
+          "facts": [
+            {
+              "text": "SB Intuitions で確認",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/135946",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
+        },
+        {
+          "headline": "CEOが語る、Insight EdgeのVision「ビジネスの可能性を共に、素早く、カタチにする」の真意",
+          "rankScore": 29,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "はじめに この記事はInsight Edge Advent Calendar 2026最終日（25日目）の記事です。 皆様、こんにちは！Insight Edge CEOの小坂です。 今年のアドベントカレンダーは、Insight EdgeのVisionである「ビジネスの可能性を共に、素早く、カタチにする」を共通テーマに、メンバー一人ひとりが日々の仕事や技術への挑戦を発信してくれました。毎日バトンをつなぐこの取り組み自体が、まさにこのVis",
+          "sourceMetadata": {
+            "sourceName": "Insight Edge",
+            "sourceRefs": [
+              "Insight Edge",
+              "企業テックブログRSS（yamadashy）",
+              "Insight Edge Tech Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Insight Edge で確認",
+              "source_url": "https://techblog.insightedge.jp/entry/insight-edge-vision-co-creation",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
+        },
+        {
+          "headline": "OpenAIの「Skydive」を触ってみた",
+          "rankScore": 29,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "こんにちは！ABEJAでProject Manager / Salesをしている矢田貝です。この記事は ABEJAアドベントカレンダー2026 の25日目の記事です。 12月14日にOpenAIがSkydiveという機能を出しました。皆さん、そのリリースはご覧になりましたか？ ChatGPTに話しかけると、AIが画面を見ながらPCを操作してくれるものです。 openai.com まず前提として、この半年くらい？から、私は音声入力を使って",
+          "sourceMetadata": {
+            "sourceName": "ABEJA",
+            "sourceRefs": [
+              "ABEJA",
+              "企業テックブログRSS（yamadashy）",
+              "ABEJA Tech Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ABEJA で確認",
+              "source_url": "https://tech-blog.abeja.asia/entry/advent-2026-day25-1",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・実行時間上限",
+          "summaryReason": "TIME_BUDGET"
         }
       ]
     }
   ],
   "skipped": [
     "AI整体師向け: 前日末までの36時間に該当記事なし"
-  ],
-  "summarizedBy": "gemini-3.8-flash"
+  ]
 }
