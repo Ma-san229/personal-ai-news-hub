@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</guid><description>15記事 / AI要約 0件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>15記事 / AI要約 0件
+Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る（AI要約未生成）
+AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計（AI要約未生成）
+APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」（AI要約未生成）
+イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める（AI要約未生成）
+Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</guid><description>15記事 / AI要約 0件
 AAuthをめぐるAIエージェントの認可設計の議論（AI要約未生成）
 AI に「どこまで任せるか」の設計図: Google Antigravity と Harness² で考える自律化（AI要約未生成）
 Gemini Helium の「出力トークン40%以上削減」を読み解く（AI要約未生成）
@@ -172,10 +178,4 @@ PocketBase has moved off GitHub（AI要約未生成）</description></item>
 llms.txt の設置率、ステータス 200 だけで数えると 3 倍に：.jp 上位 1,000 サイトのソフト 404 と見分け方（AI要約未生成）
 Unkernel: Real Linux kernel, compiled to WebAssembly（AI要約未生成）
 Atari Homebrew Awards Cancelled（AI要約未生成）
-2026/11/28 #752 - 今日の技術情報ダイジェスト（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-11-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-27</guid><description>5記事 / AI要約 0件
-LLMに渡すWebデータを見直したら、21万トークンが約2,800に！実測でわかった入力コストの差（AI要約未生成）
-個性(ペルソナ)と感情をもった対話AI「FureAI ペルソナ」を作ってみた（第2回/全6回）（AI要約未生成）
-The group chat where your AI talks behind your back（AI要約未生成）
-Figwright（Figma用のOSS MCP）を、公式MCPと比べて使ってみた（AI要約未生成）
-The need for a formally verifiable mainstream programming language（AI要約未生成）</description></item></channel></rss>
+2026/11/28 #752 - 今日の技術情報ダイジェスト（AI要約未生成）</description></item></channel></rss>
