@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>13記事 / AI要約 0件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</guid><description>15記事 / AI要約 0件
+[レポート] AWS Quick で社内のあらゆるデータソースに 1 つの AI アシスタントから接続する — PGA Tour の活用事例 #AWSreInvent（AI要約未生成）
+OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド（AI要約未生成）
+【AI駆動開発の土台】 手元のPCをボトルネックにしない、AIがクラウドで動作確認までできるリポジトリの整え方（AI要約未生成）
+AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」（AI要約未生成）
+「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>13記事 / AI要約 0件
 イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める（AI要約未生成）
 2026年後半のPhysical AIをざっくり振り返る（AI要約未生成）
 「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中（AI要約未生成）
@@ -172,10 +178,4 @@ Sudoku&amp;#39;s Hidden Rule（AI要約未生成）
 保守ドキュメントはコードから逆生成する――引き継ぎ資料の作り方と鮮度の守り方（AI要約未生成）
 Attention Kmart shoppers – music played over the store PA（AI要約未生成）
 延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した（AI要約未生成）
-PocketBase has moved off GitHub（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-11-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-28</guid><description>5記事 / AI要約 0件
-今年は何を手探りするのか（AI要約未生成）
-llms.txt の設置率、ステータス 200 だけで数えると 3 倍に：.jp 上位 1,000 サイトのソフト 404 と見分け方（AI要約未生成）
-Unkernel: Real Linux kernel, compiled to WebAssembly（AI要約未生成）
-Atari Homebrew Awards Cancelled（AI要約未生成）
-2026/11/28 #752 - 今日の技術情報ダイジェスト（AI要約未生成）</description></item></channel></rss>
+PocketBase has moved off GitHub（AI要約未生成）</description></item></channel></rss>
