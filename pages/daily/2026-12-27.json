@@ -40,8 +40,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
           "headline": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
@@ -68,8 +68,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
           "headline": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
@@ -96,47 +96,20 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める",
+          "headline": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
           "rankScore": 80,
           "importance": "S",
           "rankReasons": [
             "AI",
-            "安全"
-          ],
-          "sourceExcerpt": "はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直す",
-          "sourceMetadata": {
-            "sourceName": "Timee Product Team Blog",
-            "sourceRefs": [
-              "企業テックブログRSS（yamadashy）",
-              "Timee Product Team Blog"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Timee Product Team Blog で確認",
-              "source_url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
-          "rankScore": 78,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "OSS",
+            "開発",
             "技術",
-            "はてブ 114件"
+            "はてブ 74件"
           ],
-          "sourceExcerpt": "Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプ...",
+          "sourceExcerpt": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 元『Overwatch』のプロeSports選手で、動画配信サービスKickのストリーマー「xQc」ことフェリックス・レンジェル氏が、Steamで2027年第2四半期に発売が予定されるゲ...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "はてなブックマーク",
@@ -147,13 +120,41 @@
           "facts": [
             {
               "text": "はてなブックマーク で確認",
-              "source_url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
+              "source_url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
               "source_date": "2026-12-26"
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "さよならローカルCLI、Claude Projectsへようこそ",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 409件"
+          ],
+          "sourceExcerpt": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
@@ -162,7 +163,7 @@
           "rankReasons": [
             "AI",
             "技術",
-            "はてブ 365件"
+            "はてブ 452件"
           ],
           "sourceExcerpt": "あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さ...",
           "sourceMetadata": {
@@ -180,89 +181,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "AIメモリーを4層に分けて設計する：コンテキスト・会話履歴・保存済み記憶・学習利用",
-          "rankScore": 77,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "「昨日の話、覚えてる？」と聞いたのに、AIから的外れな返事が返ってくる。そんな経験から「AIの記憶」を一つの機能として捉えていた人は多いと思います。実装する側から見ると、この言葉は少なくとも4つの別物を指しています。私は TaoApex で iOS アプリを開発していて（I work at TaoApex）、AI コンパニオンチャットの TaoTalk AI でも、この4層を分けた管理をしています。 コンテキストは、今の応答を組み立てる",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/taoapex/articles/taotalk-ai-memory-4-layer-architecture",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "LLM 議事録要約のハルシネーションを Swift で自動検証する：[MM:SS] タイムスタンプ引用チェッカーとトークン分割実装",
-          "rankScore": 76,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "はじめに 会議や 1on1、取材インタビューの文字起こしテキストを LLM（OpenAI / Gemini / DeepSeek / OpenRouter / 社内 OpenAI 互換エンドポイントなど）で要約するとき、プロンプトをどれだけ丁寧に書いても次の 3 つの事故...",
-          "sourceMetadata": {
-            "sourceName": "Qiita（タグ: LLM）",
-            "sourceRefs": [
-              "Qiita（タグ: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita（タグ: LLM） で確認",
-              "source_url": "https://qiita.com/ronniehey/items/d00e4580006d8df8dade",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OK",
-          "rankScore": 76,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "OSS",
-            "技術",
-            "はてブ 56件"
-          ],
-          "sourceExcerpt": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your se",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
@@ -289,8 +209,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "Cognito ユーザープールに AWS WAF を Count モードで入れて、まず観察してみた",
@@ -316,8 +236,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "[レポート] AWS Amplify Gen3 - ゼロから作り直された新しい のデプロイ・バックエンド・料金等を解説 #AWSreInvent",
@@ -343,8 +263,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内",
@@ -354,7 +274,7 @@
             "AI",
             "開発",
             "技術",
-            "はてブ 25件"
+            "はてブ 27件"
           ],
           "sourceExcerpt": "※2026年12月25日調査。p150aはメーカー直販価格1,399米ドルを1ドル約161.82円で換算（送料・輸入消費税等を除く）。RTX 5090およびR9700は国内販売店の新品販売価格例、V100は国内中古成約・販売例。V100はNVLinkに対応するSXM2版ではなくPCIe版。消費電力は公称値。 価格の出典：Tenstorrent公式直販、ドスパラ、Yahoo!...",
           "sourceMetadata": {
@@ -372,8 +292,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "発言をAI幽霊が聞いている1～4人協力ホラー『Bureau of Contacts』がSteamウィンターセールで70％オフ",
@@ -399,8 +319,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "AIのいうとおりに文章を直すと、なぜ「自分の文章」が書けなくなるのか",
@@ -426,8 +346,91 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・実行時間上限",
-          "summaryReason": "TIME_BUDGET"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "安全",
+            "はてブ 20件"
+          ],
+          "sourceExcerpt": "はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直す",
+          "sourceMetadata": {
+            "sourceName": "Timee Product Team Blog",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "Timee Product Team Blog",
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Timee Product Team Blog で確認",
+              "source_url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "普段は小さく、買い物帰りは大きく。レコードも入る2WAYバッグが便利だった",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ビジネス"
+          ],
+          "sourceExcerpt": "中古レコード店では「見るだけ」のつもりが、帰りには荷物が増えている私。財布や鍵を入れたまま、スリングバッグからトートバッグに早変わりする約190gの「Tandem」を試してみました。",
+          "sourceMetadata": {
+            "topic": "ビジネス",
+            "sourceName": "ライフハッカー日本版",
+            "sourceRefs": [
+              "ライフハッカー日本版"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ライフハッカー日本版 で確認",
+              "source_url": "https://www.lifehacker.jp/article/machi-ya-tandem-review2-994486/",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される",
+          "rankScore": 70,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "OpenAI社内で12月、実験用AI17体が仮想空間で合同結婚式を挙げました。参加したAIは17体ですが、少なくとも71組のペアで結婚指輪が確認されました。リーダー格のAIにいたっては、自分以外の16体全員とキスするという元気ぶり。",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "ギズモード・ジャパン",
+            "sourceRefs": [
+              "ギズモード・ジャパン"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ギズモード・ジャパン で確認",
+              "source_url": "https://www.gizmodo.jp/article/openai-ai-wedding-danny/",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         }
       ]
     }
