@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>15記事 / AI要約 0件
-Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る（AI要約未生成）
-AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計（AI要約未生成）
-APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」（AI要約未生成）
-「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge（AI要約未生成）
-さよならローカルCLI、Claude Projectsへようこそ（AI要約未生成）</description></item>
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>13記事 / AI要約 0件
+イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める（AI要約未生成）
+2026年後半のPhysical AIをざっくり振り返る（AI要約未生成）
+「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中（AI要約未生成）
+AAuthをめぐるAIエージェントの認可設計の議論（AI要約未生成）
+軍事とIT 第694回 データを国内に置くだけでは不十分？ 防衛分野から考えるクラウドのデータ主権（AI要約未生成）</description></item>
 <item><title>技術ニュース 2026-12-26</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-26</guid><description>15記事 / AI要約 0件
 AAuthをめぐるAIエージェントの認可設計の議論（AI要約未生成）
 AI に「どこまで任せるか」の設計図: Google Antigravity と Harness² で考える自律化（AI要約未生成）

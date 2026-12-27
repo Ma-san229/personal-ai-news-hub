@@ -13,350 +13,13 @@
       "label": "エンジニア向け",
       "items": [
         {
-          "headline": "Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る",
-          "rankScore": 85,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "コーディングエージェントに長い作業を任せると、こんな場面に出会います。失敗するテストを、何も直さずに何度も実行する。途中で最初の条件を忘れる。「直しました」と言うのに、直っていない。 よくある対策は、指示文に「同じ操作を繰り返さないで」「必ずテストして」と書き足すことです。ただ、守られる保証はありません。 2026年12月24日に公開された Ling-Harness は、別の方法をとります。守ってほしいことを AI に頼むのではなく、A",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/takuh/articles/11258bb6c009e6",
-              "source_date": "2026-12-26"
-            },
-            {
-              "text": "Qiita（タグ: LLM） で確認",
-              "source_url": "https://qiita.com/Takuya__/items/aaceb2db6ed183b040a4",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
-          "rankScore": 83,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "技術"
-          ],
-          "sourceExcerpt": "最初はうまく動いていたAIエージェントが、ツールや会話履歴が増えるにつれて、期待どおりに動かなくなる。そんな経験はないでしょうか。 例えば、社内システムの障害調査をAIエージェントに任せます。 決済システムでエラーコード PAY-1042 が出ています。原因を調べてくださ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "Qiita人気投稿",
-            "sourceRefs": [
-              "Qiita人気投稿"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
-          "rankScore": 81,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "総合"
-          ],
-          "sourceExcerpt": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動変換できるオープンソースツールが「Pomerado」です。 続きを読む...",
-          "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "GIGAZINE",
-            "sourceRefs": [
-              "GIGAZINE"
-            ]
-          },
-          "facts": [
-            {
-              "text": "GIGAZINE で確認",
-              "source_url": "https://gigazine.net/news/20261226&#45;pomerado/",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
-          "rankScore": 80,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "技術",
-            "はてブ 74件"
-          ],
-          "sourceExcerpt": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 元『Overwatch』のプロeSports選手で、動画配信サービスKickのストリーマー「xQc」ことフェリックス・レンジェル氏が、Steamで2027年第2四半期に発売が予定されるゲ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "さよならローカルCLI、Claude Projectsへようこそ",
-          "rankScore": 79,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "技術",
-            "はてブ 409件"
-          ],
-          "sourceExcerpt": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-          "rankScore": 77,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "技術",
-            "はてブ 452件"
-          ],
-          "sourceExcerpt": "あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://forbesjapan.com/articles/detail/109990",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
-          "rankScore": 75,
-          "importance": "A",
-          "rankReasons": [
-            "OSS",
-            "開発",
-            "ゲーム"
-          ],
-          "sourceExcerpt": "MegabitとOtherSide Entertainmentは12月23日、『Thick As Thieves』をオープンソース化すると発表した。本作は開発元の人員削減でサポート終了がアナウンスされていたが、ゲームの未来をコミュニティに託すために、オープンソース化したという。",
-          "sourceMetadata": {
-            "topic": "ゲーム",
-            "sourceName": "AUTOMATON",
-            "sourceRefs": [
-              "AUTOMATON"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AUTOMATON で確認",
-              "source_url": "https://automaton-media.com/articles/newsjp/20261226-487271/",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "Cognito ユーザープールに AWS WAF を Count モードで入れて、まず観察してみた",
-          "rankScore": 74,
-          "importance": "A",
-          "rankReasons": [
-            "基盤",
-            "技術"
-          ],
-          "sourceExcerpt": "Amazon Cognito のユーザープールに AWS WAF を付けるときに、Count モードで要求を観察してから Block に切り替える流れを CloudFormation で試してみました。正常な利用者を止めないための段階的な運用方法をまとめます。",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
-            "sourceRefs": [
-              "DevelopersIO"
-            ]
-          },
-          "facts": [
-            {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/cognito-waf-count-mode/",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "[レポート] AWS Amplify Gen3 - ゼロから作り直された新しい のデプロイ・バックエンド・料金等を解説 #AWSreInvent",
-          "rankScore": 74,
-          "importance": "A",
-          "rankReasons": [
-            "基盤",
-            "技術"
-          ],
-          "sourceExcerpt": "AWS Amplify Gen 3をre:Invent 2026のセッションから解説。1コマンドでWebアプリを公開でき、PostgreSQL・認証・Data APIも一体で使えます。再ビルド不要のロールバック、AIエージェントが本番に影響を与えず試せるバックエンド、無料から始められる料金、Gen 2との違いを紹介します。",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
-            "sourceRefs": [
-              "DevelopersIO"
-            ]
-          },
-          "facts": [
-            {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dvt344/",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内",
-          "rankScore": 73,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "技術",
-            "はてブ 27件"
-          ],
-          "sourceExcerpt": "※2026年12月25日調査。p150aはメーカー直販価格1,399米ドルを1ドル約161.82円で換算（送料・輸入消費税等を除く）。RTX 5090およびR9700は国内販売店の新品販売価格例、V100は国内中古成約・販売例。V100はNVLinkに対応するSXM2版ではなくPCIe版。消費電力は公称値。 価格の出典：Tenstorrent公式直販、ドスパラ、Yahoo!...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://drednauts.com/news/rapidtt.html",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "発言をAI幽霊が聞いている1～4人協力ホラー『Bureau of Contacts』がSteamウィンターセールで70％オフ",
-          "rankScore": 72,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "端末"
-          ],
-          "sourceExcerpt": "2025年に発売された協力型ホラーゲーム『Bureau of Contacts』が、Steamウィンターセールで70％オフのセール中です。通常価格920円（税込）のところ、1月5日まで276円（税込）で購入できます。 本 […]",
-          "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "AppBank",
-            "sourceRefs": [
-              "AppBank"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AppBank で確認",
-              "source_url": "https://www.appbank.net/2026/12/26/game/3214658.php",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "AIのいうとおりに文章を直すと、なぜ「自分の文章」が書けなくなるのか",
-          "rankScore": 72,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "ビジネス"
-          ],
-          "sourceExcerpt": "『日本語探偵 ことばをマジで考える』（飯間浩明 著、文春新書）より、国語辞典編纂者の飯間さんが、AIによる文章の添削に「反発心」を抱いたエピソードを解説します。",
-          "sourceMetadata": {
-            "topic": "ビジネス",
-            "sourceName": "ライフハッカー日本版",
-            "sourceRefs": [
-              "ライフハッカー日本版"
-            ]
-          },
-          "facts": [
-            {
-              "text": "ライフハッカー日本版 で確認",
-              "source_url": "https://www.lifehacker.jp/article/2612-book_to_read-weekend_185/",
-              "source_date": "2026-12-26"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
           "headline": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める",
-          "rankScore": 72,
+          "rankScore": 76,
           "importance": "A",
           "rankReasons": [
             "AI",
             "安全",
-            "はてブ 20件"
+            "はてブ 42件"
           ],
           "sourceExcerpt": "はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直す",
           "sourceMetadata": {
@@ -375,29 +38,243 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "普段は小さく、買い物帰りは大きく。レコードも入る2WAYバッグが便利だった",
-          "rankScore": 71,
+          "headline": "2026年後半のPhysical AIをざっくり振り返る",
+          "rankScore": 70,
           "importance": "A",
           "rankReasons": [
-            "開発",
-            "ビジネス"
+            "AI"
           ],
-          "sourceExcerpt": "中古レコード店では「見るだけ」のつもりが、帰りには荷物が増えている私。財布や鍵を入れたまま、スリングバッグからトートバッグに早変わりする約190gの「Tandem」を試してみました。",
+          "sourceExcerpt": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマ",
           "sourceMetadata": {
-            "topic": "ビジネス",
-            "sourceName": "ライフハッカー日本版",
+            "sourceName": "ヘッドウォータースのフィード",
             "sourceRefs": [
-              "ライフハッカー日本版"
+              "企業テックブログRSS（yamadashy）",
+              "ヘッドウォータースのフィード"
             ]
           },
           "facts": [
             {
-              "text": "ライフハッカー日本版 で確認",
-              "source_url": "https://www.lifehacker.jp/article/machi-ya-tandem-review2-994486/",
+              "text": "ヘッドウォータースのフィード で確認",
+              "source_url": "https://zenn.dev/headwaters/articles/26520265dd194f",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中",
+          "rankScore": 66,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "BattlestateGamesは，ハードコアタクティカルFPS「EscapefromTarkov」における大型アップデートおよびSeason2「UNTARControl」の実施を発表した。コンテンツとプレイフィールの両面で大きなテコ入れが行われる。あわせて，4Gamer読者向けのプロモコード配布も案内されている。",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "4Gamer.net",
+            "sourceRefs": [
+              "4Gamer.net"
+            ]
+          },
+          "facts": [
+            {
+              "text": "4Gamer.net で確認",
+              "source_url": "https://www.4gamer.net/games/375/G037564/20261225017/",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "AAuthをめぐるAIエージェントの認可設計の議論",
+          "rankScore": 63,
+          "importance": "B",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "この記事は、松尾研究所アドベントカレンダー2026の記事です。 AIエージェントに外部サービスの情報を参照させる使い方が身近になってきました。 CodexにSlackやGoogle Driveのプラグインを入れて接続させれば、Codexから簡単に資料を探させることができ、ユーザはAIエージェントが裏側でどう動いているかをあまり意識せずに便益を受けられます。 当然ながらAIエージェントがサービス内の情報を参照するには、ユーザがAIエージェ",
+          "sourceMetadata": {
+            "sourceName": "松尾研究所",
+            "sourceRefs": [
+              "松尾研究所",
+              "企業テックブログRSS（yamadashy）",
+              "松尾研究所テックブログのフィード"
+            ]
+          },
+          "facts": [
+            {
+              "text": "松尾研究所 で確認",
+              "source_url": "https://zenn.dev/mkj/articles/f3095b2f7698ff",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "軍事とIT 第694回 データを国内に置くだけでは不十分？ 防衛分野から考えるクラウドのデータ主権",
+          "rankScore": 62,
+          "importance": "B",
+          "rankReasons": [
+            "基盤",
+            "総合"
+          ],
+          "sourceExcerpt": "防衛分野でもクラウドやAIの活用が進む中、重要な課題となるのがデータ主権の確保だ。機密性の高いデータを国内のデータセンターに保管すれば、データ主権は確保できるのだろうか。航空宇宙・防衛産業などにソリューションを提供するIFSの取り組みを通じて、クラウドにおけるデータ主権のあり方を考える。",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "マイナビニュース",
+            "sourceRefs": [
+              "マイナビニュース"
+            ]
+          },
+          "facts": [
+            {
+              "text": "マイナビニュース で確認",
+              "source_url": "https://news.mynavi.jp/techplus/article/military_it-694/",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+          "rankScore": 60,
+          "importance": "B",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+          "rankScore": 43,
+          "importance": "C",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "「AIエージェントキャッチアップ #103 - Agent Substrate」を開催しました",
+          "rankScore": 41,
+          "importance": "C",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "ジェネラティブエージェンツの大嶋です。 「AIエージェントキャッチアップ #103 - Agent Substrate」という勉強会を開催しました。 generative-agents.connpass.com アーカイブ動画はこちらです。 www.youtube.com Agent Substrate 今回は、Kubernetes上の数100万のエージェントのためのゼロトラストサンドボックス「Agent Substrate」をキャッチ",
+          "sourceMetadata": {
+            "sourceName": "Generative Agents",
+            "sourceRefs": [
+              "Generative Agents",
+              "企業テックブログRSS（yamadashy）",
+              "Generative Agents Tech Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Generative Agents で確認",
+              "source_url": "https://blog.generative-agents.co.jp/entry/2026/12/25/144620",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "【小寺信良のくらしDX】個人情報大漏えいの2026年。情報社会に暮らす私たちにできること",
+          "rankScore": 30,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "そろそろ今年を総括する時期に入ってきた。もし筆者が「今年の漢字」を選定できるとしたら、「漏」じゃなかったかと思う。それだけ個人情報漏えいが、もはや他人ごとではなくなった年だった。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/series/kodera/2167659.html",
+              "source_date": "2026-12-26"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "ファーウェイ、イヤカフ型イヤフォン「FreeClip 2」に三原色モデル",
+          "rankScore": 30,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "ファーウェイ・ジャパンは、イヤカフ型ワイヤレスイヤフォン「HUAWEI FreeClip 2」の新色「カラープレイ」を2027年1月8日に発売する。予約販売は開始しており、価格は27,280円。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2167701.html",
               "source_date": "2026-12-26"
             }
           ],
@@ -406,26 +283,74 @@
           "summaryReason": "PROVIDER_STOP"
         },
         {
-          "headline": "OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される",
-          "rankScore": 70,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "端末"
-          ],
-          "sourceExcerpt": "OpenAI社内で12月、実験用AI17体が仮想空間で合同結婚式を挙げました。参加したAIは17体ですが、少なくとも71組のペアで結婚指輪が確認されました。リーダー格のAIにいたっては、自分以外の16体全員とキスするという元気ぶり。",
+          "headline": "『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張",
+          "rankScore": 14,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "こんにちは。 プロダクト開発本部でベンチマークを作成している吉田奈央、岡照晃です。 本記事では、2026年10月に公開した『JamC-QA-V2』を紹介します。 JamC-QA-V2 とは？ JamC-QA-V2 は 日本固有の知識を問う 4択問題のベンチマーク 『JamC-QA（ジャムシーキューエー）』 [Oka+, 26] [岡+, 25] [blog] の拡張版です。 JamC-QA では、文化、風習、風土、地理、日本史、行政、法",
           "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "ギズモード・ジャパン",
+            "sourceName": "SB Intuitions",
             "sourceRefs": [
-              "ギズモード・ジャパン"
+              "SB Intuitions",
+              "企業テックブログRSS（yamadashy）",
+              "SB Intuitions TECH BLOG"
             ]
           },
           "facts": [
             {
-              "text": "ギズモード・ジャパン で確認",
-              "source_url": "https://www.gizmodo.jp/article/openai-ai-wedding-danny/",
-              "source_date": "2026-12-26"
+              "text": "SB Intuitions で確認",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "【完了】ブレインパッド アドベントカレンダー2026が終了しました！",
+          "rankScore": 13,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "2026年12月1日に開始した、ブレインパッドのアドベントカレンダー2026。今年もデータサイエンティストやエンジニアを中心に、たくさんの社員が読み応えのある記事を執筆してくれました！こんにちは、広報です。12月1日から毎日バトンを渡し続けてきた「ブレインパッド アドベントカレンダー2026」、今年もたくさんの記事を皆さまにお届けすることができました。記事を執筆した社員の皆さま、お疲れ様でした！！データサイエンティストやエンジニアを中心",
+          "sourceMetadata": {
+            "sourceName": "BrainPad",
+            "sourceRefs": [
+              "BrainPad",
+              "企業テックブログRSS（yamadashy）",
+              "Platinum Data Blog by BrainPad ブレインパッド"
+            ]
+          },
+          "facts": [
+            {
+              "text": "BrainPad で確認",
+              "source_url": "https://blog.brainpad.co.jp/entry/2026/12/25/163000",
+              "source_date": "2026-12-25"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "今年のSarashina、来年のSarashina",
+          "rankScore": 11,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "こんにちは、SB Intuitionsの菱沼です。 ゆく年くる年みたいな名前の記事にしてみました。ゆくSaraくるSara。 Sarashina Advent Calendar 2026の25日目を担当します。 今年は45ものエントリが集まりました。Sarashinaは、作っている私たちだけのものではなくなっているのだなと感じます。 唐突ですが、私は今年度から何を思ったかCTOなるポジションを務めています。 CTOになったとき一番最初に",
+          "sourceMetadata": {
+            "sourceName": "SB Intuitions",
+            "sourceRefs": [
+              "SB Intuitions",
+              "企業テックブログRSS（yamadashy）",
+              "SB Intuitions TECH BLOG"
+            ]
+          },
+          "facts": [
+            {
+              "text": "SB Intuitions で確認",
+              "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/135946",
+              "source_date": "2026-12-25"
             }
           ],
           "implications": [],
