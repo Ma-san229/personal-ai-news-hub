@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 前日までの注目記事｜2026-12-29",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big&#45;arrow&#45;on&#45;the&#45;screen」",
+          "rankScore": 86,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "OSS",
+            "総合"
+          ],
+          "sourceExcerpt": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-screen」です。 続きを読む...",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261228&#45;big&#45;arrow&#45;on&#45;the&#45;screen/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+          "rankScore": 83,
+          "importance": "S",
+          "rankReasons": [
+            "OSS",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "はじめに AWS Ops Agent(旧 DevOps Agent)に GitHub のリポジトリをつないだら、登録してある README は読み込めましたが、ブランチ一覧とコミット履歴が失敗しました。 原因は Ops Agent 側の不具合でした。 AWS サポートに問...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScript で組めるルーティング・予算キャッ",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "CLIベースのAIコーディングエージェントを日常の開発に組み込むと、長時間のコード生成やリファクタリングを走らせたまま席を離れる場面が必ず出てきます。その際、手元のスマートフォンから進捗を確認して次のコマンドを承認したいものの、ローカルのソースコードやシェル権限を外部のクラウド中継サーバーへ預ける設計には踏み切りにくいのが実情です。 オープンソースのコミュニティクライアントであるDSH Goは、この課題に対して「ローカル実行」「暗号化L",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/boluoji/articles/d82268ccc6a9d8",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限",
+          "rankScore": 80,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "投稿 Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限 は DENET 技術ブログ に最初に表示されました。",
+          "sourceMetadata": {
+            "sourceName": "DENET 技術ブログ",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "DENET 技術ブログ"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DENET 技術ブログ で確認",
+              "source_url": "https://blog.denet.co.jp/dify-043/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "脆弱性診断AIエージェント「aka」を内製して分かったこと",
+          "rankScore": 80,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "安全"
+          ],
+          "sourceExcerpt": "STORESで開発し、社内で運用している脆弱性診断のAIエージェント「aka」の仕組みを紹介します。使い捨ての開発環境での攻撃による検証、攻撃の成否を判定する方法、作業ごとのモデルの使い分け、運用の状況と課題をまとめました。",
+          "sourceMetadata": {
+            "sourceName": "STORES Product Blog",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "STORES Product Blog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "STORES Product Blog で確認",
+              "source_url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 207件"
+          ],
+          "sourceExcerpt": "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "[レポート] 業界特化の AI ワークスペース「AWS Quick for industries」と 3M の 90 日間の導入事例 #AWSreInvent",
+          "rankScore": 78,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "AWS Quick for industries は、金融やライフサイエンスなど 7 業界向けのエージェント、スキル、コネクタを提供する新機能（プレビュー）です。コードを書かずに設定できる業界別テンプレートと、3M が AWS Quick を 90 日で物流業務に展開した事例を re:Invent 2026 のセッションから紹介します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/20261228-reinvent2026-biz220/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "InformaticaのAI「CLAIRE」で何ができる？ 日本での利用に備えて、フレクトで検証したいことを整理してみた",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "こんにちは、エンジニアの大岡です。 Informatica の画面を触っていると、あちこちで「CLAIRE」という名前を見かけます。GPT、Copilot、Agents と仲間も多く、「結局どれが何なの？」と思った方もいるのではないでしょうか。 CLAIRE は Informatica の AI の総称で、対話型の CLAIRE GPT や、作業を支援する CLAIRE Copilot のように、",
+          "sourceMetadata": {
+            "sourceName": "フレクトのクラウドblog",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "フレクトのクラウドblog"
+            ]
+          },
+          "facts": [
+            {
+              "text": "フレクトのクラウドblog で確認",
+              "source_url": "https://cloud.flect.co.jp/entry/2026/12/28/230137",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "追加の月額料金なしで通訳とAI議事録に対応。イヤホン『Timekettle W4 Plus』が新色2色をくわえ67,999円で一般販売",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Timekettleは12月28日、AI通訳イヤホン『Timekettle W4 Plus』の国内一般販売を開始したと発表しました。10月のMakuake先行販売で展開したスペースブラックに、ミッドナイトブルーとサンディ […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/28/goods-books/3217793.php",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "技術",
+            "はてブ 127件"
+          ],
+          "sourceExcerpt": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&#x26;utm_medium=twitter&#x26;utm_source=buffer",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "FastAPI now supports MCP (powered by FastMCP)",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "開発"
+          ],
+          "sourceExcerpt": "#",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "総合"
+          ],
+          "sourceExcerpt": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261228&#45;amazon&#45;instinct/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 22件"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "『ChatGPT』がカメラ映像と画面共有のリアルタイム会話に対応。iOS・AndroidのPlus以上で利用可能に",
+          "rankScore": 70,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "OpenAIは12月18日、新たな音声モデル『GPT-Live-1.2』を発表しました。『ChatGPT』の音声会話で聞く・話すにくわえて「見る」を同時に処理できるようになり、スマートフォンのカメラ映像や画面を見せながら […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/28/iphone-news/3218102.php",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ]
+}

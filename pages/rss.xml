@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</guid><description>15記事 / AI要約 0件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-29</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-29</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-29</guid><description>15記事 / AI要約 0件
+AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big&amp;amp;#45;arrow&amp;amp;#45;on&amp;amp;#45;the&amp;amp;#45;screen」（AI要約未生成）
+AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件（AI要約未生成）
+Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計（AI要約未生成）
+DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude（AI要約未生成）
+Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</guid><description>15記事 / AI要約 0件
 [レポート] AWS Quick で社内のあらゆるデータソースに 1 つの AI アシスタントから接続する — PGA Tour の活用事例 #AWSreInvent（AI要約未生成）
 無料ローカルLLMだけで『自然言語→バックテスト』は動くか、OSSトレーディングエージェントVibe-Tradingで試した（AI要約未生成）
 OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド（AI要約未生成）
@@ -172,10 +178,4 @@ ABEJA Tech Blog 313 件 (10年分) を分析してみた（AI要約未生成）
 LLMに長編小説を書かせるための「階層YAML」設計 ― AIに“勝手に直させない”ためのルール集（AI要約未生成）
 SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす（AI要約未生成）
 Sudoku&amp;#39;s Hidden Rule（AI要約未生成）
-[イベント実施レポート] AIと働く日常を語る夜「Dots Night」を開催しました！（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-11-29</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-29</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-11-29</guid><description>5記事 / AI要約 0件
-ローカルLLMにとって無名のSF長編「地球連邦の興亡」に8.5点を付けた理由【Muse交換ノート】（AI要約未生成）
-保守ドキュメントはコードから逆生成する――引き継ぎ資料の作り方と鮮度の守り方（AI要約未生成）
-Attention Kmart shoppers – music played over the store PA（AI要約未生成）
-延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した（AI要約未生成）
-PocketBase has moved off GitHub（AI要約未生成）</description></item></channel></rss>
+[イベント実施レポート] AIと働く日常を語る夜「Dots Night」を開催しました！（AI要約未生成）</description></item></channel></rss>
