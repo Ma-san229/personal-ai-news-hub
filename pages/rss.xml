@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</guid><description>15記事 / AI要約 0件
 [レポート] AWS Quick で社内のあらゆるデータソースに 1 つの AI アシスタントから接続する — PGA Tour の活用事例 #AWSreInvent（AI要約未生成）
+無料ローカルLLMだけで『自然言語→バックテスト』は動くか、OSSトレーディングエージェントVibe-Tradingで試した（AI要約未生成）
 OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド（AI要約未生成）
-【AI駆動開発の土台】 手元のPCをボトルネックにしない、AIがクラウドで動作確認までできるリポジトリの整え方（AI要約未生成）
-AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」（AI要約未生成）
-「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も（AI要約未生成）</description></item>
+Nvidia&amp;#39;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023（AI要約未生成）
+AIインフルエンサー、Claudeに秘密を暴露される（AI要約未生成）</description></item>
 <item><title>技術ニュース 2026-12-27</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-27</guid><description>13記事 / AI要約 0件
 イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める（AI要約未生成）
 2026年後半のPhysical AIをざっくり振り返る（AI要約未生成）

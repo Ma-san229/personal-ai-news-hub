@@ -41,6 +41,32 @@
           "summaryReason": "TIMEOUT"
         },
         {
+          "headline": "無料ローカルLLMだけで『自然言語→バックテスト』は動くか、OSSトレーディングエージェントVibe-Tradingで試した",
+          "rankScore": 86,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "OSS"
+          ],
+          "sourceExcerpt": "本記事は、OSSのAIトレーディングエージェント Vibe-Trading(MIT License)を、有料APIキーを一切使わず、ローカルの無料LLMだけで動かしてみた記録である。 先に結論を書いておく。 自然言語で「RSIが30を下回ったら買って、15%の利益で売って」と頼んだだけでは、無料のローカル小型LLMは実際にバックテストを実行せず、それらしい数値を作文した。 一方で、Vibe-Trading自体のバックテストエンジンは、同",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/matsushima_a/articles/day-088-vibe-trading-local-llm-backtest",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
           "headline": "OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド",
           "rankScore": 85,
           "importance": "S",
@@ -59,124 +85,6 @@
             {
               "text": "Zenn（トピック: LLM） で確認",
               "source_url": "https://zenn.dev/mar_kun/books/openclaw-guide-jp",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "【AI駆動開発の土台】 手元のPCをボトルネックにしない、AIがクラウドで動作確認までできるリポジトリの整え方",
-          "rankScore": 83,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "基盤",
-            "技術"
-          ],
-          "sourceExcerpt": "手元のPCでClaude Codeを動かしていると、PCがボトルネックになりがちです。クラウド環境に移行するための下準備として、AIが自分でアプリを動かして確認できるリポジトリの作り方を解説します。",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
-            "sourceRefs": [
-              "DevelopersIO"
-            ]
-          },
-          "facts": [
-            {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/ai-driven-dev-cloud-repository/",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-          "rankScore": 81,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "総合"
-          ],
-          "sourceExcerpt": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成するツールが「CLI Printing Press」です。 続きを読む...",
-          "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "GIGAZINE",
-            "sourceRefs": [
-              "GIGAZINE"
-            ]
-          },
-          "facts": [
-            {
-              "text": "GIGAZINE で確認",
-              "source_url": "https://gigazine.net/news/20261227&#45;cli&#45;printing&#45;press/",
-              "source_date": "2026-12-27"
-            },
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://gigazine.net/news/20261227-cli-printing-press/",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
-          "rankScore": 77,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "技術",
-            "はてブ 269件"
-          ],
-          "sourceExcerpt": "ケン @LBomOmzwA7p8hba みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？ と言うか自分が徐々にIT乗り遅れ中年みたいになってる 2026-12-23 11:08:21 ケン @LBomOmzwA7p8hba 21年末に株を始めるも才能が無かった為漫画を描き始める。ケアマネ兼漫画家。投稿している漫画は過去の体験を基に創作したフィクシ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://togetter.com/li/2790548",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
-          "rankScore": 75,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "技術",
-            "はてブ 399件"
-          ],
-          "sourceExcerpt": "年の瀬ですね。 あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 僕は特にAIの専門家というわけでもないのですが、なぜなのかな？ということを考えるに、濁流のような勢いになっている「AIの社会実装で未来は大きく変わる」という声に対して、カ...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
               "source_date": "2026-12-27"
             }
           ],
@@ -232,8 +140,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "国産 LLM「LLM-jp」を Mac にインストールして実行する手順",
@@ -257,33 +165,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "3回呼ぶAIエージェントの月額を検算する　DeepSeek・Qwen・GLMのキャッシュ明細の読み方",
-          "rankScore": 72,
-          "importance": "A",
-          "rankReasons": [
-            "AI"
-          ],
-          "sourceExcerpt": "パッチレビューをAIエージェントに1回依頼すると、裏側では「差分を読む → コメントを書く → 差分と突き合わせて検算する」という3回のモデル呼び出しが走ることがあります。 同じトークン実績・同じ単価表を使っているのに、エンジニアAの月額見積もりは 3.24ポイント、エンジニアBの見積もりは 9.72ポイント とちょうど3倍にズレる──実務で最もよく起きるバグです。 原因はシンプルで、スプレッドシートに calls_per_task 列",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/jinhan/articles/796f97623a4110",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "BIM 部材を 1 本に特定して資材を運び、到着後に色を切り替える（ローカル LLM × ROS2-TMS 3/7）",
@@ -307,48 +190,18 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "安全",
-            "技術",
-            "はてブ 14件"
-          ],
-          "sourceExcerpt": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にはカー […] The post AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html",
-              "source_date": "2026-12-27"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能",
-          "rankScore": 70,
+          "headline": "【 AI相場下落 】ABC経済研究所代表エコノミスト・熊野英生が考える『AI需要の今後』",
+          "rankScore": 68,
           "importance": "A",
           "rankReasons": [
             "AI",
-            "基盤",
             "総合"
           ],
-          "sourceExcerpt": "NanoHumanは2026年12月24日（木）、会議AI「SuperIntern（スーパーインターン）」の法人向けプラン「Enterprise」で、会議の記録を利用者のPCに自動保存し、クラウドからは自動削除する機能の提供を開始した。設定は管理者が組織全体にまとめて適用できる。アプリはMacとWindowsに対応する。",
+          "sourceExcerpt": "歯車が狂い始めている。前兆は株価下落にある。これまで株価上昇を牽引してきたAI関連銘柄が逆に相場の下落トレンドを後押ししている。従来、株価下落は、景気悪化の前兆になることが多かった。2027年の日本経済にとって、これが悪いシグナルなのかどう・・・",
           "sourceMetadata": {
             "topic": "総合",
             "sourceName": "マイナビニュース",
@@ -359,48 +212,51 @@
           "facts": [
             {
               "text": "マイナビニュース で確認",
-              "source_url": "https://news.mynavi.jp/techplus/article/20261227-5609261/",
+              "source_url": "https://news.mynavi.jp/techplus/article/20261227-5611702/",
               "source_date": "2026-12-27"
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "Asahi Linux Progress Linux 7.4",
-          "rankScore": 70,
+          "headline": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
+          "rankScore": 66,
           "importance": "A",
           "rankReasons": [
-            "基盤"
+            "安全",
+            "ゲーム"
           ],
-          "sourceExcerpt": "#",
+          "sourceExcerpt": "『勝利の女神：NIKKE』の公式PCランチャーにおいて、一部機能で使用しているドメインのひとつが、運営の管理下にないと明らかになった。なお現時点では、セキュリティ上の脅威は確認されていないという。",
           "sourceMetadata": {
-            "sourceName": "Hacker News（100pt以上）",
+            "topic": "ゲーム",
+            "sourceName": "AUTOMATON",
             "sourceRefs": [
-              "Hacker News（100pt以上）"
+              "AUTOMATON"
             ]
           },
           "facts": [
             {
-              "text": "Hacker News（100pt以上） で確認",
-              "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+              "text": "AUTOMATON で確認",
+              "source_url": "https://automaton-media.com/articles/newsjp/20261227-487361/",
               "source_date": "2026-12-27"
             }
           ],
           "implications": [],
-          "summaryStatus": "抜粋不足"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
-          "rankScore": 70,
+          "headline": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+          "rankScore": 65,
           "importance": "A",
           "rankReasons": [
             "AI",
             "技術",
-            "はてブ 77件"
+            "はてブ 13件"
           ],
-          "sourceExcerpt": "【読売新聞】 人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因だ。日常生活での活用",
+          "sourceExcerpt": "こんばんは、きんどうです。きんどう kindou.info はリニューアルに向けて準備を進めています。キッカケはいくつかあるんですが ・先週話題になりましたWebメディアのPVが全体的に落ちていってる件（Xトレンド） ・作家の氷堂リョージ先生のAI活用のポスト見ましてAI利用に興味を持った（ポスト） ・あとClaude codeの新...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "はてなブックマーク",
@@ -411,7 +267,129 @@
           "facts": [
             {
               "text": "はてなブックマーク で確認",
-              "source_url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+              "source_url": "https://kindou.info/27814.html",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "rankScore": 43,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "#",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://tinyapps.org/",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "[新機能]Snowflake の Cortex Agents で agent router を使って質問を複数の Agent に振り分けてみた",
+          "rankScore": 43,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "Cortex Agents の新機能「agent router」がプレビューになったので、売上と問い合わせの複数の Agent を振り分けながら試してみました。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/snowflake-cortex-agents-agent-router/",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+          "rankScore": 42,
+          "importance": "C",
+          "rankReasons": [],
+          "sourceExcerpt": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or som",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://news.ycombinator.com/item?id=51073273",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "まだ間に合う。年末の「ふるさと納税」 返礼品選びはお早めに",
+          "rankScore": 33,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "2026年も残すところあとわずか。今年の「ふるさと納税」はもう済ませたでしょうか。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/topic/2168385.html",
+              "source_date": "2026-12-27"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "Amazon初売りセール、1月3日から　5日間で福袋も",
+          "rankScore": 32,
+          "importance": "C",
+          "rankReasons": [
+            "技術"
+          ],
+          "sourceExcerpt": "Amazonは、年始セール「Amazon 初売り」を2027年1月3日9時から1月7日23時59分までの5日間にわたって開催します。テーマは「いい一年を、笑顔で始めよう。」で、カスタマーレビュー星3.5以上の商品を中心に、Amazonデバイスや日用品、食品・飲料などを特別価格で販売します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168136.html",
               "source_date": "2026-12-27"
             }
           ],
