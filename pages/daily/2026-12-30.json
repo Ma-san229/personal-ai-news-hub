@@ -1,0 +1,1020 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 前日までの注目記事｜2026-12-30",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "AIエージェントを活用した個人開発ソフトのリメイクと改善の振り返り",
+          "rankScore": 85,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "2026年は、Claude CodeやCodexといったAIエージェントの力を借りて、昔作ったソフトをリメイクしたり、普段使っている道具の使い勝手を改善したりした一年でした。 日本語入力システムのSekkaを作り直したのが9年ぶり。Javaで動くLinuxエミュレーター、Emulinに至っては、開発を再開するまでに20年以上たっていました。どちらも「いつか続きをやりたい」と思いつつ、作業量を考えると、なかなか手が出なかったものです。 毎",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/kiyoka/articles/retrospective-2026",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "AIエージェントの活用により、作業量の多さから放置されていた過去プロジェクトの再開発が進む可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "Claude CodeやCodexなどのAIエージェントを活用し、長年手が出せなかった日本語入力システムやJava製Linuxエミュレーターのリメイク、Emacs版Sumibiの改善などを進めた2026年の個人開発の取り組みが振り返られています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "Claude CodeやCodexなどのAIエージェントを活用し、昔作ったソフトのリメイクや道具の改善を実施した。",
+                "evidence": "2026年は、Claude CodeやCodexといったAIエージェントの力を借りて、昔作ったソフトをリメイクしたり、普段使っている道具の使い勝手を改善したりした一年でした。"
+              },
+              {
+                "text": "9年ぶりのSekka再構築や20年以上ぶりとなるLinuxエミュレーターEmulinの開発再開を果たした。",
+                "evidence": "日本語入力システムのSekkaを作り直したのが9年ぶり。Javaで動くLinuxエミュレーター、Emulinに至っては、開発を再開するまでに20年以上たっていました。"
+              },
+              {
+                "text": "Emacs版Sumibiで変換キーを押す手間を省き、iPhone版をApp Storeで公開した。",
+                "evidence": "毎日使っているEmacs版Sumibiでは、文章の区切りごとに変換キーを押す手間を省きました。夏にiPhone版をApp Storeで公開すると、今度は初め..."
+              }
+            ],
+            "technical": [
+              {
+                "text": "Claude CodeやCodexなどのAIエージェントを利用してソフトウェアのリメイクや機能改善を行った。",
+                "evidence": "2026年は、Claude CodeやCodexといったAIエージェントの力を借りて、昔作ったソフトをリメイクしたり、普段使っている道具の使い勝手を改善したりした一年でした。"
+              },
+              {
+                "text": "Emacs版Sumibiで文章の区切りごとに変換キーを押す手間を省く改修を行った。",
+                "evidence": "毎日使っているEmacs版Sumibiでは、文章の区切りごとに変換キーを押す手間を省きました。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "作業量の多さで開発が停滞していた個人プロジェクトをAI支援によって再開できるようになる可能性がある。",
+                "evidence": "どちらも「いつか続きをやりたい」と思いつつ、作業量を考えると、なかなか手が出なかったものです。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "AIエージェント",
+                "evidence": "Claude CodeやCodexといったAIエージェントの力を借りて"
+              },
+              {
+                "text": "Claude Code",
+                "evidence": "Claude CodeやCodexといったAIエージェントの力を借りて"
+              },
+              {
+                "text": "Codex",
+                "evidence": "Claude CodeやCodexといったAIエージェントの力を借りて"
+              },
+              {
+                "text": "Java",
+                "evidence": "Javaで動くLinuxエミュレーター、Emulinに至っては"
+              },
+              {
+                "text": "Linuxエミュレーター",
+                "evidence": "Javaで動くLinuxエミュレーター、Emulinに至っては"
+              },
+              {
+                "text": "Emacs",
+                "evidence": "毎日使っているEmacs版Sumibiでは"
+              }
+            ]
+          },
+          "reportedFact": "2026年にClaude CodeやCodexを活用してSekkaやEmulinなどの自作ソフトをリメイクした。",
+          "why_it_matters": "AIエージェントを用いた自作ソフトの再開発やツール改善の実践例を知るため。"
+        },
+        {
+          "headline": "金銭を扱うAIエージェント向けの外側安全設計",
+          "rankScore": 84,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "プロンプトインジェクションを前提に、権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。コード例とチェックリスト付き。",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/masquerade/books/40e4904146f490",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "AIエージェントに金銭処理を委託する際の安全ガードレール設計方針を整理できる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "プロンプトインジェクションを前提とし、AIの外側で権限や上限、許可リスト、人間承認、記録、即時停止を設計するための実務書について紹介されています。金銭を扱うAIエージェント向けのコード例やチェックリストが付属しています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "プロンプトインジェクションを前提としたAIの安全設計手法が提示されている。",
+                "evidence": "プロンプトインジェクションを前提に、権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。"
+              },
+              {
+                "text": "権限や上限、許可リスト、人間承認、記録、即時停止をAIの外側で設計する。",
+                "evidence": "権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。"
+              },
+              {
+                "text": "実装のためのコード例とチェックリストが付属している。",
+                "evidence": "コード例とチェックリスト付き。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計する。",
+                "evidence": "プロンプトインジェクションを前提に、権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "AIの外側で安全機構を設計することで、金銭を取り扱うエージェントのセキュリティ対策を実装できる可能性がある。",
+                "evidence": "AIエージェントにお金を触らせる前の安全設計"
+              }
+            ],
+            "actions": [
+              {
+                "text": "付属のコード例とチェックリストを確認して安全設計の項目を検証する。",
+                "evidence": "コード例とチェックリスト付き。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "AIエージェント",
+                "evidence": "AIエージェントにお金を触らせる前の安全設計"
+              },
+              {
+                "text": "プロンプトインジェクション",
+                "evidence": "プロンプトインジェクションを前提に"
+              },
+              {
+                "text": "許可リスト",
+                "evidence": "権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。"
+              }
+            ]
+          },
+          "reportedFact": "プロンプトインジェクションを前提に権限や即時停止等をAIの外側で設計する実務書がコード例やチェックリスト付きで示された。",
+          "why_it_matters": "AIエージェントによる金銭の取り扱いに必要な外側の安全対策やチェックリストを確認するため。"
+        },
+        {
+          "headline": "LambdaからS3 TablesのPutRows APIを検証した登壇レポート",
+          "rankScore": 83,
+          "importance": "S",
+          "rankReasons": [
+            "開発",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。重複排除やコミット時間などは注意が必要です。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/s3-tables-putrows-lambda/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "S3 Tablesへの直接書き込み処理を実装する際に、重複排除やコミット時間の影響を考慮する必要が生じる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "S3 Tablesに追加されたPutRows APIを用いてLambdaからデータを書き込む検証レポートです。新APIの挙動として重複排除やコミット時間に関する注意点が報告されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "S3 Tablesに新機能として直接書き込めるPutRows APIが追加された。",
+                "evidence": "S3 Tablesに直接書き込めるPutRows APIが追加されたのでLambdaからデータを送ってみた"
+              },
+              {
+                "text": "LambdaからPutRows APIを介してデータを送信する検証を行った。",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。"
+              },
+              {
+                "text": "PutRows APIの利用には重複排除やコミット時間への注意が必要とされる。",
+                "evidence": "重複排除やコミット時間などは注意が必要です。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "S3 Tablesに直接書き込みを行うPutRows APIが追加された。",
+                "evidence": "S3 Tablesに直接書き込めるPutRows APIが追加されたのでLambdaからデータを送ってみた"
+              },
+              {
+                "text": "LambdaからPutRows APIを実行してS3 Tablesにデータを送信する。",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "S3 Tablesへの書き込み処理を設計する際、重複排除やコミット時間を考慮した実装が必要になる可能性がある。",
+                "evidence": "重複排除やコミット時間などは注意が必要です。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "LambdaからPutRows APIを試す際に重複排除やコミット時間の挙動を確認する。",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。重複排除やコミット時間などは注意が必要です。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "S3 Tables",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。"
+              },
+              {
+                "text": "PutRows API",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。"
+              },
+              {
+                "text": "Lambda",
+                "evidence": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。"
+              }
+            ]
+          },
+          "reportedFact": "S3 Tablesに新しく追加されたPutRows APIをLambdaから検証した登壇内容が報告された。",
+          "why_it_matters": "LambdaからS3 Tablesの新APIを利用する際の注意点や検証結果を把握するため。"
+        },
+        {
+          "headline": "LLM推論コスト削減に向けたChiplet GPUとアナログAIチップの設計思想",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "2026年後半、大規模言語モデル（LLM）の推論コスト（Serving Cost）の削減は、AIサービスを持続可能にするための最大の技術課題となっています。従来のモノリシックなGPU設計がレチクル限界や歩留まりの壁に突き当たる中、半導体業界は「Chiplet（チップレット）...",
+          "sourceMetadata": {
+            "sourceName": "Qiita（タグ: LLM）",
+            "sourceRefs": [
+              "Qiita（タグ: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） で確認",
+              "source_url": "https://qiita.com/savor-speedup-dotage/items/84b2054a48450dc4226e",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "推論コスト削減やハードウェア選定において、ChipletやアナログAIチップなどのアーキテクチャの評価が求められる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "2026年後半において、LLMの推論コスト削減はAIサービス持続化の重要課題です。従来のモノリシックGPU設計が限界を迎える中、Chiplet最適化やアナログAIチップのアプローチが注目されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "LLMの推論コスト削減がAIサービス持続のための技術課題となっている",
+                "evidence": "大規模言語モデル（LLM）の推論コスト（Serving Cost）の削減は、AIサービスを持続可能にするための最大の技術課題となっています。"
+              },
+              {
+                "text": "従来のモノリシックGPU設計がレチクル限界や歩留まりの壁に直面している",
+                "evidence": "従来のモノリシックなGPU設計がレチクル限界や歩留まりの壁に突き当たる中"
+              },
+              {
+                "text": "Chiplet GPU最適化やアナログAIチップの設計思想が比較検討されている",
+                "evidence": "Chiplet GPU最適化とアナログAIチップの設計思想比較"
+              }
+            ],
+            "technical": [
+              {
+                "text": "従来のモノリシックGPU設計がレチクル限界と歩留まりの壁に突き当たっている",
+                "evidence": "従来のモノリシックなGPU設計がレチクル限界や歩留まりの壁に突き当たる中"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "従来のモノリシックなGPU設計に対してChipletなどのアプローチが模索されている",
+                "evidence": "従来のモノリシックなGPU設計がレチクル限界や歩留まりの壁に突き当たる中、半導体業界は「Chiplet（チップレット）"
+              }
+            ],
+            "impact": [
+              {
+                "text": "推論コスト削減に向けたハードウェアアーキテクチャの変更がサービス運用に影響を与える可能性がある",
+                "evidence": "大規模言語モデル（LLM）の推論コスト（Serving Cost）の削減は、AIサービスを持続可能にするための最大の技術課題となっています。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "LLM",
+                "evidence": "大規模言語モデル（LLM）"
+              },
+              {
+                "text": "Chiplet",
+                "evidence": "Chiplet（チップレット）"
+              },
+              {
+                "text": "GPU",
+                "evidence": "Chiplet GPU最適化"
+              },
+              {
+                "text": "アナログAIチップ",
+                "evidence": "アナログAIチップの設計思想比較"
+              }
+            ]
+          },
+          "reportedFact": "従来のモノリシックなGPU設計がレチクル限界や歩留まりの壁に突き当たっています。",
+          "why_it_matters": "LLM推論コストの削減課題と、それを解決する次世代ハードウェア設計の動向を把握できるためです。"
+        },
+        {
+          "headline": "tts-1提供終了やUsage and Cost規約変更など主要AI API変更情報",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "使っているモデルの提供終了や値上げ、把握できていますか？ 直近の期限は 2026-12-31（GPT-6 Astra for Law）です。 主要AI API（OpenAI / Claude / Gemini ほか）の仕様・価格・廃止・規約の変更を、 公式ドキュメントを出...",
+          "sourceMetadata": {
+            "sourceName": "Qiita（タグ: LLM）",
+            "sourceRefs": [
+              "Qiita（タグ: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） で確認",
+              "source_url": "https://qiita.com/aiapi_radar_news/items/75dbcdcd266c7eca3cd7",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "利用中のAPIモデルの廃止や規約変更に伴い、システムの移行作業や利用規約の見直しが必要になる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "tts-1の提供終了やUsage and Costの規約変更、2026年12月31日期限のGPT-6 Astra for Lawなど、OpenAI、Claude、Geminiの主要AI APIの仕様・価格・規約の変更情報がまとめられています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "tts-1の提供終了とUsage and Costの規約変更が実施される",
+                "evidence": "tts-1が提供終了、Usage and Costが規約変更"
+              },
+              {
+                "text": "GPT-6 Astra for Lawの期限が2026年12月31日に設定されている",
+                "evidence": "直近の期限は 2026-12-31（GPT-6 Astra for Law）です。"
+              },
+              {
+                "text": "OpenAIやClaude、Geminiなどの主要APIの仕様や価格変更が告知されている",
+                "evidence": "主要AI API（OpenAI / Claude / Gemini ほか）の仕様・価格・廃止・規約の変更を、 公式ドキュメントを出"
+              }
+            ],
+            "technical": [],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "利用中のAPIが提供終了や値上げの対象となっている場合、対応を迫られる可能性がある",
+                "evidence": "使っているモデルの提供終了や値上げ、把握できていますか？"
+              }
+            ],
+            "actions": [
+              {
+                "text": "使用しているモデルの提供終了や価格改定、規約変更の状況を確認する",
+                "evidence": "使っているモデルの提供終了や値上げ、把握できていますか？"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "tts-1",
+                "evidence": "tts-1が提供終了"
+              },
+              {
+                "text": "Usage and Cost",
+                "evidence": "Usage and Costが規約変更"
+              },
+              {
+                "text": "GPT-6 Astra for Law",
+                "evidence": "GPT-6 Astra for Law）です。"
+              },
+              {
+                "text": "OpenAI",
+                "evidence": "OpenAI / Claude / Gemini ほか"
+              },
+              {
+                "text": "Claude",
+                "evidence": "OpenAI / Claude / Gemini ほか"
+              },
+              {
+                "text": "Gemini",
+                "evidence": "OpenAI / Claude / Gemini ほか"
+              }
+            ]
+          },
+          "reportedFact": "tts-1が提供終了となり、GPT-6 Astra for Lawの直近期限が2026-12-31に設定されています。",
+          "why_it_matters": "直近で廃止されるモデルや規約変更の期限を把握し、サービス停止や規約違反を防ぐためです。"
+        },
+        {
+          "headline": "Google Workspace操作がMCP経由に原則移行、代替コネクタとgwscliの検証",
+          "rankScore": 79,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術"
+          ],
+          "sourceExcerpt": "2027年2月1日から、AIエージェントによるGoogle Workspaceの操作は原則GoogleのMCPサーバー経由になります。gwsの代わりになるclaude.aiコネクタとgwscliについて、必要な準備、使える環境、Claude Codeでの動きの違いをまとめました。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/google-workspace-ai-agent-mcp-terms-gws-migration/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "Google Workspaceを操作する既存のAIエージェント実装をMCPサーバーや新ツールへ改修する必要が生じる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "2027年2月1日よりAIエージェントからのGoogle Workspace操作が原則GoogleのMCPサーバー経由に変更されます。gwsの代替となるclaude.aiコネクタやgwscliの準備や挙動の違いが検証されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "2027年2月1日よりGoogle Workspaceの操作は原則MCP経由となる",
+                "evidence": "2027年2月1日から、AIエージェントによるGoogle Workspaceの操作は原則GoogleのMCPサーバー経由になります。"
+              },
+              {
+                "text": "gwsの代わりとしてclaude.aiコネクタとgwscliが利用可能である",
+                "evidence": "gwsの代わりになるclaude.aiコネクタとgwscliについて、必要な準備、使える環境"
+              },
+              {
+                "text": "Claude Codeでの動作の違いや必要な準備が検証されている",
+                "evidence": "Claude Codeでの動きの違いをまとめました。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "AIエージェントによる操作がGoogleのMCPサーバー経由に移行する",
+                "evidence": "AIエージェントによるGoogle Workspaceの操作は原則GoogleのMCPサーバー経由になります。"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "gwsの移行先としてclaude.aiコネクタやgwscliが存在しClaude Codeでの動きに違いがある",
+                "evidence": "gwsの代わりになるclaude.aiコネクタとgwscliについて、必要な準備、使える環境、Claude Codeでの動きの違いをまとめました。"
+              }
+            ],
+            "impact": [
+              {
+                "text": "AIエージェントによるGoogle Workspace操作の仕組みをMCPサーバー経由へ移行する必要がある",
+                "evidence": "AIエージェントによるGoogle Workspaceの操作は原則GoogleのMCPサーバー経由になります。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "gwsの代替となるclaude.aiコネクタやgwscliの必要な準備と使える環境を確認する",
+                "evidence": "gwsの代わりになるclaude.aiコネクタとgwscliについて、必要な準備、使える環境"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Google Workspace",
+                "evidence": "Google Workspace操作は原則MCP経由に"
+              },
+              {
+                "text": "MCP",
+                "evidence": "原則GoogleのMCPサーバー経由になります"
+              },
+              {
+                "text": "gws",
+                "evidence": "gwsの移行先となるコネクタ"
+              },
+              {
+                "text": "gwscli",
+                "evidence": "gwscliを試してみた"
+              },
+              {
+                "text": "Claude Code",
+                "evidence": "Claude Codeでの動きの違い"
+              },
+              {
+                "text": "AIエージェント",
+                "evidence": "AIエージェントからのGoogle Workspace操作"
+              }
+            ]
+          },
+          "reportedFact": "2027年2月1日からAIエージェントによるGoogle Workspaceの操作は原則GoogleのMCPサーバー経由になります。",
+          "why_it_matters": "2027年2月の仕様変更に向けて、gwsからの移行先や動作の違いを事前に把握できるためです。"
+        },
+        {
+          "headline": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "#",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "複数AIエージェントをローカルや自前サーバーでチーム稼働させる「OpenBot」登場",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "総合"
+          ],
+          "sourceExcerpt": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。 続きを読む...",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261229&#45;openbot/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "複数エージェントを一元的にチーム運用できることで、モデル使い分けに伴う作業履歴やファイルの分散課題を軽減できる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "OpenBotはローカルPC動作や自前サーバーでのセルフホストに対応した無料アプリである。Codex、Claude Code、Gemini、Grokなど多様なAIモデルと接続し、複数のエージェントをチームとして動かすことができる。複数のAIやコーディングエージェント併用時に生じるチャット履歴や作業ファイルの分散を防ぎ、作業をまとめて進めることを支援する。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "ローカルPC動作に加え自前サーバーでのセルフホストにも対応する無料アプリOpenBotが提供される。",
+                "evidence": "ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し"
+              },
+              {
+                "text": "CodexやClaude Code、Gemini、Grokなど多様なAIと接続して複数エージェントをチームとして動かせる。",
+                "evidence": "Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です"
+              },
+              {
+                "text": "複数AIやコーディングエージェントの使い分けによるチャット履歴や作業ファイルの分散を解消する。",
+                "evidence": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります"
+              }
+            ],
+            "technical": [
+              {
+                "text": "Codex・Claude Code・Gemini・Grokなど様々なAIモデルとの接続に対応。",
+                "evidence": "Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して"
+              },
+              {
+                "text": "ローカルPC実行および自前サーバーでのセルフホスト運用に対応。",
+                "evidence": "ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "複数のAIやエージェント利用時に作業ファイルやチャット履歴が分散せず作業が進めやすくなる可能性がある。",
+                "evidence": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります"
+              }
+            ],
+            "actions": [
+              {
+                "text": "ローカルPCや自前サーバー上でOpenBotの動作を検証する。",
+                "evidence": "ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "OpenBot",
+                "evidence": "複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です"
+              },
+              {
+                "text": "セルフホスト",
+                "evidence": "ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し"
+              },
+              {
+                "text": "AIエージェント",
+                "evidence": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」"
+              },
+              {
+                "text": "Codex",
+                "evidence": "Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して"
+              },
+              {
+                "text": "Claude Code",
+                "evidence": "Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して"
+              },
+              {
+                "text": "Gemini",
+                "evidence": "Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して"
+              }
+            ]
+          },
+          "reportedFact": "OpenBotはローカルPCでの動作や自前サーバーでのセルフホストに対応し、多様なAIと接続して複数エージェントをチームとして動かせる無料アプリである。",
+          "why_it_matters": "複数AIの使い分けで生じる履歴やファイルの分散を防ぎ、ローカル環境や自前サーバーで統合管理するツールの選択肢を知るため。"
+        },
+        {
+          "headline": "MetaのパーソナルAI「Muse」が他者連携へ拡張、AI同士で予定調整する新機能発表",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Metaは12月22日、目標に向けた支援やタスクの代行を行うパーソナルAIエージェント『Muse』について、新機能「Muse Network」と共有スペースを発表しました。これまで個人の支援にとどまっていた『Muse』を […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/29/iphone-news/3217360.php",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "AI同士が通信して予定調整などを代行することにより、スケジュール管理などの日常業務コストが削減される可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "Metaは目標支援やタスク代行を行うパーソナルAIエージェントMuseの新機能として、Muse Networkと共有スペースを発表した。従来は個人の支援にとどまっていたMuseを拡張し、AI同士をつなぐことで予定調整を任せられるようにするほか、他者との連携やスペース共有を可能にする。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "MetaがパーソナルAIエージェントMuseの新機能Muse Networkと共有スペースを発表した。",
+                "evidence": "Metaは12月22日、目標に向けた支援やタスクの代行を行うパーソナルAIエージェント『Muse』について、新機能「Muse Network」と共有スペースを発表しました"
+              },
+              {
+                "text": "AI同士をつなぐことで予定調整を任せられるようになる。",
+                "evidence": "AI同士をつないで予定調整を任せる「Muse Network」"
+              },
+              {
+                "text": "個人支援にとどまっていた機能を他者連携やスペース共有へと拡張する。",
+                "evidence": "MetaのパーソナルAI『Muse』が他者との連携やスペース共有へ拡張"
+              }
+            ],
+            "technical": [
+              {
+                "text": "AI同士を接続して予定調整などのタスクを連携代行する機能。",
+                "evidence": "AI同士をつないで予定調整を任せる「Muse Network」"
+              },
+              {
+                "text": "他者との連携を可能にする共有スペース機能。",
+                "evidence": "新機能「Muse Network」と共有スペースを発表しました"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "個人の支援にとどまっていた従来の形態から、他者との連携やスペース共有へと機能が拡張された。",
+                "evidence": "これまで個人の支援にとどまっていた『Muse』を"
+              }
+            ],
+            "impact": [
+              {
+                "text": "AI同士の連携により予定調整などの調整タスクをエージェントへ委任できるようになる可能性がある。",
+                "evidence": "AI同士をつないで予定調整を任せる「Muse Network」"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "Muse Network",
+                "evidence": "AI同士をつないで予定調整を任せる「Muse Network」"
+              },
+              {
+                "text": "Muse",
+                "evidence": "目標に向けた支援やタスクの代行を行うパーソナルAIエージェント『Muse』"
+              },
+              {
+                "text": "パーソナルAIエージェント",
+                "evidence": "目標に向けた支援やタスクの代行を行うパーソナルAIエージェント『Muse』"
+              },
+              {
+                "text": "共有スペース",
+                "evidence": "新機能「Muse Network」と共有スペースを発表しました"
+              }
+            ]
+          },
+          "reportedFact": "Metaは目標に向けた支援やタスク代行を行うパーソナルAIエージェントMuseの新機能としてMuse Networkと共有スペースを発表した。",
+          "why_it_matters": "個人のタスク代行からAI同士の自律的な連携へと進展するパーソナルAIエージェントの最新動向を把握するため。"
+        },
+        {
+          "headline": "新たなSteam放置RPG『TBC: Task Bar Chronicle』発表、来年1月12日配信へ。『タスクバーヒーロー』開発元の初パブリッシング作品",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "Nugem Studioは12月29日、Newcore Gamesが手がける放置型RPG『TBC: Task Bar Chronicle』を発表した。",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "AUTOMATON",
+            "sourceRefs": [
+              "AUTOMATON"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AUTOMATON で確認",
+              "source_url": "https://automaton-media.com/articles/newsjp/20261229-487750/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "Claudeアプリの端末情報収集コード削除",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 214件"
+          ],
+          "sourceExcerpt": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "はてなブックマーク",
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "デスクトップアプリを利用する開発者は導入されているバージョンやプライバシー関連の修正状況を確認する必要があるかもしれない。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AnthropicはClaudeデスクトップアプリにおいて事前説明なく端末情報を収集していたテストを終了し、関連コードを削除したバージョン20.3155.2を配信しました。外部開発者からの指摘を受けたもので、対象は個人向けプラン利用者の10％未満であり、収集したデータの削除も進められています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "端末情報収集の不正利用防止テストを終了し関連コードを削除したバージョン20.3155.2を配信した",
+                "evidence": "「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。"
+              },
+              {
+                "text": "外部開発者の指摘を受けた措置で対象は個人向けプラン利用者の10％未満だった",
+                "evidence": "外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。"
+              },
+              {
+                "text": "コードが必要範囲を超えていたと認め収集データの削除を進めている",
+                "evidence": "同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "端末情報を収集する関連コードを削除したバージョン20.3155.2が配信された",
+                "evidence": "関連コードを削除したバージョン20.3155.2を配信した。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "個人向けプラン利用者は収集対象に含まれていた可能性を考慮する必要があるかもしれない",
+                "evidence": "対象は個人向けプラン利用者の10％未満だった。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "アプリのバージョンが20.3155.2以降に更新されているか確認する",
+                "evidence": "関連コードを削除したバージョン20.3155.2を配信した。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Claude",
+                "evidence": "「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し"
+              },
+              {
+                "text": "デスクトップアプリ",
+                "evidence": "「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し"
+              },
+              {
+                "text": "バージョン20.3155.2",
+                "evidence": "関連コードを削除したバージョン20.3155.2を配信した。"
+              }
+            ]
+          },
+          "reportedFact": "AnthropicはClaudeデスクトップアプリで事前説明なしに端末情報を収集するテストを終了し関連コードを削除したバージョン20.3155.2を配信した。",
+          "why_it_matters": "未公表の端末情報収集モジュールの削除と経緯説明が公式に行われたため。"
+        },
+        {
+          "headline": "Anthropic removes Claude feature that silently scanned your devices",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "#",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "#",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "佐藤優が薦める年末年始に読むべき5冊。斎藤幸平の新刊、アメリカの裏側、AIの未来…思考の枠組みを点検せよ",
+          "rankScore": 70,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "ビジネス"
+          ],
+          "sourceExcerpt": "年末年始に佐藤さんが薦める5冊を紹介します。AIの進化で世界が揺れる今、必要なのは社会の構造を根本的に見極める哲学的な理解力と、既成の枠組みやルールに縛られない多角的視点=自由な知性だと佐藤さんは話します。",
+          "sourceMetadata": {
+            "topic": "ビジネス",
+            "sourceName": "BusinessInsiderJapan",
+            "sourceRefs": [
+              "BusinessInsiderJapan"
+            ]
+          },
+          "facts": [
+            {
+              "text": "BusinessInsiderJapan で確認",
+              "source_url": "https://www.businessinsider.jp/article/2612-sato-masaru-new-year-book-recommendations/",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "Claude Desktopの事前説明なしテスト終了とデータ削除",
+          "rankScore": 69,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+              "source_date": "2026-12-29"
+            }
+          ],
+          "implications": [
+            {
+              "text": "アプリのバックグラウンド処理やプライバシー保護方針について確認が必要となるかもしれない。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AnthropicはClaude Desktopアプリにおいてユーザーに事前説明なく実施していた不正利用対策テストの経緯を説明しました。このテストは終了し、これまでに収集されたデータは削除される予定です。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "事前説明無く行っていたテストについて経緯を説明した",
+                "evidence": "ユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。"
+              },
+              {
+                "text": "Claude Desktopアプリで不正利用対策のためにテストが行われていた",
+                "evidence": "「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていた"
+              },
+              {
+                "text": "テストを終了し収集したデータは削除するとしている",
+                "evidence": "テストを終了し、収集したデータは削除するとしている。"
+              }
+            ],
+            "technical": [],
+            "comparison": [],
+            "impact": [],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "Claude Desktop",
+                "evidence": "「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていた"
+              },
+              {
+                "text": "不正利用対策",
+                "evidence": "不正利用対策のためにユーザーに事前説明無くテストを行なっていた"
+              },
+              {
+                "text": "Anthropic",
+                "evidence": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて"
+              }
+            ]
+          },
+          "reportedFact": "AnthropicはClaude Desktopアプリでユーザーに事前説明なく行っていた不正利用対策テストを終了しデータを削除するとしている。",
+          "why_it_matters": "同意なしにシステム情報が収集されていたテストの中止とデータ削除が発表されたため。"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ],
+  "summarizedBy": "gemini-3.8-flash"
+}
