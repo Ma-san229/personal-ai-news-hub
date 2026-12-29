@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-29</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-29</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-29</guid><description>15記事 / AI要約 0件
 AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big&amp;amp;#45;arrow&amp;amp;#45;on&amp;amp;#45;the&amp;amp;#45;screen」（AI要約未生成）
-AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件（AI要約未生成）
-Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計（AI要約未生成）
-DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude（AI要約未生成）
-Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限（AI要約未生成）</description></item>
+AWS Ops Agent の GitHub 連携エラーは AWS 側の不具合だった ～修正済みなので登録し直せば使える～（AI要約未生成）
+これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博（AI要約未生成）
+AWS re:Invent 2026 参加レポート【AI エージェント編】（AI要約未生成）
+InformaticaのAI「CLAIRE」で何ができる？ 日本での利用に備えて、フレクトで検証したいことを整理してみた（AI要約未生成）</description></item>
 <item><title>技術ニュース 2026-12-28</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-28</guid><description>15記事 / AI要約 0件
 [レポート] AWS Quick で社内のあらゆるデータソースに 1 つの AI アシスタントから接続する — PGA Tour の活用事例 #AWSreInvent（AI要約未生成）
 無料ローカルLLMだけで『自然言語→バックテスト』は動くか、OSSトレーディングエージェントVibe-Tradingで試した（AI要約未生成）

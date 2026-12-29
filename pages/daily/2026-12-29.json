@@ -41,7 +41,7 @@
           "summaryReason": "HTTP_503"
         },
         {
-          "headline": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+          "headline": "AWS Ops Agent の GitHub 連携エラーは AWS 側の不具合だった ～修正済みなので登録し直せば使える～",
           "rankScore": 83,
           "importance": "S",
           "rankReasons": [
@@ -69,119 +69,13 @@
           "summaryReason": "HTTP_503"
         },
         {
-          "headline": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
-          "rankScore": 82,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScript で組めるルーティング・予算キャッ",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
-              "source_date": "2026-12-28"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
-        },
-        {
-          "headline": "DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude",
-          "rankScore": 82,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "CLIベースのAIコーディングエージェントを日常の開発に組み込むと、長時間のコード生成やリファクタリングを走らせたまま席を離れる場面が必ず出てきます。その際、手元のスマートフォンから進捗を確認して次のコマンドを承認したいものの、ローカルのソースコードやシェル権限を外部のクラウド中継サーバーへ預ける設計には踏み切りにくいのが実情です。 オープンソースのコミュニティクライアントであるDSH Goは、この課題に対して「ローカル実行」「暗号化L",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/boluoji/articles/d82268ccc6a9d8",
-              "source_date": "2026-12-28"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限",
-          "rankScore": 80,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "投稿 Dify 三昧：【リリース情報】Dify v1.21.1：Claude Code・Codex からのアプリ構築、Point and Talk、MCP のアクセス権限 は DENET 技術ブログ に最初に表示されました。",
-          "sourceMetadata": {
-            "sourceName": "DENET 技術ブログ",
-            "sourceRefs": [
-              "企業テックブログRSS（yamadashy）",
-              "DENET 技術ブログ"
-            ]
-          },
-          "facts": [
-            {
-              "text": "DENET 技術ブログ で確認",
-              "source_url": "https://blog.denet.co.jp/dify-043/",
-              "source_date": "2026-12-28"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "脆弱性診断AIエージェント「aka」を内製して分かったこと",
-          "rankScore": 80,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "安全"
-          ],
-          "sourceExcerpt": "STORESで開発し、社内で運用している脆弱性診断のAIエージェント「aka」の仕組みを紹介します。使い捨ての開発環境での攻撃による検証、攻撃の成否を判定する方法、作業ごとのモデルの使い分け、運用の状況と課題をまとめました。",
-          "sourceMetadata": {
-            "sourceName": "STORES Product Blog",
-            "sourceRefs": [
-              "企業テックブログRSS（yamadashy）",
-              "STORES Product Blog"
-            ]
-          },
-          "facts": [
-            {
-              "text": "STORES Product Blog で確認",
-              "source_url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
-              "source_date": "2026-12-28"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
           "headline": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
-          "rankScore": 79,
-          "importance": "A",
+          "rankScore": 81,
+          "importance": "S",
           "rankReasons": [
             "AI",
             "技術",
-            "はてブ 207件"
+            "はてブ 842件"
           ],
           "sourceExcerpt": "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し...",
           "sourceMetadata": {
@@ -199,30 +93,30 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "[レポート] 業界特化の AI ワークスペース「AWS Quick for industries」と 3M の 90 日間の導入事例 #AWSreInvent",
-          "rankScore": 78,
-          "importance": "A",
+          "headline": "AWS re:Invent 2026 参加レポート【AI エージェント編】",
+          "rankScore": 80,
+          "importance": "S",
           "rankReasons": [
             "AI",
-            "基盤",
-            "技術"
+            "基盤"
           ],
-          "sourceExcerpt": "AWS Quick for industries は、金融やライフサイエンスなど 7 業界向けのエージェント、スキル、コネクタを提供する新機能（プレビュー）です。コードを書かずに設定できる業界別テンプレートと、3M が AWS Quick を 90 日で物流業務に展開した事例を re:Invent 2026 のセッションから紹介します。",
+          "sourceExcerpt": "こんにちは、PKSHA Technology でソフトウェアエンジニアをしている成川（@eve_n）です。普段は、AI エージェントと、エージェントに渡すコンテキストの基盤を開発しています。 2026 年 11 月 30 日から 12 月 4 日まで、ラスベガスで開かれた AWS re:Invent 2026 に参加しました。この記事では、現地の様子と、印象に残ったセッションを紹介します。 AWS re:Invent は、AWS（Ama",
           "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
+            "sourceName": "PKSHA",
             "sourceRefs": [
-              "DevelopersIO"
+              "PKSHA",
+              "企業テックブログRSS（yamadashy）",
+              "PKSHAテックブログ のフィード"
             ]
           },
           "facts": [
             {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/20261228-reinvent2026-biz220/",
+              "text": "PKSHA で確認",
+              "source_url": "https://zenn.dev/pksha/articles/aws-reinvent-2026-ai-agent",
               "source_date": "2026-12-28"
             }
           ],
@@ -284,34 +178,6 @@
           "summaryReason": "PROVIDER_STOP"
         },
         {
-          "headline": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
-          "rankScore": 73,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "技術",
-            "はてブ 127件"
-          ],
-          "sourceExcerpt": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&#x26;utm_medium=twitter&#x26;utm_source=buffer",
-              "source_date": "2026-12-28"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
           "headline": "FastAPI now supports MCP (powered by FastMCP)",
           "rankScore": 72,
           "importance": "A",
@@ -363,42 +229,66 @@
           "summaryReason": "PROVIDER_STOP"
         },
         {
-          "headline": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
-          "rankScore": 71,
+          "headline": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その1）結論と全体像",
+          "rankScore": 72,
           "importance": "A",
           "rankReasons": [
-            "AI",
-            "開発",
-            "技術",
-            "はてブ 22件"
+            "AI"
           ],
-          "sourceExcerpt": "",
+          "sourceExcerpt": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第2回は、オープンソースの AI ペンテストツール Strix の診断エンジンで、4本に分けています。その1では結論と全体像を、その2では起動してから検出が始まるまでの流れを、その3では何を検出し、何を報告するかを、その4では Claude Code などから Strix を呼び出すためのスキルを",
           "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
+            "sourceName": "Zenn（トピック: LLM）",
             "sourceRefs": [
-              "はてなブックマーク"
+              "Zenn（トピック: LLM）"
             ]
           },
           "facts": [
             {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/zuck3r/articles/a22b4661363d77",
               "source_date": "2026-12-28"
             }
           ],
           "implications": [],
-          "summaryStatus": "抜粋不足"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
-          "headline": "『ChatGPT』がカメラ映像と画面共有のリアルタイム会話に対応。iOS・AndroidのPlus以上で利用可能に",
+          "headline": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "Claude CodeのスキルをAI自身に改善させる仕組み はじめに Claude Code のスキル（SKILL.md）を使っていると、こんな場面がありませんか？ 会話の中で注意したのに、次のチャットでまた同じ間違いをする 「直しておいて」と頼むと、SKILL.md...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "新AIモデル『Gemini Helium』が『Gemini』アプリ全ユーザーに登場。出力トークン40％以上削減、検索のAIモードはAI Pro・Ultra向け",
           "rankScore": 70,
           "importance": "A",
           "rankReasons": [
             "AI",
             "端末"
           ],
-          "sourceExcerpt": "OpenAIは12月18日、新たな音声モデル『GPT-Live-1.2』を発表しました。『ChatGPT』の音声会話で聞く・話すにくわえて「見る」を同時に処理できるようになり、スマートフォンのカメラ映像や画面を見せながら […]",
+          "sourceExcerpt": "Googleは12月19日（現地時間12月18日）、高速かつ低コストで大量の処理や日常の作業をこなす新AIモデル『Gemini Helium』を発表しました。『Gemini』アプリの全ユーザーをはじめ、『Google 検 […]",
           "sourceMetadata": {
             "topic": "端末",
             "sourceName": "AppBank",
@@ -409,7 +299,116 @@
           "facts": [
             {
               "text": "AppBank で確認",
-              "source_url": "https://www.appbank.net/2026/12/28/iphone-news/3218102.php",
+              "source_url": "https://www.appbank.net/2026/12/28/iphone-news/3218120.php",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+          "rankScore": 68,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+          "rankScore": 64,
+          "importance": "B",
+          "rankReasons": [
+            "AI",
+            "技術"
+          ],
+          "sourceExcerpt": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "自作 IME に切り替えた",
+          "rankScore": 55,
+          "importance": "B",
+          "rankReasons": [
+            "技術",
+            "はてブ 144件"
+          ],
+          "sourceExcerpt": "まず先に書いておくとこの自作 IME は残念ながら OSS としては公開せず自分専用です。そもそも IME は個々人が好きに作ればいいと思ってるからです。 さて、自分は長年 ATOK ユーザーなのですが、正直に言って変換結果が残念なことが多いなと感じていました。ただ他になにかいいのがあるわけではないので、正直に言うと...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://voluntas.ghost.io/jisaku-ime/",
+              "source_date": "2026-12-28"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "LINE MUSICに不正アクセス　“使っていない人”も被害",
+          "rankScore": 46,
+          "importance": "B",
+          "rankReasons": [
+            "技術",
+            "はてブ 25件"
+          ],
+          "sourceExcerpt": "LINEヤフーは28日、音楽配信サービス「LINE MUSIC」のWeb版アプリに対する不正ログインが発生し、12月13〜14日にかけて一部ユーザーの情報が第三者に閲覧された可能性があると発表した。影響を受けたユーザー数は日本で約1,200人、国外で約14,000人。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ImpressWatch",
+            "sourceRefs": [
+              "ImpressWatch",
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ImpressWatch で確認",
+              "source_url": "https://www.watch.impress.co.jp/docs/news/2168675.html",
               "source_date": "2026-12-28"
             }
           ],
