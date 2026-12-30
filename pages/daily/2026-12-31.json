@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 前日までの注目記事｜2026-12-31",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "OSSノートツール「Open Notebook」の登場",
+          "rankScore": 86,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "OSS",
+            "総合"
+          ],
+          "sourceExcerpt": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261230&#45;open&#45;notebook/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [
+            {
+              "text": "ローカル環境で好きなAIモデルを用いてノート環境を運用できるようになる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "GoogleのNotebookLMはクラウド限定のためローカル環境で好きなモデルと組み合わせられません。",
+                "evidence": "クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。"
+              },
+              {
+                "text": "セルフホスト型OSSツール「Open Notebook」は自前PCやサーバー上で動作します。",
+                "evidence": "自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」"
+              },
+              {
+                "text": "Ollamaなど20以上のAIプロバイダーに対応し、無料で利用可能です。",
+                "evidence": "手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」"
+              }
+            ],
+            "technical": [
+              {
+                "text": "手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応しています。",
+                "evidence": "手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」"
+              },
+              {
+                "text": "自前のPCやサーバー上で動かせるセルフホスト型アーキテクチャを採用しています。",
+                "evidence": "自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "NotebookLMはクラウド上でのみ動作しますが、Open Notebookは自前PCやサーバー上で動かせます。",
+                "evidence": "クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で"
+              }
+            ],
+            "impact": [
+              {
+                "text": "ローカル環境で好きなAIモデルと組み合わせたノート環境を構築できるようになる可能性があります。",
+                "evidence": "ローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」"
+              }
+            ],
+            "actions": [
+              {
+                "text": "Open Notebookを実際に構築して動作を確認します。",
+                "evidence": "無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Open Notebook",
+                "evidence": "無料のオープンソース代替ツール「Open Notebook」"
+              },
+              {
+                "text": "Ollama",
+                "evidence": "手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した"
+              },
+              {
+                "text": "Gemini Notebook",
+                "evidence": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」"
+              },
+              {
+                "text": "NotebookLM",
+                "evidence": "Googleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが"
+              }
+            ]
+          },
+          "reportedFact": "「Open Notebook」は自前のPCやサーバー上で動かせるセルフホスト型で、Ollamaなど20以上のAIプロバイダーに対応した無料のオープンソースツールです。",
+          "why_it_matters": "クラウド限定ツールに依存せず、セルフホストで好みのAIモデルを組み合わせたノート環境を構築できるためです。"
+        },
+        {
+          "headline": "gpt-6.3-astra APIの運用コスト対策",
+          "rankScore": 81,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。 ただしエンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。この記事では、Prompt Caching 前提でのコスト構造と、BeatAPI を使って公式APIの 1/4",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [
+            {
+              "text": "長時間連続稼働エージェントにおけるトークン費用の増大を防ぎつつ安全に運用できる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "gpt-6.3-astraで24時間の自動ループ稼働が可能になり、応答速度が約25%向上しました。",
+                "evidence": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。"
+              },
+              {
+                "text": "放置によるトークン代の急増事故が懸念点として挙げられています。",
+                "evidence": "エンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。"
+              },
+              {
+                "text": "Prompt CachingやBeatAPIを活用したコスト対策と切り替え手順が整理されています。",
+                "evidence": "Prompt Caching 前提でのコスト構造と、BeatAPI を使って公式APIの 1/4単価（75%オフ）・従量課金で安全に運用する手順を整理します。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "音声・動画ネイティブ理解やBlender／Three.js 3Dレンダリングを自動ループで実行できます。",
+                "evidence": "音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり"
+              },
+              {
+                "text": "24時間連続動作時はシステムプロンプトや設計書、ログ履歴を毎回再送します。",
+                "evidence": "24時間連続で動くエージェントでは、毎回システムプロンプト・設計書・ログ履歴を再送するため"
+              },
+              {
+                "text": "応答速度が約25%向上しています。",
+                "evidence": "応答速度も約25%速くなりました。"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "BeatAPIを使うことで公式APIの1/4単価（75%オフ）になります。",
+                "evidence": "BeatAPI を使って公式APIの 1/4単価（75%オフ）・従量課金で安全に運用する手順を整理します。"
+              }
+            ],
+            "impact": [
+              {
+                "text": "トークン代の高騰事故を回避しながらPersistentエージェントを運用できる可能性があります。",
+                "evidence": "Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替"
+              }
+            ],
+            "actions": [
+              {
+                "text": "Prompt Caching前提のコスト構造とBeatAPIによる運用手順を確認します。",
+                "evidence": "Prompt Caching 前提でのコスト構造と、BeatAPI を使って公式APIの 1/4単価（75%オフ）・従量課金で安全に運用する手順を整理します。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "gpt-6.3-astra",
+                "evidence": "gpt-6.3-astra で 24時間 Persistent Mode や"
+              },
+              {
+                "text": "Persistent Mode",
+                "evidence": "24時間 Persistent Mode や 音声・動画ネイティブ理解"
+              },
+              {
+                "text": "Prompt Caching",
+                "evidence": "Prompt Caching 前提でのコスト構造と"
+              },
+              {
+                "text": "BeatAPI",
+                "evidence": "BeatAPI を使って公式APIの 1/4単価（75%オフ）"
+              },
+              {
+                "text": "Three.js",
+                "evidence": "Blender / Three.js 3Dレンダリング を自動ループで回せるようになり"
+              },
+              {
+                "text": "Blender",
+                "evidence": "Blender / Three.js 3Dレンダリング を自動ループで回せるようになり"
+              }
+            ]
+          },
+          "reportedFact": "gpt-6.3-astraで24時間Persistent Modeや3Dレンダリングの自動ループが可能になり応答速度が約25パーセント向上しました。",
+          "why_it_matters": "エージェント運用時のトークンコスト事故を防ぐためのキャッシュ試算やAPI切り替え手法が整理されているためです。"
+        },
+        {
+          "headline": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+          "rankScore": 80,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "総合"
+          ],
+          "sourceExcerpt": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261230&#45;google&#45;gemini&#45;attack/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
+          "rankScore": 76,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け はじめに：Local LLMに夢を見たい Local LLMに、少し夢を見ています。 この記事は、CPUだけで個人が気軽に動かすLocal LLMの入門記事ではありません。企業がGPUサーバーや推論基...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+          "rankScore": 75,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 263件"
+          ],
+          "sourceExcerpt": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "はてなブックマーク",
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
+          "rankScore": 75,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術"
+          ],
+          "sourceExcerpt": "「AI駆動開発実践ガイドブック」を読んでみた：現場SEの本音 はじめに デジタル庁が AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」 を公表しました。 本文では概要を紹介しますが、適用範囲や入力情報の分類、責任体制、チェックリストの詳細...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "実装はローカルLLM、レビューは別モデルで15本のPRを自動マージした設計と事故の記録",
+          "rankScore": 75,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "ブラウザで遊ぶ神経衰弱「Memory」を、AIエージェントに仕様書から任せて作りました。 実装はMacで動くローカルLLM、レビューは別のモデル、マージは機械的な条件で判定しています。 人が決めたのは「神経衰弱を作る」というテーマです。 仕様書も、進行役のエージェントがPRとして起こしました。 結果は次のとおりです。 15本は、仕様書のPRと、マージ規則を変えたPRを含まない数です。 指摘は重い順にBLOCKER、MAJOR、MINOR",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/knwg_s05/articles/1bc99fd4af754a",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "AI時代に需要が高まるサイバーセキュリティ職。年収の中央値は約2110万円、求められる経験と資格は？",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "安全",
+            "ビジネス"
+          ],
+          "sourceExcerpt": "どんなサイバーセキュリティの仕事を探すべきでしょうか。需要の高い職種、雇用主が求めるもの、役立つ経験と資格、得られる年収を紹介します。",
+          "sourceMetadata": {
+            "topic": "ビジネス",
+            "sourceName": "BusinessInsiderJapan",
+            "sourceRefs": [
+              "BusinessInsiderJapan"
+            ]
+          },
+          "facts": [
+            {
+              "text": "BusinessInsiderJapan で確認",
+              "source_url": "https://www.businessinsider.jp/article/2612-cybersecurity-jobs-tech-ai-skills-training-salaries-career-paths/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "『ゼンゼロ』今後登場する8人の新キャラクターが一挙公開！四大AI「Ghost」の人間体らしき姿も",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "Game*Spark",
+            "sourceRefs": [
+              "Game*Spark"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Game*Spark で確認",
+              "source_url": "http://www.gamespark.jp/article/2026/12/30/176640.html",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "[レポート] Amazon Bedrock AgentCore で AI エージェントを本番運用するベストプラクティスと Nasdaq の事例 #AWSreInvent",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "AI エージェントを本番で動かすときに必要な、共通基盤、権限の制限、ツールの管理、コンテキストの渡し方、評価の 5 項目を Amazon Bedrock AgentCore の機能と対応付けて解説します。約 10,000 人が使い、9,000 のエージェントが作られた Nasdaq の AI プラットフォームの事例も紹介します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/20261230-aws-reinvent-2026-aim212/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 62件"
+          ],
+          "sourceExcerpt": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "ITmedia",
+            "sourceRefs": [
+              "はてなブックマーク",
+              "ITmedia"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ITmedia で確認",
+              "source_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "文字起こしが月額0円で無制限。本体39,800円のAIボイスレコーダー『Comu Action Pro』が『家電批評』年間1位",
+          "rankScore": 70,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Comuの日本代理店である株式会社YScopeは12月24日、AIボイスレコーダー『Comu Action Pro』が、晋遊舎の家電専門誌『家電批評』の年間総括企画「家電批評ベストバイ・オブ・ザ・イヤー2026」でAIボ […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/30/goods-books/3218833.php",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "美少女アンドロイドの脇の下と太ももの中身を修理！フェティッシュなADV『D1AL+ogue : Hardwire』12月開発日誌の修理アニメまとめが必見",
+          "rankScore": 69,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "Game*Spark",
+            "sourceRefs": [
+              "Game*Spark"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Game*Spark で確認",
+              "source_url": "http://www.gamespark.jp/article/2026/12/30/176635.html",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "[アップデート] AWSアカウントに支払いしきい値 (Payment Threshold) が追加されました",
+          "rankScore": 69,
+          "importance": "A",
+          "rankReasons": [
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "みなさんの期待とは異なる機能なのでご注意ください",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/aws-account-payment-threshold/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "Anthropic、『Claude Desktop』の端末情報収集テストを停止しデータ削除へ",
+          "rankScore": 69,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Anthropicは、2026年12月27日まで『Claude Desktop』で行った不正防止テストを停止したと説明しました。端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。PCM […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/30/iphone-news/3218888.php",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ],
+  "summarizedBy": "gemini-3.8-flash"
+}

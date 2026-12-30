@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-30</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</guid><description>15記事 / AI要約 6件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 2件
+OSSノートツール「Open Notebook」の登場：GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。
+gpt-6.3-astra APIの運用コスト対策：gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。
+Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出（AI要約未生成）
+Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け（AI要約未生成）
+海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-30</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</guid><description>15記事 / AI要約 6件
 AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年（AI要約未生成）
 AIエージェントを活用した個人開発ソフトのリメイクと改善の振り返り：Claude CodeやCodexなどのAIエージェントを活用し、長年手が出せなかった日本語入力システムやJava製Linuxエミュレーターのリメイク、Emacs版Sumibiの改善などを進めた2026年の個人開発の取り組みが振り返られています。
 LambdaからS3 TablesのPutRows APIを検証した登壇レポート：S3 Tablesに追加されたPutRows APIを用いてLambdaからデータを書き込む検証レポートです。新APIの挙動として重複排除やコミット時間に関する注意点が報告されています。
@@ -172,10 +178,4 @@ Joint statement on transition to post-quantum cryptography（AI要約未生成�
 Amazon がオープンウェイトの Ergo を公開など、12/2 の AI ニュース（AI要約未生成）
 3年運用したAWS開発環境、そのリソースそろそろ消していいですか？（AI要約未生成）
 ゲーミングPC(Windows11 + Radeon + 32GBメモリ)でローカルLLMはどこまで動かせるのか（AI要約未生成）
-HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-12-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-01</guid><description>5記事 / AI要約 0件
-quantGAIクオンツプラットフォームの更新日記-2026-11-29～30（AI要約未生成）
-Cursor が Grok Build に名称変更など、12/1 の AI ニュース（AI要約未生成）
-SB OAI Japan Advent Calendar 2026｜公開予定と見どころ（AI要約未生成）
-ABEJA Tech Blog 313 件 (10年分) を分析してみた（AI要約未生成）
-組織のコンテキストをスキルにしたら、共有の問題になった：AIエージェント時代のエンジニアリング組織（AI要約未生成）</description></item></channel></rss>
+HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール（AI要約未生成）</description></item></channel></rss>
