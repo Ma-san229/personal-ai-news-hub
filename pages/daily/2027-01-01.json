@@ -1,0 +1,437 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Tokyo",
+  "title": "Signal Shelf 前日までの注目記事｜2027-01-01",
+  "sections": [
+    {
+      "id": "ai_seitaishi",
+      "label": "AI整体師向け",
+      "items": []
+    },
+    {
+      "id": "engineer",
+      "label": "エンジニア向け",
+      "items": [
+        {
+          "headline": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+          "rankScore": 86,
+          "importance": "S",
+          "rankReasons": [
+            "OSS",
+            "基盤",
+            "総合"
+          ],
+          "sourceExcerpt": "Aurora SiliconはApple Silicon搭載Mac(M1～M6・MacBook Neoなど)上でLinux(およびWindows)を動作させることを目的とするオープンソースプラットフォームであり、Macのハードウェア機能をLinux上で最大限に活用することを目指しています。 続きを読む...",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261231&#45;linux&#45;on&#45;apple&#45;silicon&#45;m1&#45;m6/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話",
+          "rankScore": 86,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発"
+          ],
+          "sourceExcerpt": "GitHubで14,000star超、GitHub Trending Pythonで連日上位の kalil0321/reverse-api-engineer(MIT license、CLI名 reverse-api-engineer)を実際に動かした。 「ブラウザ操作の裏側で発行される通信を観測し、AIエージェントに型付きAPIクライアントを生成させる」ツールだが、検証対象に選んだHugging Faceの Daily Papers ペ",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "クラウドAI料金・ローカルAI構築コスト週報 2026-12-31",
+          "rankScore": 84,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "基盤"
+          ],
+          "sourceExcerpt": "クラウドAIの料金と、ローカルAI（自宅マシンでAIを動かす）の構築コストを定点観測する週報、2026-12-31号です。AIを使い続けるなら「借り続ける（クラウド課金）」か「買ってしまう（ローカル）」かは支出に直結する問題なので、毎週の価格を追っています。 価格.com最安値ベース（同一商品を定点追跡）: RTX 3060 12GB: ¥66,800（観測開始週） RTX 5070 Ti 16GB: ¥234,800（観測開始週） R",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/hatarakanai_ken/articles/aipw-weekly-20261231",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
+        },
+        {
+          "headline": "Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする",
+          "rankScore": 83,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "Claude Code のクラウド環境が標準で clone できるのは、GitHub のリポジトリだけです。Azure DevOps の PAT をネットワークシークレットに登録し、自動 clone から push、PR の作成とコメント対応、作業項目の更新まで Claude に任せる手順をまとめました。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/claude-code-cloud-azure-devops/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "安全",
+            "技術"
+          ],
+          "sourceExcerpt": "自宅サーバーで運用している家計簿アプリをスマホやWebのClaudeから操作できるようにしました。MCPサーバーをHTTP化してOpenIddictでOAuthに対応させ、スマホのレシート撮影から大量データ登録まで試した手順とハマったところを紹介します。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "DevelopersIO",
+            "sourceRefs": [
+              "DevelopersIO"
+            ]
+          },
+          "facts": [
+            {
+              "text": "DevelopersIO で確認",
+              "source_url": "https://dev.classmethod.jp/articles/k3s-remote-mcp-server-oauth-openiddict/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+          "rankScore": 81,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 75件"
+          ],
+          "sourceExcerpt": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+          "rankScore": 80,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 181件"
+          ],
+          "sourceExcerpt": "Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://note.com/suthio/n/n19184f0b19e5",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+          "rankScore": 78,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤",
+            "総合"
+          ],
+          "sourceExcerpt": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール",
+          "sourceMetadata": {
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
+            "sourceRefs": [
+              "GIGAZINE"
+            ]
+          },
+          "facts": [
+            {
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261231&#45;crawl4ai/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "RAG 構成（Embedding + Reranker + LLM）を 1 枚のクラウド GPU に同居させる VRAM 設計（24GB / 48GB）",
+          "rankScore": 77,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "基盤"
+          ],
+          "sourceExcerpt": "注記：本記事は CloudGPU チームが執筆しています。RAG 構成を単一 GPU に同居させる際の実務的な VRAM 設計をまとめました。 RAG システムを運用する際、Embedding モデル（BGE-M3 など）、Reranker（BGE-Reranker-v2-...",
+          "sourceMetadata": {
+            "sourceName": "Qiita（タグ: LLM）",
+            "sourceRefs": [
+              "Qiita（タグ: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita（タグ: LLM） で確認",
+              "source_url": "https://qiita.com/cloudgpuapp/items/fa1e3e3610df06c90cec",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+          "rankScore": 75,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "基盤",
+            "安全",
+            "技術",
+            "はてブ 48件"
+          ],
+          "sourceExcerpt": "独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 79件"
+          ],
+          "sourceExcerpt": "2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "「ウマ娘 プリティーダービー」，新ウマ娘「モーリス」（CV：水野 朔）を発表。年明けと同時に育成ウマ娘として実装予定",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "Cygamesは本日（2026年12月31日），スマートフォン向けアプリ「ウマ娘プリティーダービー」の新ウマ娘「モーリス」（CV：水野朔）を発表した。2027年1月1日0：00にスタートするガチャで，早くも育成ウマ娘「★3",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "4Gamer.net",
+            "sourceRefs": [
+              "4Gamer.net"
+            ]
+          },
+          "facts": [
+            {
+              "text": "4Gamer.net で確認",
+              "source_url": "https://www.4gamer.net/games/414/G041434/20261231001/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "AIが代わりに電話対応してくれる。Pixelの通話スクリーニング機能がすごい",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "2025年12月25日の記事を編集して再掲載しています。知らない番号から電話がかかってきた。電車の中で今すぐ電話に出られない。そんなとき、PixelならAIが自分の代わりに電話に出てくれるんです。Pixelの「通話スクリーニング」機能が便利…",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "ギズモード・ジャパン",
+            "sourceRefs": [
+              "ギズモード・ジャパン"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ギズモード・ジャパン で確認",
+              "source_url": "https://www.gizmodo.jp/article/googke-pixel-phone-call-screeening-mnl/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "端末"
+          ],
+          "sourceExcerpt": "Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作まで。ChatGPTを使い込んだ1年で、ずっとやりたかったことが少しずつ形になってきました。",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "ギズモード・ジャパン",
+            "sourceRefs": [
+              "ギズモード・ジャパン"
+            ]
+          },
+          "facts": [
+            {
+              "text": "ギズモード・ジャパン で確認",
+              "source_url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "iOS 27.4は開発者向けベータ版、現行のCamera Controlでできることは？",
+          "rankScore": 71,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "端末"
+          ],
+          "sourceExcerpt": "9to5Macは2026年12月31日（日本時間）、iOS 27.4にCamera Control簡素化の手がかりが見つかったと報じました。 iOS 27.4は現在、Appleが開発者向けにベータ版を提供しています。9t […]",
+          "sourceMetadata": {
+            "topic": "端末",
+            "sourceName": "AppBank",
+            "sourceRefs": [
+              "AppBank"
+            ]
+          },
+          "facts": [
+            {
+              "text": "AppBank で確認",
+              "source_url": "https://www.appbank.net/2026/12/31/iphone-news/3219249.php",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "AI整体師向け: 前日末までの36時間に該当記事なし"
+  ]
+}

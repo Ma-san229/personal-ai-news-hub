@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 8件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 0件
+Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」（AI要約未生成）
+AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話（AI要約未生成）
+クラウドAI料金・ローカルAI構築コスト週報 2026-12-31（AI要約未生成）
+Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする（AI要約未生成）
+スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた（AI要約未生成）</description></item>
+<item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 8件
 OSSノートツール「Open Notebook」の登場：GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。
 gpt-6.3-astra APIの運用コスト対策：gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。
 Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け（AI要約未生成）
@@ -172,10 +178,4 @@ Ring -1 の外科医の訓練手順と知見 ― 教師データ生成から .r1
 DGX Spark 1 台でLLMは何人まで同時使用出来るのか？（AI要約未生成）
 VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs（AI要約未生成）
 GitHub Actions で Claude Security を週次で回し続けるようにしてみた（AI要約未生成）
-Joint statement on transition to post-quantum cryptography（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-12-02</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-02</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-02</guid><description>5記事 / AI要約 0件
-文章ではなく「型のある判断」を返すモデル：Jev、決定モデルの脆さ、ベンチマークが測れないものをめぐる10本（AI要約未生成）
-Amazon がオープンウェイトの Ergo を公開など、12/2 の AI ニュース（AI要約未生成）
-3年運用したAWS開発環境、そのリソースそろそろ消していいですか？（AI要約未生成）
-ゲーミングPC(Windows11 + Radeon + 32GBメモリ)でローカルLLMはどこまで動かせるのか（AI要約未生成）
-HTMLファイル1つで完結するロジックツリーエディタ：AIコーディングで作った簡易ツール（AI要約未生成）</description></item></channel></rss>
+Joint statement on transition to post-quantum cryptography（AI要約未生成）</description></item></channel></rss>
