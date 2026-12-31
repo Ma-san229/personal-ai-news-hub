@@ -34,12 +34,11 @@
               "text": "GIGAZINE で確認",
               "source_url": "https://gigazine.net/news/20261230&#45;open&#45;notebook/",
               "source_date": "2026-12-30"
-            }
-          ],
-          "implications": [
+            },
             {
-              "text": "ローカル環境で好きなAIモデルを用いてノート環境を運用できるようになる可能性があります。",
-              "confidence": "hypothesis"
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://gigazine.net/news/20261230-open-notebook/",
+              "source_date": "2026-12-30"
             }
           ],
           "summary": "GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。",
@@ -106,7 +105,13 @@
             ]
           },
           "reportedFact": "「Open Notebook」は自前のPCやサーバー上で動かせるセルフホスト型で、Ollamaなど20以上のAIプロバイダーに対応した無料のオープンソースツールです。",
-          "why_it_matters": "クラウド限定ツールに依存せず、セルフホストで好みのAIモデルを組み合わせたノート環境を構築できるためです。"
+          "why_it_matters": "クラウド限定ツールに依存せず、セルフホストで好みのAIモデルを組み合わせたノート環境を構築できるためです。",
+          "implications": [
+            {
+              "text": "ローカル環境で好きなAIモデルを用いてノート環境を運用できるようになる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ]
         },
         {
           "headline": "gpt-6.3-astra APIの運用コスト対策",
@@ -128,12 +133,6 @@
               "text": "Zenn（トピック: LLM） で確認",
               "source_url": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
               "source_date": "2026-12-30"
-            }
-          ],
-          "implications": [
-            {
-              "text": "長時間連続稼働エージェントにおけるトークン費用の増大を防ぎつつ安全に運用できる可能性があります。",
-              "confidence": "hypothesis"
             }
           ],
           "summary": "gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。",
@@ -212,35 +211,13 @@
             ]
           },
           "reportedFact": "gpt-6.3-astraで24時間Persistent Modeや3Dレンダリングの自動ループが可能になり応答速度が約25パーセント向上しました。",
-          "why_it_matters": "エージェント運用時のトークンコスト事故を防ぐためのキャッシュ試算やAPI切り替え手法が整理されているためです。"
-        },
-        {
-          "headline": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-          "rankScore": 80,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "総合"
-          ],
-          "sourceExcerpt": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
-          "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "GIGAZINE",
-            "sourceRefs": [
-              "GIGAZINE"
-            ]
-          },
-          "facts": [
+          "why_it_matters": "エージェント運用時のトークンコスト事故を防ぐためのキャッシュ試算やAPI切り替え手法が整理されているためです。",
+          "implications": [
             {
-              "text": "GIGAZINE で確認",
-              "source_url": "https://gigazine.net/news/20261230&#45;google&#45;gemini&#45;attack/",
-              "source_date": "2026-12-30"
+              "text": "長時間連続稼働エージェントにおけるトークン費用の増大を防ぎつつ安全に運用できる可能性があります。",
+              "confidence": "hypothesis"
             }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
-          "summaryReason": "ROW_MISSING"
+          ]
         },
         {
           "headline": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
@@ -267,11 +244,11 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
         },
         {
-          "headline": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+          "headline": "ファンがAIでアニメの続きを作る問題への業界の向き合い方",
           "rankScore": 75,
           "importance": "A",
           "rankReasons": [
@@ -295,91 +272,46 @@
               "source_date": "2026-12-30"
             }
           ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
-          "rankScore": 75,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "技術"
-          ],
-          "sourceExcerpt": "「AI駆動開発実践ガイドブック」を読んでみた：現場SEの本音 はじめに デジタル庁が AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」 を公表しました。 本文では概要を紹介しますが、適用範囲や入力情報の分類、責任体制、チェックリストの詳細...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "Qiita人気投稿",
-            "sourceRefs": [
-              "Qiita人気投稿"
-            ]
-          },
-          "facts": [
+          "implications": [
             {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2026-12-30"
+              "text": "生成AIを活用した非公式な制作物への対策として、単なる権利行使だけでなくファンの需要を踏まえたコミュニケーション設計が求められる可能性がある。",
+              "confidence": "hypothesis"
             }
           ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "実装はローカルLLM、レビューは別モデルで15本のPRを自動マージした設計と事故の記録",
-          "rankScore": 75,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "ブラウザで遊ぶ神経衰弱「Memory」を、AIエージェントに仕様書から任せて作りました。 実装はMacで動くローカルLLM、レビューは別のモデル、マージは機械的な条件で判定しています。 人が決めたのは「神経衰弱を作る」というテーマです。 仕様書も、進行役のエージェントがPRとして起こしました。 結果は次のとおりです。 15本は、仕様書のPRと、マージ規則を変えたPRを含まない数です。 指摘は重い順にBLOCKER、MAJOR、MINOR",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
+          "summary": "アニメ化されていない続きをファンがAIで先行して映像化する動きが波紋を広げており、監督や原作者から困惑や悲痛な声が上がっている。単に取り締まるだけでなく、早く続きを見たいというファンの思いを受け止めつつ、作品側がファンとつながり続ける方法が模索されている。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "まだアニメ化されていない続きをファンがAIで先に映像化する事例が波紋を広げた。",
+                "evidence": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動き"
+              },
+              {
+                "text": "監督がAIでのアニメ化をやめてほしいと訴え、原作者も涙が出たと心情を明かした。",
+                "evidence": "あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。"
+              },
+              {
+                "text": "取り締まりに留まらず、ファンとつながり続ける方法を考える契機となっている。",
+                "evidence": "取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。"
+              }
+            ],
+            "technical": [],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "ファンの創作意欲や視聴需要に対し、取り締まり以外のつながり方を検討する必要性が生じる可能性がある。",
+                "evidence": "取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "AI",
+                "evidence": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。"
+              }
             ]
           },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/knwg_s05/articles/1bc99fd4af754a",
-              "source_date": "2026-12-30"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
-        },
-        {
-          "headline": "AI時代に需要が高まるサイバーセキュリティ職。年収の中央値は約2110万円、求められる経験と資格は？",
-          "rankScore": 74,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "安全",
-            "ビジネス"
-          ],
-          "sourceExcerpt": "どんなサイバーセキュリティの仕事を探すべきでしょうか。需要の高い職種、雇用主が求めるもの、役立つ経験と資格、得られる年収を紹介します。",
-          "sourceMetadata": {
-            "topic": "ビジネス",
-            "sourceName": "BusinessInsiderJapan",
-            "sourceRefs": [
-              "BusinessInsiderJapan"
-            ]
-          },
-          "facts": [
-            {
-              "text": "BusinessInsiderJapan で確認",
-              "source_url": "https://www.businessinsider.jp/article/2612-cybersecurity-jobs-tech-ai-skills-training-salaries-career-paths/",
-              "source_date": "2026-12-30"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "reportedFact": "まだアニメ化されていない続きをファンがAIで先に映像化する事態に対し、監督からの訴えや原作者の反応が起きている。",
+          "why_it_matters": "ファンによるAI映像制作という新たな課題を通じて、コンテンツホルダーやクリエイターが向き合うべき現実を把握できるため。"
         },
         {
           "headline": "『ゼンゼロ』今後登場する8人の新キャラクターが一挙公開！四大AI「Ghost」の人間体らしき姿も",
@@ -408,35 +340,135 @@
           "summaryStatus": "抜粋不足"
         },
         {
-          "headline": "[レポート] Amazon Bedrock AgentCore で AI エージェントを本番運用するベストプラクティスと Nasdaq の事例 #AWSreInvent",
-          "rankScore": 73,
+          "headline": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画",
+          "rankScore": 74,
           "importance": "A",
           "rankReasons": [
-            "AI",
             "基盤",
-            "技術"
+            "総合"
           ],
-          "sourceExcerpt": "AI エージェントを本番で動かすときに必要な、共通基盤、権限の制限、ツールの管理、コンテキストの渡し方、評価の 5 項目を Amazon Bedrock AgentCore の機能と対応付けて解説します。約 10,000 人が使い、9,000 のエージェントが作られた Nasdaq の AI プラットフォームの事例も紹介します。",
+          "sourceExcerpt": "人工衛星を利用して地球上のどんな場所でもインターネットに接続できるようになる衛星インターネットサービス「Starlink」を提供するSpaceXが、月と地球を結ぶ「Lunarlink」を開発していることを明らかにしました。 続きを読む...",
           "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "DevelopersIO",
+            "topic": "総合",
+            "sourceName": "GIGAZINE",
             "sourceRefs": [
-              "DevelopersIO"
+              "GIGAZINE"
             ]
           },
           "facts": [
             {
-              "text": "DevelopersIO で確認",
-              "source_url": "https://dev.classmethod.jp/articles/20261230-aws-reinvent-2026-aim212/",
+              "text": "GIGAZINE で確認",
+              "source_url": "https://gigazine.net/news/20261230&#45;spacex&#45;lunarlink/",
               "source_date": "2026-12-30"
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
         },
         {
-          "headline": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+          "headline": "LLMによるモデル重み直接編集ベンチマークAWE-benchの検証",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマークの論文(arXiv:2612.06726)を見つけた。 公式の実行基盤(GPUホストへのSSH、ベンダー製エージェントCLI)はこのRoutine環境では動かせないため、公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)だけを自前のスクリプトで再現し、筆者(Claude)自身が編集",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/matsushima_a/articles/day-091-llm-agent-edits-model-weights",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [
+            {
+              "text": "勾配学習を伴わないモデル重みの直接編集技術が発展すれば、不具合修復の手法に新たな選択肢が加わる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "LLMエージェントに勾配学習を用いずモデルの重みテンソルを直接編集させて不具合修復を測るベンチマークAWE-benchが公開された。公式ルールを自前のスクリプトで再現し、Qwen3.5-0.8Bの推論不具合修復を試みた実験では1回での修復に至らなかった。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "AWE-benchはLLMエージェントに重みテンソルを直接編集させて不具合修復を測るベンチマークである。",
+                "evidence": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマーク"
+              },
+              {
+                "text": "公式ルールである勾配や最適化の禁止を自前スクリプトで再現して検証が行われた。",
+                "evidence": "公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)だけを自前のスクリプトで再現し"
+              },
+              {
+                "text": "Qwen3.5-0.8Bの推論不具合に対して1回の編集では修正できなかった。",
+                "evidence": "Qwen3.5-0.8Bの「thinkingモードで推論が終わらない」不具合を直せるか試した。 結論から言うと、1回の仮説・1回の編集では直せ"
+              }
+            ],
+            "technical": [
+              {
+                "text": "勾配学習や最適化を一切行わずに重みテンソルのみを直接編集する。",
+                "evidence": "公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)"
+              },
+              {
+                "text": "重み編集にはフォワードパス予算の制約が存在する。",
+                "evidence": "公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)"
+              }
+            ],
+            "comparison": [
+              {
+                "text": "勾配学習を一切使わずに別のモデルの重みテンソルを直接編集する点が異なる。",
+                "evidence": "LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて"
+              }
+            ],
+            "impact": [
+              {
+                "text": "モデルの不具合に対して学習を行わずに重みを直接変更して対処する手法が検証される。",
+                "evidence": "重みテンソルを直接編集させて不具合を直せるかを測るベンチマーク"
+              }
+            ],
+            "actions": [
+              {
+                "text": "AWE-benchの論文を確認する。",
+                "evidence": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマークの論文(arXiv:2612.06726)を見つけた。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "AWE-bench",
+                "evidence": "AWE-benchという、LLMエージェント"
+              },
+              {
+                "text": "LLMエージェント",
+                "evidence": "LLMエージェントに勾配学習を一切使わせず"
+              },
+              {
+                "text": "重みテンソル",
+                "evidence": "別のモデルの重みテンソルを直接編集させて"
+              },
+              {
+                "text": "勾配学習",
+                "evidence": "LLMエージェントに勾配学習を一切使わせず"
+              },
+              {
+                "text": "フォワードパス",
+                "evidence": "重み編集のみ、フォワードパス予算"
+              },
+              {
+                "text": "Qwen3.5-0.8B",
+                "evidence": "Qwen3.5-0.8Bの「thinkingモード"
+              }
+            ]
+          },
+          "reportedFact": "AWE-benchは勾配学習を一切使わせずに重みテンソルを直接編集させて不具合を直せるかを測るベンチマークである。",
+          "why_it_matters": "学習に頼らない重み直接編集という新しいモデル修復アプローチの検証結果を確認できるため。"
+        },
+        {
+          "headline": "Googleの主力AI「Gemini 4」2種のコードがサイバー攻撃で流出",
           "rankScore": 71,
           "importance": "A",
           "rankReasons": [
@@ -461,9 +493,71 @@
               "source_date": "2026-12-30"
             }
           ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "implications": [
+            {
+              "text": "テスト環境であっても認証情報の脆弱性が突かれることで基幹モデルのコードが漏洩するリスクが示唆される。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "Googleはサイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は従業員の認証情報の脆弱性を悪用して独立テスト環境に侵入したが、顧客データや一般サービスへの影響はないとされる。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "サイバー攻撃によりGemini 4 HydrogenとGemini 4 Carbonのコードが流出した。",
+                "evidence": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。"
+              },
+              {
+                "text": "攻撃者は従業員の認証情報に関わる脆弱性を悪用して独立したテスト環境に侵入した。",
+                "evidence": "攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。"
+              },
+              {
+                "text": "モデルの重みの有無は不明だが顧客データや一般サービスへの影響はないとしている。",
+                "evidence": "モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "攻撃者は従業員の認証情報に関わる脆弱性を悪用してテスト環境へ侵入した。",
+                "evidence": "従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "一般サービスや顧客データへの影響はないとされている。",
+                "evidence": "顧客データや一般サービスへの影響はないとしている。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "Google",
+                "evidence": "Googleは、サイバー攻撃で主力AIモデル"
+              },
+              {
+                "text": "サイバー攻撃",
+                "evidence": "Googleは、サイバー攻撃で主力AIモデル"
+              },
+              {
+                "text": "Gemini 4 Hydrogen",
+                "evidence": "主力AIモデル「Gemini 4 Hydrogen」と"
+              },
+              {
+                "text": "Gemini 4 Carbon",
+                "evidence": "「Gemini 4 Carbon」のコードが流出"
+              },
+              {
+                "text": "認証情報",
+                "evidence": "従業員の認証情報に関わる脆弱性"
+              },
+              {
+                "text": "重み",
+                "evidence": "モデルの重みの有無は不明だが"
+              }
+            ]
+          },
+          "reportedFact": "Googleの主力AIモデルGemini 4 HydrogenとGemini 4 Carbonのコードがサイバー攻撃により流出した。",
+          "why_it_matters": "Googleの主力AIモデルに関するコード流出インシデントの侵入手口と影響範囲を把握するため。"
         },
         {
           "headline": "文字起こしが月額0円で無制限。本体39,800円のAIボイスレコーダー『Comu Action Pro』が『家電批評』年間1位",
@@ -489,8 +583,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
         },
         {
           "headline": "美少女アンドロイドの脇の下と太ももの中身を修理！フェティッシュなADV『D1AL+ogue : Hardwire』12月開発日誌の修理アニメまとめが必見",
@@ -545,7 +639,7 @@
           "summaryStatus": "抜粋不足"
         },
         {
-          "headline": "Anthropic、『Claude Desktop』の端末情報収集テストを停止しデータ削除へ",
+          "headline": "Claude Desktopの端末情報収集テスト停止とデータ削除",
           "rankScore": 69,
           "importance": "A",
           "rankReasons": [
@@ -567,9 +661,235 @@
               "source_date": "2026-12-30"
             }
           ],
+          "implications": [
+            {
+              "text": "デスクトップアプリの更新により不正防止を目的とした端末情報収集処理が除去される可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AnthropicはClaude Desktopで実施していた不正防止テストを停止したと説明しました。端末情報を収集する仕組みについて、収集済みデータの削除とアプリ更新によるコード除去を進めています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "Claude Desktopで行っていた不正防止テストの停止を説明した。",
+                "evidence": "Anthropicは、2026年12月27日まで『Claude Desktop』で行った不正防止テストを停止したと説明しました。"
+              },
+              {
+                "text": "端末情報を集める仕組みが導入されていた。",
+                "evidence": "端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。"
+              },
+              {
+                "text": "収集済みデータの削除とアプリ更新によるコード除去を進めている。",
+                "evidence": "端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "端末情報を集める仕組みの停止とアプリ更新によるコード除去。",
+                "evidence": "端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "アプリの更新適用によって端末情報収集コードが除去される可能性があります。",
+                "evidence": "端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "Claude Desktopのアプリ更新を適用してコード除去状況を確認する。",
+                "evidence": "端末情報を集める仕組みで、収集データの削除とアプリ更新によるコード除去を進めています。"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Claude Desktop",
+                "evidence": "Anthropic、『Claude Desktop』の端末情報収集テストを停止しデータ削除へ"
+              },
+              {
+                "text": "Anthropic",
+                "evidence": "Anthropicは、2026年12月27日まで『Claude Desktop』で行った不正防止テストを停止したと説明しました。"
+              }
+            ]
+          },
+          "reportedFact": "AnthropicはClaude Desktopでの不正防止テストを停止し端末情報の収集データ削除とコード除去を進めています。",
+          "why_it_matters": "Claude Desktopにおけるプライバシーおよび端末情報の取り扱い方針の変更を把握するためです。"
+        },
+        {
+          "headline": "AWS Cloud Map の使い道を知識ゼロから確認していく",
+          "rankScore": 68,
+          "importance": "A",
+          "rankReasons": [
+            "基盤",
+            "技術"
+          ],
+          "sourceExcerpt": "個人開発で初めてバイブコーディングを行った際に、今まで使ったことがないサービスが使われていたことに、あとから構成図を見て気付きました。今回は、そのサービス「AWS Cloud Map」について書いていきたいと思います。 普段あまりECSを利用する機会が無く、AWS Clou...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2026-12-30"
+            }
+          ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・タイムアウト",
-          "summaryReason": "TIMEOUT"
+          "summaryStatus": "Gemini要約失敗・根拠抜粋との不一致",
+          "summaryReason": "EVIDENCE_MISMATCH"
+        },
+        {
+          "headline": "PowerAutomateによる120件バッチ処理で29時間要した教訓",
+          "rankScore": 68,
+          "importance": "A",
+          "rankReasons": [
+            "開発"
+          ],
+          "sourceExcerpt": "事例共有 年末に社内で共有した事例をブログでも共有します。 ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。特定のツールが悪 […]",
+          "sourceMetadata": {
+            "sourceName": "サイゼントの技術ブログ",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "サイゼントの技術ブログ"
+            ]
+          },
+          "facts": [
+            {
+              "text": "サイゼントの技術ブログ で確認",
+              "source_url": "https://cyzennt.co.jp/blog/2026/12/30/%e3%83%8e%e3%83%bc%e3%82%b3%e3%83%bc%e3%83%89%e3%83%84%e3%83%bc%e3%83%ab%e3%81%a7%e3%83%90%e3%83%83%e3%83%81%e5%87%a6%e7%90%86%e3%81%ab29%e6%99%82%e9%96%93%ef%bc%81%ef%bc%9f%e8%90%bd%e3%81%a8%e3%81%97/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [
+            {
+              "text": "ノーコードツールでバッチ処理を組む際にツールの特性に合わない使い方をすると想定外の処理時間を招く可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "MicrosoftのPowerAutomateの使い方を誤り、わずか120件のバッチ処理に29時間かかってしまった事例が共有されています。ノーコードツールの落とし穴と教訓が紹介されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "社内で共有されたPowerAutomateの事例をブログで共有している。",
+                "evidence": "年末に社内で共有した事例をブログでも共有します。"
+              },
+              {
+                "text": "ツールの使い方を誤り120件のバッチ処理に29時間かかった。",
+                "evidence": "ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。"
+              },
+              {
+                "text": "特定のツールの悪さではなく使い方の問題として教訓が語られている。",
+                "evidence": "120件のバッチ処理で29時間を要してしまったという事例です。特定のツールが悪"
+              }
+            ],
+            "technical": [
+              {
+                "text": "120件のバッチ処理に29時間を要する事態の発生。",
+                "evidence": "ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "ノーコードツールの使い方次第でバッチ処理の実行時間が大幅に増大する恐れがあります。",
+                "evidence": "ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "PowerAutomate",
+                "evidence": "ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。"
+              },
+              {
+                "text": "ノーコードツール",
+                "evidence": "ノーコードツールでバッチ処理に29時間！？落とし穴と教訓を共有！"
+              },
+              {
+                "text": "バッチ処理",
+                "evidence": "ノーコードツール（MicrosoftのPowerAutomate）の使い方を誤り、120件のバッチ処理で29時間を要してしまったという事例です。"
+              }
+            ]
+          },
+          "reportedFact": "MicrosoftのPowerAutomateの使い方を誤ったことで120件のバッチ処理に29時間を要しました。",
+          "why_it_matters": "ノーコードツールを使ったバッチ処理の構築における落とし穴と注意点を把握するためです。"
+        },
+        {
+          "headline": "めっちゃカメレオンが2200万本突破、対応機種追加や新作開発も公表",
+          "rankScore": 68,
+          "importance": "A",
+          "rankReasons": [
+            "開発",
+            "ゲーム"
+          ],
+          "sourceExcerpt": "ゲーム開発者のLEMORION氏は本日（2026年12月30日），かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと，自身のXで発表した。2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。また，同氏が新たな対戦ゲームを開発中であることも明らかにされた。",
+          "sourceMetadata": {
+            "topic": "ゲーム",
+            "sourceName": "4Gamer.net",
+            "sourceRefs": [
+              "4Gamer.net"
+            ]
+          },
+          "facts": [
+            {
+              "text": "4Gamer.net で確認",
+              "source_url": "https://www.4gamer.net/games/007/G100712/20261230002/",
+              "source_date": "2026-12-30"
+            }
+          ],
+          "implications": [
+            {
+              "text": "ヒットタイトルのプラットフォーム拡充や次回作のジャンル選択に関する動向を把握する参考になる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "ゲーム開発者のLEMORION氏は、かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと発表した。2027年には対応機種の追加や各種イベント開催を予定しているほか、新たな対戦ゲームの開発も進めている。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "「めっちゃカメレオン」の販売本数が2200万本を突破した。",
+                "evidence": "かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと，自身のXで発表した。"
+              },
+              {
+                "text": "2027年には対応機種の追加や各種イベントの開催が予定されている。",
+                "evidence": "2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。"
+              },
+              {
+                "text": "LEMORION氏は新たな対戦ゲームの開発を進めている。",
+                "evidence": "また，同氏が新たな対戦ゲームを開発中であることも明らかにされた。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "2027年に対応機種の追加が予定されている。",
+                "evidence": "2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。"
+              }
+            ],
+            "comparison": [],
+            "impact": [],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "かくれんぼゲーム",
+                "evidence": "かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと，自身のXで発表した。"
+              },
+              {
+                "text": "対戦ゲーム",
+                "evidence": "また，同氏が新たな対戦ゲームを開発中であることも明らかにされた。"
+              },
+              {
+                "text": "対応機種",
+                "evidence": "2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。"
+              }
+            ]
+          },
+          "reportedFact": "LEMORION氏は「めっちゃカメレオン」の販売本数が2200万本を突破したことや、2027年の対応機種追加、新規対戦ゲームの開発を公表した。",
+          "why_it_matters": "2200万本規模に達したゲームの今後の展開予定や新規タイトルの開発動向を確認できるため。"
         }
       ]
     }

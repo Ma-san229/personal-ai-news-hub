@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 2件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 8件
 OSSノートツール「Open Notebook」の登場：GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。
 gpt-6.3-astra APIの運用コスト対策：gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。
-Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出（AI要約未生成）
 Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け（AI要約未生成）
-海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか（AI要約未生成）</description></item>
+ファンがAIでアニメの続きを作る問題への業界の向き合い方：アニメ化されていない続きをファンがAIで先行して映像化する動きが波紋を広げており、監督や原作者から困惑や悲痛な声が上がっている。単に取り締まるだけでなく、早く続きを見たいというファンの思いを受け止めつつ、作品側がファンとつながり続ける方法が模索されている。
+『ゼンゼロ』今後登場する8人の新キャラクターが一挙公開！四大AI「Ghost」の人間体らしき姿も（AI要約未生成）</description></item>
 <item><title>技術ニュース 2026-12-30</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-30</guid><description>15記事 / AI要約 6件
 AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年（AI要約未生成）
 AIエージェントを活用した個人開発ソフトのリメイクと改善の振り返り：Claude CodeやCodexなどのAIエージェントを活用し、長年手が出せなかった日本語入力システムやJava製Linuxエミュレーターのリメイク、Emacs版Sumibiの改善などを進めた2026年の個人開発の取り組みが振り返られています。
