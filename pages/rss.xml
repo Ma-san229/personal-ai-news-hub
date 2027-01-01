@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 0件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 4件
 Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」（AI要約未生成）
 AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話（AI要約未生成）
+Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita（AI要約未生成）
 クラウドAI料金・ローカルAI構築コスト週報 2026-12-31（AI要約未生成）
-Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする（AI要約未生成）
-スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた（AI要約未生成）</description></item>
+Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする（AI要約未生成）</description></item>
 <item><title>技術ニュース 2026-12-31</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-31</guid><description>15記事 / AI要約 8件
 OSSノートツール「Open Notebook」の登場：GoogleのNotebookLMがクラウド限定であるのに対し、セルフホスト型でローカル構築可能な無料OSSツール「Open Notebook」が登場しました。Ollamaを含む20以上のAIプロバイダーに対応しており、任意のモデルを組み合わせて資料要約等に活用できます。
 gpt-6.3-astra APIの運用コスト対策：gpt-6.3-astraでは24時間Persistent Modeやマルチモーダル機能の自動ループが可能になり応答速度も向上しましたが、トークン費用の高騰が懸念されます。Prompt CachingやBeatAPIによる従量課金での安全な運用手順が示されています。

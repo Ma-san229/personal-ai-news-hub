@@ -34,11 +34,16 @@
               "text": "GIGAZINE で確認",
               "source_url": "https://gigazine.net/news/20261231&#45;linux&#45;on&#45;apple&#45;silicon&#45;m1&#45;m6/",
               "source_date": "2026-12-31"
+            },
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+              "source_date": "2026-12-31"
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話",
@@ -63,8 +68,37 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+          "rankScore": 85,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 146件"
+          ],
+          "sourceExcerpt": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "クラウドAI料金・ローカルAI構築コスト週報 2026-12-31",
@@ -89,8 +123,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・HTTP 503",
-          "summaryReason": "HTTP_503"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする",
@@ -117,8 +151,8 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
           "headline": "スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた",
@@ -146,160 +180,99 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         },
         {
-          "headline": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+          "headline": "AIコード生成の増大とレビューにおける「理解」のボトルネック",
           "rankScore": 81,
           "importance": "S",
           "rankReasons": [
             "AI",
             "開発",
-            "技術",
-            "はてブ 75件"
+            "技術"
           ],
-          "sourceExcerpt": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
+          "sourceExcerpt": "この記事は、AIが書いたコードのレビュー、どうしてる？ by CodeRabbit Advent Calendar 2026 の参加記事です。 AI が書いたコードを、私はもうほとんど読まなくなりました。 生成される量が多く、全部に目を通すのは現実的ではないからです。 読ま...",
           "sourceMetadata": {
             "topic": "技術",
-            "sourceName": "はてなブックマーク",
+            "sourceName": "Qiita人気投稿",
             "sourceRefs": [
-              "はてなブックマーク"
+              "Qiita人気投稿"
             ]
           },
           "facts": [
             {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
               "source_date": "2026-12-31"
             }
           ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "implications": [
+            {
+              "text": "AIによるコード生成量が増加する開発現場では、コード自体の読解よりもシステム理解の手法を見直す必要性が高まる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "AIが生成するコードの量が多く全てに目を通すことが現実的でなくなったため、筆者はコードをほとんど読まなくなっており、開発におけるボトルネックが「理解」に移っている状況が語られています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "生成されるコードの量が多く全部に目を通すのは現実的ではない。",
+                "evidence": "生成される量が多く、全部に目を通すのは現実的ではないからです。"
+              },
+              {
+                "text": "筆者はAIが書いたコードをほとんど読まなくなった。",
+                "evidence": "AI が書いたコードを、私はもうほとんど読まなくなりました。"
+              },
+              {
+                "text": "AIのコードを読まなくなった今ボトルネックは理解である。",
+                "evidence": "AIのコードをほとんど読まなくなった今、ボトルネックは「理解」だった"
+              }
+            ],
+            "technical": [
+              {
+                "text": "AIによって一度に生成されるコードの量が多くなっている。",
+                "evidence": "生成される量が多く、全部に目を通すのは現実的ではないからです。"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "生成コード量の増加により全件レビューを行う運用が困難になる可能性がある。",
+                "evidence": "生成される量が多く、全部に目を通すのは現実的ではないからです。"
+              }
+            ],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "AI",
+                "evidence": "AI が書いたコードを、私はもうほとんど読まなくなりました。"
+              },
+              {
+                "text": "コード",
+                "evidence": "AI が書いたコードを、私はもうほとんど読まなくなりました。"
+              },
+              {
+                "text": "レビュー",
+                "evidence": "AIが書いたコードのレビュー、どうしてる？"
+              },
+              {
+                "text": "CodeRabbit",
+                "evidence": "CodeRabbit Advent Calendar 2026 の参加記事です。"
+              }
+            ]
+          },
+          "reportedFact": "AIが書いたコードは生成される量が多く全部に目を通すのは現実的ではないため、筆者はほとんど読まなくなっている。",
+          "why_it_matters": "AIコード生成が普及する中で生じるコードレビューや理解に関する現場の課題感を把握するため。"
         },
         {
-          "headline": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
-          "rankScore": 80,
+          "headline": "GPT-6.3 Astraの登場と将棋AI界の激動",
+          "rankScore": 81,
           "importance": "S",
           "rankReasons": [
             "AI",
-            "開発",
             "技術",
-            "はてブ 181件"
-          ],
-          "sourceExcerpt": "Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://note.com/suthio/n/n19184f0b19e5",
-              "source_date": "2026-12-31"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
-          "rankScore": 78,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "基盤",
-            "総合"
-          ],
-          "sourceExcerpt": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツール",
-          "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "GIGAZINE",
-            "sourceRefs": [
-              "GIGAZINE"
-            ]
-          },
-          "facts": [
-            {
-              "text": "GIGAZINE で確認",
-              "source_url": "https://gigazine.net/news/20261231&#45;crawl4ai/",
-              "source_date": "2026-12-31"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "RAG 構成（Embedding + Reranker + LLM）を 1 枚のクラウド GPU に同居させる VRAM 設計（24GB / 48GB）",
-          "rankScore": 77,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "基盤"
-          ],
-          "sourceExcerpt": "注記：本記事は CloudGPU チームが執筆しています。RAG 構成を単一 GPU に同居させる際の実務的な VRAM 設計をまとめました。 RAG システムを運用する際、Embedding モデル（BGE-M3 など）、Reranker（BGE-Reranker-v2-...",
-          "sourceMetadata": {
-            "sourceName": "Qiita（タグ: LLM）",
-            "sourceRefs": [
-              "Qiita（タグ: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita（タグ: LLM） で確認",
-              "source_url": "https://qiita.com/cloudgpuapp/items/fa1e3e3610df06c90cec",
-              "source_date": "2026-12-31"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
-          "rankScore": 75,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "基盤",
-            "安全",
-            "技術",
-            "はてブ 48件"
-          ],
-          "sourceExcerpt": "独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
-              "source_date": "2026-12-31"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
-        },
-        {
-          "headline": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
-          "rankScore": 74,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "技術",
-            "はてブ 79件"
+            "はてブ 291件"
           ],
           "sourceExcerpt": "2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月...",
           "sourceMetadata": {
@@ -316,9 +289,53 @@
               "source_date": "2026-12-31"
             }
           ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "implications": [
+            {
+              "text": "高度な基盤AIモデルの台頭により、特定ドメイン特化型AIの開発方針やエコシステムに大きな変化がもたらされる可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "2026年の将棋AI界は激動の1年となり、特に12月にはGPT-6.3 Astraの影響による大きなインパクトが生じたことが振り返られています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "2026年の将棋AI界は激動の1年となった。",
+                "evidence": "2026年の将棋AI界は、激動の1年となった。"
+              },
+              {
+                "text": "筆者にとって12月のインパクトが大きすぎた。",
+                "evidence": "私としては、何と言っても12月のインパクトが大きすぎた。"
+              },
+              {
+                "text": "GPT-6.3 Astraにより将棋AI界への影響が生じている。",
+                "evidence": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう"
+              }
+            ],
+            "technical": [],
+            "comparison": [],
+            "impact": [],
+            "actions": [],
+            "keywords": [
+              {
+                "text": "GPT-6.3 Astra",
+                "evidence": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう"
+              },
+              {
+                "text": "将棋AI",
+                "evidence": "2026年の将棋AI界は、激動の1年となった。"
+              },
+              {
+                "text": "やねうら王",
+                "evidence": "やねうら王 公式サイトやねうら王 公式サイト"
+              },
+              {
+                "text": "水匠",
+                "evidence": "【将棋AI水匠／たややん】"
+              }
+            ]
+          },
+          "reportedFact": "2026年の将棋AI界において12月のインパクトが大きすぎたと筆者が述べている。",
+          "why_it_matters": "将棋AI分野における最新モデルGPT-6.3 Astraの反響と激変する動向を確認するため。"
         },
         {
           "headline": "「ウマ娘 プリティーダービー」，新ウマ娘「モーリス」（CV：水野 朔）を発表。年明けと同時に育成ウマ娘として実装予定",
@@ -344,11 +361,66 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
         },
         {
-          "headline": "AIが代わりに電話対応してくれる。Pixelの通話スクリーニング機能がすごい",
+          "headline": "Claudeやめた - まいの雑記帳",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 99件"
+          ],
+          "sourceExcerpt": "# はじめにどうも、私です。 気付けば2026年も残すところ数時間となってしまいましたが、皆様いかがお過ごしでしょうか。 ほぼほぼ引きこもりのような生活をしている私としては、季節の移ろいに疎くなってしまい、まったく実感のないまま1年が過ぎてしまっていて、少しばかり焦りを感じています。 とはいえ一応年の瀬な...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://mq1.dev/entry/P3T88MOdMBMY",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
+          "summaryReason": "ROW_MISSING"
+        },
+        {
+          "headline": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+          "rankScore": 72,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 90件"
+          ],
+          "sourceExcerpt": "AnthropicとOpenAIの未公開AIモデルが、現行の公開鍵暗号方式に弱点を発見した件に続報がありました。",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
+        },
+        {
+          "headline": "PixelのAIによる「通話スクリーニング」機能",
           "rankScore": 72,
           "importance": "A",
           "rankReasons": [
@@ -370,12 +442,67 @@
               "source_date": "2026-12-31"
             }
           ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "implications": [
+            {
+              "text": "端末側のAI代理応答機能を活用することで、業務中の不要な着信対応や割り込みタスクを低減できる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "Pixelの「通話スクリーニング」機能では、知らない番号からの着信時や電車内で電話に出られない状況において、AIが代わりに電話対応を行ってくれることが紹介されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "Pixelの通話スクリーニング機能が便利と紹介されています。",
+                "evidence": "Pixelの「通話スクリーニング」機能が便利"
+              },
+              {
+                "text": "見知らぬ番号や電車内で出られない際、AIが代理で電話に応答します。",
+                "evidence": "知らない番号から電話がかかってきた。電車の中で今すぐ電話に出られない。そんなとき、PixelならAIが自分の代わりに電話に出てくれるんです。"
+              },
+              {
+                "text": "2025年12月25日の記事を編集して再掲載した内容です。",
+                "evidence": "2025年12月25日の記事を編集して再掲載しています。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "AIがユーザーの代わりに電話対応を行う通話スクリーニング機能が搭載されています。",
+                "evidence": "PixelならAIが自分の代わりに電話に出てくれるんです。Pixelの「通話スクリーニング」機能が便利"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "着信対応をAIが代行することで、電話に出られない環境でもスムーズに対応できる可能性があります。",
+                "evidence": "電車の中で今すぐ電話に出られない。そんなとき、PixelならAIが自分の代わりに電話に出てくれるんです。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "Pixel端末で通話スクリーニング機能の設定や動作状況を確認してみる。",
+                "evidence": "Pixelの「通話スクリーニング」機能が便利"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "Pixel",
+                "evidence": "PixelならAIが自分の代わりに電話に出てくれるんです。"
+              },
+              {
+                "text": "AI",
+                "evidence": "PixelならAIが自分の代わりに電話に出てくれるんです。"
+              },
+              {
+                "text": "通話スクリーニング",
+                "evidence": "Pixelの「通話スクリーニング」機能が便利"
+              }
+            ]
+          },
+          "reportedFact": "Pixelには、知らない番号からの着信や電話に出られない状況でAIが代わりに電話対応を行う「通話スクリーニング」機能があります。",
+          "why_it_matters": "着信時にAIが代わりに応対するPixelの機能の実用性を把握するため。"
         },
         {
-          "headline": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
+          "headline": "ChatGPTへの課金と多様な制作活用",
           "rankScore": 71,
           "importance": "A",
           "rankReasons": [
@@ -397,9 +524,68 @@
               "source_date": "2026-12-31"
             }
           ],
-          "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "implications": [
+            {
+              "text": "生成AIを多目的に活用することで、専門外の制作や開発タスクを個人で迅速に具現化できる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ],
+          "summary": "ChatGPTを1年間使い込んだことで、Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作など、これまでやりたかった多岐にわたる創作活動が少しずつ具体化してきたことが報告されています。",
+          "structuredSummary": {
+            "threeLines": [
+              {
+                "text": "筆者は今年のベストバイとしてChatGPTへの課金を挙げています。",
+                "evidence": "今年のベストバイはChatGPTへの課金。"
+              },
+              {
+                "text": "Webサイトや音楽制作プラグインの自作、After Effectsの映像制作に活用されています。",
+                "evidence": "Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作まで。"
+              },
+              {
+                "text": "1年間使い込むことで長年やりたかったことが形になってきたと述べています。",
+                "evidence": "ChatGPTを使い込んだ1年で、ずっとやりたかったことが少しずつ形になってきました。"
+              }
+            ],
+            "technical": [
+              {
+                "text": "Webサイト制作や音楽制作プラグインの自作、After Effectsでの映像制作にChatGPTを適用しています。",
+                "evidence": "Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作まで。ChatGPTを使い込んだ1年"
+              }
+            ],
+            "comparison": [],
+            "impact": [
+              {
+                "text": "プログラミングや映像制作のプロセスにChatGPTを組み込むことで、個人開発の幅を広げられる可能性があります。",
+                "evidence": "Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作まで。ChatGPTを使い込んだ1年で、ずっとやりたかったことが少しずつ形になってきました。"
+              }
+            ],
+            "actions": [
+              {
+                "text": "自作したいWebサイトやプラグイン制作にChatGPTの支援を導入してみる。",
+                "evidence": "Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作まで。ChatGPTを使い込んだ1年"
+              }
+            ],
+            "keywords": [
+              {
+                "text": "ChatGPT",
+                "evidence": "今年のベストバイはChatGPTへの課金。"
+              },
+              {
+                "text": "Webサイト",
+                "evidence": "Webサイトや音楽制作プラグインの自作"
+              },
+              {
+                "text": "プラグイン",
+                "evidence": "音楽制作プラグインの自作"
+              },
+              {
+                "text": "After Effects",
+                "evidence": "After Effectsでの映像制作まで。"
+              }
+            ]
+          },
+          "reportedFact": "ChatGPTを1年間使い込むことで、Webサイトや音楽制作プラグインの自作、After Effectsでの映像制作が形になってきたと述べています。",
+          "why_it_matters": "ChatGPTを活用したWeb開発やプラグイン自作、映像制作への応用事例を知るため。"
         },
         {
           "headline": "iOS 27.4は開発者向けベータ版、現行のCamera Controlでできることは？",
@@ -425,13 +611,42 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "要約保留・API異常のため中止",
-          "summaryReason": "PROVIDER_STOP"
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
+        },
+        {
+          "headline": "LINEヤフー、地方自治体のAI活用へ社員30人出向　デジタル格差縮小へ - 日本経済新聞",
+          "rankScore": 70,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "技術",
+            "はてブ 35件"
+          ],
+          "sourceExcerpt": "LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する。2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える。自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる。都市部の企業が地方の自治体に社員を派遣する総務省の「地域活性化起業人」制度を活用する...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
+              "source_date": "2026-12-31"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・タイムアウト",
+          "summaryReason": "TIMEOUT"
         }
       ]
     }
   ],
   "skipped": [
     "AI整体師向け: 前日末までの36時間に該当記事なし"
-  ]
+  ],
+  "summarizedBy": "gemini-3.8-flash"
 }
