@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 4件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-02</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</guid><description>15記事 / AI要約 8件
+Markdown変換における検証設計と誤情報対策：架空ファイルを用いた検証において、定義断片の欠落や余分がゼロであっても誤情報や脱落が発生することが判明しました。検証器が対象とした集合外の状態や意味は保証されないため、本稿では検証を10層に分類し、合格の定義とそれでも残る課題を対にした契約表を実測条件つきで提示して検証設計論を展開しています。
+AIエージェント向け開発スキル集agent-skillsの公開：AIコーディングエージェントによる場当たり的な修正や不適切なファイル分割といった課題に対し、開発の判断基準を再利用可能にするスキル集naoyoshinori/agent-skillsが公開されました。特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つのSKILL.mdを収録しています。
+最新大規模言語モデルGrok 5のベータ版発表：SpaceXSIが最新の大規模言語モデルGrok 5をベータ版として発表しました。SpaceXとTeslaのエンジニアリングベンチマークにおいてGPT-6.3 Astraなどの他社フロンティアモデルを上回る結果を示しており、Artificial Analysisでもトップクラスのモデルの一つとして評価されています。
+無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能（AI要約未生成）
+Claude Codeと組み合わせるおすすめツール6選 | Docker（AI要約未生成）</description></item>
+<item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 4件
 Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」（AI要約未生成）
 AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話（AI要約未生成）
 Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita（AI要約未生成）
@@ -172,10 +178,4 @@ OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]（AI要約�
 AIの「この回答だけ取り消したい」をGitで実装したときにハマったこと（AI要約未生成）
 Keeping HTTPS Connections Safe in Chrome（AI要約未生成）
 【新卒入社リアルレポート：2026年4月入社編】データサイエンティスト・セールス・エンジニア、職種の異なる新卒3人の研修3か月～現場デビューに迫る！（AI要約未生成）
-OpenAI Is Struggling to Raise Capital: &amp;quot;Air has come out of the bubble&amp;quot;（AI要約未生成）</description></item>
-<item><title>技術ニュース 2026-12-03</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-03</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2026-12-03</guid><description>5記事 / AI要約 0件
-Ring -1 の外科医の訓練手順と知見 ― 教師データ生成から .r1m パックまで（AI要約未生成）
-DGX Spark 1 台でLLMは何人まで同時使用出来るのか？（AI要約未生成）
-VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs（AI要約未生成）
-GitHub Actions で Claude Security を週次で回し続けるようにしてみた（AI要約未生成）
-Joint statement on transition to post-quantum cryptography（AI要約未生成）</description></item></channel></rss>
+OpenAI Is Struggling to Raise Capital: &amp;quot;Air has come out of the bubble&amp;quot;（AI要約未生成）</description></item></channel></rss>
