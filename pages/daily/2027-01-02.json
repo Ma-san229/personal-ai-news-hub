@@ -34,12 +34,6 @@
               "source_date": "2027-01-01"
             }
           ],
-          "implications": [
-            {
-              "text": "変換処理のテストで単純な断片の一致率を検証するだけでは誤情報を見逃す恐れがあります。",
-              "confidence": "hypothesis"
-            }
-          ],
           "summary": "架空ファイルを用いた検証において、定義断片の欠落や余分がゼロであっても誤情報や脱落が発生することが判明しました。検証器が対象とした集合外の状態や意味は保証されないため、本稿では検証を10層に分類し、合格の定義とそれでも残る課題を対にした契約表を実測条件つきで提示して検証設計論を展開しています。",
           "structuredSummary": {
             "threeLines": [
@@ -107,7 +101,13 @@
             ]
           },
           "reportedFact": "架空ファイルを用いた盲検において欠落や余分が0であったにもかかわらず誤情報4件と脱落2件が発生しました。",
-          "why_it_matters": "文書のMarkdown変換において網羅的な一致確認だけで安全と判断できない実態を把握するためです。"
+          "why_it_matters": "文書のMarkdown変換において網羅的な一致確認だけで安全と判断できない実態を把握するためです。",
+          "implications": [
+            {
+              "text": "変換処理のテストで単純な断片の一致率を検証するだけでは誤情報を見逃す恐れがあります。",
+              "confidence": "hypothesis"
+            }
+          ]
         },
         {
           "headline": "AIエージェント向け開発スキル集agent-skillsの公開",
@@ -129,12 +129,6 @@
               "text": "Zenn（トピック: LLM） で確認",
               "source_url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
               "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "言語やモデルに依存しない判断基準を導入することでエージェントの場当たり的な修正を減らせる可能性があります。",
-              "confidence": "hypothesis"
             }
           ],
           "summary": "AIコーディングエージェントによる場当たり的な修正や不適切なファイル分割といった課題に対し、開発の判断基準を再利用可能にするスキル集naoyoshinori/agent-skillsが公開されました。特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つのSKILL.mdを収録しています。",
@@ -197,7 +191,41 @@
             ]
           },
           "reportedFact": "ソフトウェア開発の判断基準を再利用可能な形にしたスキル集naoyoshinori/agent-skillsが公開されました。",
-          "why_it_matters": "AIコーディングエージェントの出力品質改善に向けたプロンプト調整以外の判断基準共有のアプローチを知るためです。"
+          "why_it_matters": "AIコーディングエージェントの出力品質改善に向けたプロンプト調整以外の判断基準共有のアプローチを知るためです。",
+          "implications": [
+            {
+              "text": "言語やモデルに依存しない判断基準を導入することでエージェントの場当たり的な修正を減らせる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ]
+        },
+        {
+          "headline": "目次 — AI駆動型セキュア設計・開発",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術",
+            "はてブ 68件"
+          ],
+          "sourceExcerpt": "",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://sorane.dev/books/security/ja/toc",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "抜粋不足"
         },
         {
           "headline": "最新大規模言語モデルGrok 5のベータ版発表",
@@ -221,12 +249,6 @@
               "text": "ImpressWatch で確認",
               "source_url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
               "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "エンジニアリングベンチマークで高い性能を示す新たな選択肢が開発用途に加わる可能性があります。",
-              "confidence": "hypothesis"
             }
           ],
           "summary": "SpaceXSIが最新の大規模言語モデルGrok 5をベータ版として発表しました。SpaceXとTeslaのエンジニアリングベンチマークにおいてGPT-6.3 Astraなどの他社フロンティアモデルを上回る結果を示しており、Artificial Analysisでもトップクラスのモデルの一つとして評価されています。",
@@ -297,7 +319,41 @@
             ]
           },
           "reportedFact": "SpaceXSIが最新の大規模言語モデルGrok 5をベータ版として発表しました。",
-          "why_it_matters": "エンジニアリングベンチマークで他社モデルを上回る最新フロンティアモデルの動向を把握するためです。"
+          "why_it_matters": "エンジニアリングベンチマークで他社モデルを上回る最新フロンティアモデルの動向を把握するためです。",
+          "implications": [
+            {
+              "text": "エンジニアリングベンチマークで高い性能を示す新たな選択肢が開発用途に加わる可能性があります。",
+              "confidence": "hypothesis"
+            }
+          ]
+        },
+        {
+          "headline": "error 172/369を分母から消さない。定期ジョブの『完了』を4段階に分けて読み戻す設計【AIエージェント運用】",
+          "rankScore": 82,
+          "importance": "S",
+          "rankReasons": [
+            "AI",
+            "開発",
+            "技術"
+          ],
+          "sourceExcerpt": "369店中172件がエラーでした。それでも「更新完了」と言っていいのでしょうか。 2027年1月1日朝、私たちが運用している価格データの定期更新で、こんな結果が出ました。公開そのものは成功し、公開ページも実取得して確認できました。ところが、その手前の「店舗ページを読めたか」...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "Qiita人気投稿",
+            "sourceRefs": [
+              "Qiita人気投稿"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/kizashilab/items/3779ae2d72e8c9e7b353?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
           "headline": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
@@ -325,49 +381,48 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・根拠抜粋との不一致",
-          "summaryReason": "EVIDENCE_MISMATCH"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
-          "rankScore": 81,
+          "headline": "【個人開発】毎朝LINEに英語のニュースが届くアプリ「DailyEnglish」を作りました！【Hono/Cloudflare Workers/D1/Workers AI/Drizzle/LINE Messaging API】",
+          "rankScore": 80,
           "importance": "S",
           "rankReasons": [
             "AI",
+            "開発",
             "基盤",
-            "技術",
-            "はてブ 302件"
+            "技術"
           ],
-          "sourceExcerpt": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude ...",
+          "sourceExcerpt": "はじめに こんにちは！27卒でエンジニアになる大学生です！ 普段はReact, Honoを中心にWeb開発の勉強をしています。 英語を勉強する時間がなかなか取れないので、毎朝LINEに英語のニュースが届くアプリを作ってみました！ ↓リポジトリ 英語を勉強したいけど...",
           "sourceMetadata": {
             "topic": "技術",
-            "sourceName": "はてなブックマーク",
+            "sourceName": "Qiita人気投稿",
             "sourceRefs": [
-              "はてなブックマーク"
+              "Qiita人気投稿"
             ]
           },
           "facts": [
             {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+              "text": "Qiita人気投稿 で確認",
+              "source_url": "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
               "source_date": "2027-01-01"
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・根拠抜粋との不一致",
-          "summaryReason": "EVIDENCE_MISMATCH"
+          "summaryStatus": "Gemini要約失敗・HTTP 503",
+          "summaryReason": "HTTP_503"
         },
         {
-          "headline": "目次 — AI駆動型セキュア設計・開発",
-          "rankScore": 78,
+          "headline": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+          "rankScore": 74,
           "importance": "A",
           "rankReasons": [
-            "AI",
             "開発",
             "技術",
-            "はてブ 33件"
+            "はてブ 72件"
           ],
-          "sourceExcerpt": "",
+          "sourceExcerpt": "Microsoftの元ゼネラルマネージャーで、WindowsやInternet Explorer、Visual Basicの開発に携わったDavid Sobeski氏が、Windowsアプリ開発のあり方について興味深い意見を示したことがわかりました。 同氏は、Microsoftが長年使われてきた「Win32」から離れ、C#や新しい開発フレームワークへ移行してきたことが、Windows...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "はてなブックマーク",
@@ -378,17 +433,13 @@
           "facts": [
             {
               "text": "はてなブックマーク で確認",
-              "source_url": "https://sorane.dev/books/security/ja/toc",
-              "source_date": "2027-01-01"
-            },
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://sorane.dev/books/security/toc",
+              "source_url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
               "source_date": "2027-01-01"
             }
           ],
           "implications": [],
-          "summaryStatus": "抜粋不足"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "AI時代に、なぜ登壇するのか。1年で18回登壇して感じたこと",
@@ -414,8 +465,60 @@
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
-          "summaryReason": "ROW_MISSING"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "Ask HN: What tools are you using to avoid AI lock in?",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI"
+          ],
+          "sourceExcerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall",
+          "sourceMetadata": {
+            "sourceName": "Hacker News（100pt以上）",
+            "sourceRefs": [
+              "Hacker News（100pt以上）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Hacker News（100pt以上） で確認",
+              "source_url": "https://news.ycombinator.com/item?id=51147014",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "【CloudFormation】PCへのインストール不要！人数分のAI-DLC環境（code-server）をAWSに作る",
+          "rankScore": 73,
+          "importance": "A",
+          "rankReasons": [
+            "AI",
+            "基盤"
+          ],
+          "sourceExcerpt": "新年あけましておめでとうございます。本年もどうぞよろしくお願いいたします。 AWS内製化支援「テクニカルエスコート」担当の間世田です。 AI-DLCは、従来の開発手法と比べて、非エンジニアが開発に参加しやすくなることは大 […]",
+          "sourceMetadata": {
+            "sourceName": "TechHarmony",
+            "sourceRefs": [
+              "企業テックブログRSS（yamadashy）",
+              "TechHarmony"
+            ]
+          },
+          "facts": [
+            {
+              "text": "TechHarmony で確認",
+              "source_url": "https://blog.usize-tech.com/aidlc-training-environment-code-server/",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "動画生成AI「BACH」を用いた72秒の短編アニメ制作記録",
@@ -438,12 +541,6 @@
               "text": "DevelopersIO で確認",
               "source_url": "https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/",
               "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "動画制作の経験を持たない開発者でも、動画生成AIを活用して短編アニメーションのプロトタイプ作成などを自前で行える可能性がある。",
-              "confidence": "hypothesis"
             }
           ],
           "summary": "動画制作未経験者が、動画生成AI「BACH」を用いて72秒の短編アニメを制作した事例が紹介されている。絵コンテに基づく場面ごとの生成やつなぎの修正に加え、Montageによる一括生成との比較、所要時間や費用、実際の指示文などが共有されている。",
@@ -510,7 +607,13 @@
             ]
           },
           "reportedFact": "動画を一度も作ったことがない人物が、動画生成AI「BACH」を用いて72秒の短編アニメを作成した。",
-          "why_it_matters": "動画生成AIを用いた個別生成と一括生成の違いや、制作にかかる時間・費用・指示文の具体例を把握できるため。"
+          "why_it_matters": "動画生成AIを用いた個別生成と一括生成の違いや、制作にかかる時間・費用・指示文の具体例を把握できるため。",
+          "implications": [
+            {
+              "text": "動画制作の経験を持たない開発者でも、動画生成AIを活用して短編アニメーションのプロトタイプ作成などを自前で行える可能性がある。",
+              "confidence": "hypothesis"
+            }
+          ]
         },
         {
           "headline": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -537,43 +640,15 @@
           "summaryStatus": "抜粋不足"
         },
         {
-          "headline": "【GitHub日報】MCPで操れる表計算gridcraftが登場、cursor/pluginsは+2,121 — 2027-01-01",
-          "rankScore": 71,
-          "importance": "A",
-          "rankReasons": [
-            "OSS",
-            "開発",
-            "技術"
-          ],
-          "sourceExcerpt": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。 🆕 初登場（First Timers） 今日初めてトレンド入りしたリポジトリ。 storytold/gridcraft — ⭐ 8,528（+34） Rus...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "Qiita人気投稿",
-            "sourceRefs": [
-              "Qiita人気投稿"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/Git_Dayori/items/185cc5edab1c466632a2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-              "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
-          "summaryReason": "ROW_MISSING"
-        },
-        {
-          "headline": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
-          "rankScore": 70,
+          "headline": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+          "rankScore": 72,
           "importance": "A",
           "rankReasons": [
             "AI",
             "技術",
-            "はてブ 130件"
+            "はてブ 53件"
           ],
-          "sourceExcerpt": "生存戦略というより、妖怪化とか発狂しない戦略が大事そう。 ステータス脅威状態にならないなど(変なプライドでおかしくなる) — null-sensei (@GOROman) January 1, 2027 AIで昨日まで得意だったことが今日は誰でもできるようになる。オレも例外じゃない。得意だったはずのことがあっさりショートカットされる。そのとき...",
+          "sourceExcerpt": "2027.01.01 宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 カテゴリ：研究関連の現状報告 そもそも理論の形式化にこれほど時間が掛かるのは何故か？ 昨年1月1日に公開したブログ記事（および新年のご挨拶）でもご報告した通り、一昨年（2025年）の後半以降、私は定理証明支援系ソフトLeanによる宇宙際タ...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "はてなブックマーク",
@@ -584,13 +659,13 @@
           "facts": [
             {
               "text": "はてなブックマーク で確認",
-              "source_url": "https://note.com/goroman/n/n6716ea83390b",
+              "source_url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
               "source_date": "2027-01-01"
             }
           ],
           "implications": [],
-          "summaryStatus": "Gemini要約失敗・記事単位の応答なし",
-          "summaryReason": "ROW_MISSING"
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         },
         {
           "headline": "AI翻訳時代における人間の学びと判断力",
@@ -613,12 +688,6 @@
               "text": "ライフハッカー日本版 で確認",
               "source_url": "https://www.lifehacker.jp/article/2701-why-we-still-need-to-learn-in-the-ai-era/",
               "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "AIによる翻訳技術が進化するなかで、語学や知識の習得アプローチを再検討する仮説が考えられる。",
-              "confidence": "hypothesis"
             }
           ],
           "summary": "スマートグラスなどAI翻訳が普及する時代において人間が学ぶ意味と判断力を養う方法について、スタンフォード大学の調査データや有識者の見解を交えて考察されている。",
@@ -662,264 +731,13 @@
             ]
           },
           "reportedFact": "スマートグラスによるAI翻訳の登場を背景に、人間が学ぶ意味と判断力を養う方法がスタンフォード大学の調査データなどを交えて考察されている。",
-          "why_it_matters": "AI普及環境において人間側の学習や判断力習得の在り方を確認できるため。"
-        },
-        {
-          "headline": "西松建設とドーナッツロボティクス、フィジカルAIを共同開発",
-          "rankScore": 69,
-          "importance": "A",
-          "rankReasons": [
-            "AI",
-            "端末"
-          ],
-          "sourceExcerpt": "ドーナッツロボティクスと西松建設が資本業務提携を締結し、建設現場へのフィジカルAI導入に向けた共同開発を開始する。ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており、1年後の現場稼働を目指している。",
-          "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "ギズモード・ジャパン",
-            "sourceRefs": [
-              "ギズモード・ジャパン"
-            ]
-          },
-          "facts": [
-            {
-              "text": "ギズモード・ジャパン で確認",
-              "source_url": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
-              "source_date": "2027-01-01"
-            }
-          ],
+          "why_it_matters": "AI普及環境において人間側の学習や判断力習得の在り方を確認できるため。",
           "implications": [
             {
-              "text": "既存重機をそのまま活用するロボット技術により、現場向け自動化システムの実装手法が変化する可能性がある。",
+              "text": "AIによる翻訳技術が進化するなかで、語学や知識の習得アプローチを再検討する仮説が考えられる。",
               "confidence": "hypothesis"
             }
-          ],
-          "summary": "ドーナッツロボティクスと西松建設が資本業務提携を締結し、建設現場へのフィジカルAI導入に向けた共同開発を開始した。ヒューマノイドロボットが油圧ショベルカーを操作する実験動画も公開されており、人材不足対策として1年後の現場稼働を目指している。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "西松建設とドーナッツロボティクスが資本業務提携し共同開発を開始。",
-                "evidence": "ドーナッツロボティクスと西松建設が資本業務提携を締結し、建設現場へのフィジカルAI導入に向けた共同開発を開始する。"
-              },
-              {
-                "text": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画が公開。",
-                "evidence": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており"
-              },
-              {
-                "text": "1年後の建設現場での稼働を目指している。",
-                "evidence": "1年後の現場稼働を目指している。"
-              }
-            ],
-            "technical": [
-              {
-                "text": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する技術。",
-                "evidence": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており"
-              },
-              {
-                "text": "建設現場へのフィジカルAIの導入開発。",
-                "evidence": "建設現場へのフィジカルAI導入に向けた共同開発を開始する。"
-              }
-            ],
-            "comparison": [],
-            "impact": [
-              {
-                "text": "建設現場の人材不足に対する解決手段となる可能性がある。",
-                "evidence": "建設現場へフィジカルAI導入、人材不足の解決策となるか"
-              }
-            ],
-            "actions": [
-              {
-                "text": "公開されている実験動画を確認する。",
-                "evidence": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており"
-              }
-            ],
-            "keywords": [
-              {
-                "text": "フィジカルAI",
-                "evidence": "建設現場へのフィジカルAI導入に向けた共同開発を開始する。"
-              },
-              {
-                "text": "ヒューマノイドロボット",
-                "evidence": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており"
-              },
-              {
-                "text": "油圧ショベルカー",
-                "evidence": "ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており"
-              }
-            ]
-          },
-          "reportedFact": "ドーナッツロボティクスと西松建設が資本業務提携を結び、ヒューマノイドロボットによる既存重機操作を含むフィジカルAIの現場稼働を1年後に目指して共同開発を開始した。",
-          "why_it_matters": "建設業界の人材不足解決に向けたフィジカルAIとロボット適用の進捗を知ることができるため。"
-        },
-        {
-          "headline": "iPhone 20 ProのMagSafe部品画像、中心に小輪を追加か",
-          "rankScore": 69,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "端末"
-          ],
-          "sourceExcerpt": "MacRumorsは2026年12月31日、『iPhone 20 Pro』向けとされる『MagSafe』部品の画像を報じました。中国のリーカーが投稿した画像で、中心部に小さな輪が加わった形です。 画像を『Weibo』へ投 […]",
-          "sourceMetadata": {
-            "topic": "端末",
-            "sourceName": "AppBank",
-            "sourceRefs": [
-              "AppBank"
-            ]
-          },
-          "facts": [
-            {
-              "text": "AppBank で確認",
-              "source_url": "https://www.appbank.net/2027/01/01/goods-books/3219391.php",
-              "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "MagSafeの部品形状変更により、対応周辺機器の磁力配置や設計検証への影響が生じる可能性がある。",
-              "confidence": "hypothesis"
-            }
-          ],
-          "summary": "MacRumorsが報じたところによると、iPhone 20 Pro向けとされるMagSafe部品で、中心部に小さな輪が加わった設計変更の画像が中国のリーカーにより投稿された。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "iPhone 20 Pro向けとされるMagSafe部品の画像が報じられた。",
-                "evidence": "MacRumorsは2026年12月31日、『iPhone 20 Pro』向けとされる『MagSafe』部品の画像を報じました。"
-              },
-              {
-                "text": "中心部に小さな輪が加わった形状に変更されている。",
-                "evidence": "中心部に小さな輪が加わった形です。"
-              },
-              {
-                "text": "中国のリーカーが投稿した画像に基づいている。",
-                "evidence": "中国のリーカーが投稿した画像で"
-              }
-            ],
-            "technical": [
-              {
-                "text": "中心部に小さな輪が追加されたMagSafe部品設計。",
-                "evidence": "中心部に小さな輪が加わった形です。"
-              }
-            ],
-            "comparison": [],
-            "impact": [],
-            "actions": [],
-            "keywords": [
-              {
-                "text": "iPhone 20 Pro",
-                "evidence": "『iPhone 20 Pro』向けとされる『MagSafe』部品の画像を報じました。"
-              },
-              {
-                "text": "MagSafe",
-                "evidence": "『iPhone 20 Pro』向けとされる『MagSafe』部品の画像を報じました。"
-              },
-              {
-                "text": "Weibo",
-                "evidence": "画像を『Weibo』へ投"
-              }
-            ]
-          },
-          "reportedFact": "MacRumorsが中心部に小さな輪が加わったiPhone 20 Pro向けとされるMagSafe部品の画像を報じた。",
-          "why_it_matters": "次世代iPhoneのMagSafe機構に施される可能性のあるハードウェア設計の変更点を確認できるため。"
-        },
-        {
-          "headline": "AI主導のコーディングに伴うターミナル中心の開発環境への変化",
-          "rankScore": 68,
-          "importance": "A",
-          "rankReasons": [
-            "開発",
-            "技術",
-            "はてブ 108件"
-          ],
-          "sourceExcerpt": "普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってな...",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://blog.64p.org/entry/2027/01/01/101550",
-              "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [
-            {
-              "text": "AIにコード記述を任せるワークフローへの移行により、IDEからターミナル重視の作業環境へと再編される可能性がある。",
-              "confidence": "hypothesis"
-            }
-          ],
-          "summary": "2025年から2年を経て開発環境が変化し、コード作成の主軸がAIへ移行したことが示されています。エディタやIDEの利用からターミナル中心の運用へと変わり、以前使われていたGolandなどのIDEが使われなくなる傾向が述べられています。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "コードを書く主体がAIになったことが最も大きな変化である。",
-                "evidence": "一番大きいのは、コードを書くのが AI になったこと。"
-              },
-              {
-                "text": "ツールの話題がエディタやIDEからターミナルへと変化した。",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              },
-              {
-                "text": "過去に使用を再開したGolandなどのIDEを使用しなくなった。",
-                "evidence": "前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってな"
-              }
-            ],
-            "technical": [
-              {
-                "text": "コードの記述をAIが行う環境へと移行している。",
-                "evidence": "一番大きいのは、コードを書くのが AI になったこと。"
-              },
-              {
-                "text": "エディタやIDEではなくターミナルを中心とした環境にシフトしている。",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              }
-            ],
-            "comparison": [
-              {
-                "text": "2025年時点ではGolandなどのIDEを使う方針だったが現在はIDEを使っていない。",
-                "evidence": "前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってな"
-              }
-            ],
-            "impact": [
-              {
-                "text": "コード作成をAIに委ねることでIDEではなくターミナル主体の業務環境へ変わる可能性がある。",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              }
-            ],
-            "actions": [],
-            "keywords": [
-              {
-                "text": "Mac OSX",
-                "evidence": "普段使ってる Mac OSX アプリのリスト"
-              },
-              {
-                "text": "AI",
-                "evidence": "コードを書くのが AI になったこと。"
-              },
-              {
-                "text": "エディタ",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              },
-              {
-                "text": "IDE",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              },
-              {
-                "text": "ターミナル",
-                "evidence": "エディタや IDE の話だったのが、ターミナルの話になってしまった。"
-              },
-              {
-                "text": "Goland",
-                "evidence": "前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが"
-              }
-            ]
-          },
-          "reportedFact": "コードの作成がAIになったことで、開発環境がエディタやIDEからターミナル中心へと変化した。",
-          "why_it_matters": "コーディング作業をAIが担う時代における開発ツールの変化を把握できるため。"
+          ]
         }
       ]
     }

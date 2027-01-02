@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-02</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</guid><description>15記事 / AI要約 8件
+<rss version="2.0"><channel><title>Signal Shelf 技術ニュース</title><link>https://ma-san229.github.io/personal-ai-news-hub/</link><description>日次の技術ニュースダイジェスト。AI要約の未生成状態を明示。</description><language>ja</language><item><title>技術ニュース 2027-01-02</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-02</guid><description>15記事 / AI要約 5件
 Markdown変換における検証設計と誤情報対策：架空ファイルを用いた検証において、定義断片の欠落や余分がゼロであっても誤情報や脱落が発生することが判明しました。検証器が対象とした集合外の状態や意味は保証されないため、本稿では検証を10層に分類し、合格の定義とそれでも残る課題を対にした契約表を実測条件つきで提示して検証設計論を展開しています。
 AIエージェント向け開発スキル集agent-skillsの公開：AIコーディングエージェントによる場当たり的な修正や不適切なファイル分割といった課題に対し、開発の判断基準を再利用可能にするスキル集naoyoshinori/agent-skillsが公開されました。特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つのSKILL.mdを収録しています。
+目次 — AI駆動型セキュア設計・開発（AI要約未生成）
 最新大規模言語モデルGrok 5のベータ版発表：SpaceXSIが最新の大規模言語モデルGrok 5をベータ版として発表しました。SpaceXとTeslaのエンジニアリングベンチマークにおいてGPT-6.3 Astraなどの他社フロンティアモデルを上回る結果を示しており、Artificial Analysisでもトップクラスのモデルの一つとして評価されています。
-無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能（AI要約未生成）
-Claude Codeと組み合わせるおすすめツール6選 | Docker（AI要約未生成）</description></item>
+error 172/369を分母から消さない。定期ジョブの『完了』を4段階に分けて読み戻す設計【AIエージェント運用】（AI要約未生成）</description></item>
 <item><title>技術ニュース 2027-01-01</title><link>https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</link><guid isPermaLink="true">https://ma-san229.github.io/personal-ai-news-hub/?date=2027-01-01</guid><description>15記事 / AI要約 4件
 Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」（AI要約未生成）
 AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話（AI要約未生成）
