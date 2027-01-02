@@ -110,124 +110,6 @@
           ]
         },
         {
-          "headline": "AIエージェント向け開発スキル集agent-skillsの公開",
-          "rankScore": 84,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発"
-          ],
-          "sourceExcerpt": "AIコーディングエージェントに実装やリファクタリングを任せると、ドメインの責務を考慮しないファイル分割や、テストを通すためだけの場当たり的な修正が発生することがあります。こうした問題に対して、モデルや開発ツールごとの細かなプロンプト調整ではなく、ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。 収録しているのは、特定のプログラミング言語",
-          "sourceMetadata": {
-            "sourceName": "Zenn（トピック: LLM）",
-            "sourceRefs": [
-              "Zenn（トピック: LLM）"
-            ]
-          },
-          "facts": [
-            {
-              "text": "Zenn（トピック: LLM） で確認",
-              "source_url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
-              "source_date": "2027-01-01"
-            }
-          ],
-          "summary": "AIコーディングエージェントによる場当たり的な修正や不適切なファイル分割といった課題に対し、開発の判断基準を再利用可能にするスキル集naoyoshinori/agent-skillsが公開されました。特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つのSKILL.mdを収録しています。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "開発判断基準を再利用可能にしたスキル集naoyoshinori/agent-skillsが公開された",
-                "evidence": "ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。"
-              },
-              {
-                "text": "言語やフレームワークやAIモデルに依存しない3つのSKILL.mdを収録している",
-                "evidence": "特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つの SKILL.md です。"
-              },
-              {
-                "text": "不適切なファイル分割やテスト通過のみを狙った場当たり的修正への対処を目的とする",
-                "evidence": "ドメインの責務を考慮しないファイル分割や、テストを通すためだけの場当たり的な修正が発生することがあります。"
-              }
-            ],
-            "technical": [
-              {
-                "text": "プログラミング言語やフレームワークやモデルに依存しない3つのSKILL.mdで構成される",
-                "evidence": "特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つの SKILL.md です。"
-              }
-            ],
-            "comparison": [
-              {
-                "text": "モデルや開発ツールごとの細かなプロンプト調整ではなく判断基準そのものを再利用可能にしている",
-                "evidence": "モデルや開発ツールごとの細かなプロンプト調整ではなく、ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。"
-              }
-            ],
-            "impact": [
-              {
-                "text": "エージェントによる実装やリファクタリング時に開発の判断基準を共通して適用できるようになる可能性がある",
-                "evidence": "ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。"
-              }
-            ],
-            "actions": [
-              {
-                "text": "公開されたスキル集naoyoshinori/agent-skillsの内容を確認する",
-                "evidence": "ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。"
-              }
-            ],
-            "keywords": [
-              {
-                "text": "AIコーディングエージェント",
-                "evidence": "AIコーディングエージェントに実装やリファクタリングを任せると、"
-              },
-              {
-                "text": "agent-skills",
-                "evidence": "スキル集 naoyoshinori/agent-skills を公開しました。"
-              },
-              {
-                "text": "SKILL.md",
-                "evidence": "特定のプログラミング言語やフレームワーク、AIモデルに依存しない3つの SKILL.md です。"
-              },
-              {
-                "text": "リファクタリング",
-                "evidence": "AIコーディングエージェントに実装やリファクタリングを任せると、"
-              }
-            ]
-          },
-          "reportedFact": "ソフトウェア開発の判断基準を再利用可能な形にしたスキル集naoyoshinori/agent-skillsが公開されました。",
-          "why_it_matters": "AIコーディングエージェントの出力品質改善に向けたプロンプト調整以外の判断基準共有のアプローチを知るためです。",
-          "implications": [
-            {
-              "text": "言語やモデルに依存しない判断基準を導入することでエージェントの場当たり的な修正を減らせる可能性があります。",
-              "confidence": "hypothesis"
-            }
-          ]
-        },
-        {
-          "headline": "目次 — AI駆動型セキュア設計・開発",
-          "rankScore": 82,
-          "importance": "S",
-          "rankReasons": [
-            "AI",
-            "開発",
-            "技術",
-            "はてブ 68件"
-          ],
-          "sourceExcerpt": "",
-          "sourceMetadata": {
-            "topic": "技術",
-            "sourceName": "はてなブックマーク",
-            "sourceRefs": [
-              "はてなブックマーク"
-            ]
-          },
-          "facts": [
-            {
-              "text": "はてなブックマーク で確認",
-              "source_url": "https://sorane.dev/books/security/ja/toc",
-              "source_date": "2027-01-01"
-            }
-          ],
-          "implications": [],
-          "summaryStatus": "抜粋不足"
-        },
-        {
           "headline": "最新大規模言語モデルGrok 5のベータ版発表",
           "rankScore": 82,
           "importance": "S",
@@ -356,27 +238,26 @@
           "summaryReason": "HTTP_503"
         },
         {
-          "headline": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-          "rankScore": 81,
-          "importance": "S",
+          "headline": "常時録音のAIレコーダーは高いので、DIYした",
+          "rankScore": 75,
+          "importance": "A",
           "rankReasons": [
             "AI",
-            "OSS",
-            "開発",
-            "総合"
+            "技術",
+            "はてブ 85件"
           ],
-          "sourceExcerpt": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 続きを読む...",
+          "sourceExcerpt": "私はボイスレコーダーを、基本的に常時録音で使っています。録音の必要の生じるたびにスイッチを入れるのではなく、録音を避けるべき場面以外でほぼ回しっぱなしです。 これを既製品のAIレコーダーでやると、かなり高いです。だからDIYしています。使っているのは小さな録音機とMac(Windowsでも可です。)だけです。Macに...",
           "sourceMetadata": {
-            "topic": "総合",
-            "sourceName": "GIGAZINE",
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
             "sourceRefs": [
-              "GIGAZINE"
+              "はてなブックマーク"
             ]
           },
           "facts": [
             {
-              "text": "GIGAZINE で確認",
-              "source_url": "https://gigazine.net/news/20270101&#45;9router/",
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/",
               "source_date": "2027-01-01"
             }
           ],
@@ -385,16 +266,14 @@
           "summaryReason": "HTTP_503"
         },
         {
-          "headline": "【個人開発】毎朝LINEに英語のニュースが届くアプリ「DailyEnglish」を作りました！【Hono/Cloudflare Workers/D1/Workers AI/Drizzle/LINE Messaging API】",
-          "rankScore": 80,
-          "importance": "S",
+          "headline": "Dataverse for Teams 終了に備える ― Claude Code × Skills for Copilot Studio で進めるチャットボット再構築",
+          "rankScore": 74,
+          "importance": "A",
           "rankReasons": [
             "AI",
-            "開発",
-            "基盤",
             "技術"
           ],
-          "sourceExcerpt": "はじめに こんにちは！27卒でエンジニアになる大学生です！ 普段はReact, Honoを中心にWeb開発の勉強をしています。 英語を勉強する時間がなかなか取れないので、毎朝LINEに英語のニュースが届くアプリを作ってみました！ ↓リポジトリ 英語を勉強したいけど...",
+          "sourceExcerpt": "この記事の想定読者 Teams の中で作ったチャットボットやアプリがあり、Dataverse for Teams の終了への対応を考えている方 Copilot Studio でエージェントを作ったものの、トピックが増えて画面での編集が大変になってきた方 Claude C...",
           "sourceMetadata": {
             "topic": "技術",
             "sourceName": "Qiita人気投稿",
@@ -405,7 +284,7 @@
           "facts": [
             {
               "text": "Qiita人気投稿 で確認",
-              "source_url": "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+              "source_url": "https://qiita.com/daizou703/items/4862f871dabdf945b60f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
               "source_date": "2027-01-01"
             }
           ],
@@ -434,6 +313,59 @@
             {
               "text": "はてなブックマーク で確認",
               "source_url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "DOS・Windows 95/98エミュレーター「Rust-DOS」公開｜Android・Linux携帯ゲーム機にも対応",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "基盤",
+            "技術",
+            "はてブ 75件"
+          ],
+          "sourceExcerpt": "タグ AOKZOE A1AYANEO 2AYANEO AIRAYANEO NEXTAYANEO SLIDEGPD WIN Max 2GPD WIN4GPD XP PlusMSXゲームキューブレビュー使い方改造分解カスタムモデルニンテンドースイッチニンテンドー64ゲームボーイポケットゲームボーイカラーゲームボーイアドバンスゲームボーイアドバンスSPゲームボーイミクロゲームボーイマクロゲ...",
+          "sourceMetadata": {
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
+            "sourceRefs": [
+              "はてなブックマーク"
+            ]
+          },
+          "facts": [
+            {
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://tonchikiroku.com/rust-dos/",
+              "source_date": "2027-01-01"
+            }
+          ],
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
+        },
+        {
+          "headline": "投機的デコーディングを4コアCPUで測ったら、コード修正は1.5〜2.1倍、日本語メールは0.64倍でした",
+          "rankScore": 74,
+          "importance": "A",
+          "rankReasons": [
+            "開発"
+          ],
+          "sourceExcerpt": "こんにちは、Ziyu です。 小さいモデルが続きを予想し、大きいモデルがまとめて確かめる「投機的デコーディング」を試しました。4コアのクラウド CPU（Mac ではありません）で測ると、コードの修正は1.5〜2.1倍速くなり、日本語のメールと英語の物語は逆に4割ほど遅くなりました。 結果を再生して見られるデモも作りました（リンクは記事の最後にあります）。その途中で、Mac での所要時間の見積もりに3つの見落としがありました。この記事では",
+          "sourceMetadata": {
+            "sourceName": "Zenn（トピック: LLM）",
+            "sourceRefs": [
+              "Zenn（トピック: LLM）"
+            ]
+          },
+          "facts": [
+            {
+              "text": "Zenn（トピック: LLM） で確認",
+              "source_url": "https://zenn.dev/zguo/articles/3e3c18f8dd6d00",
               "source_date": "2027-01-01"
             }
           ],
@@ -668,76 +600,31 @@
           "summaryReason": "PROVIDER_STOP"
         },
         {
-          "headline": "AI翻訳時代における人間の学びと判断力",
-          "rankScore": 69,
-          "importance": "A",
+          "headline": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+          "rankScore": 54,
+          "importance": "B",
           "rankReasons": [
-            "AI",
-            "ビジネス"
+            "技術",
+            "はてブ 83件"
           ],
-          "sourceExcerpt": "AIが普及する時代において人間が学ぶ意味と判断力を養う方法を、スタンフォード大学の調査データや有識者の見解を交えて考察する。",
+          "sourceExcerpt": "うかうかしていたら年が明けてしまいました．みなさま今年もよろしくお願いいたします． 年末年始の休暇なのでお仕事から離れてのんびりしていましたが，年が明けて早々こんな記事が流れてきました． 結論 多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動す...",
           "sourceMetadata": {
-            "topic": "ビジネス",
-            "sourceName": "ライフハッカー日本版",
+            "topic": "技術",
+            "sourceName": "はてなブックマーク",
             "sourceRefs": [
-              "ライフハッカー日本版"
+              "はてなブックマーク"
             ]
           },
           "facts": [
             {
-              "text": "ライフハッカー日本版 で確認",
-              "source_url": "https://www.lifehacker.jp/article/2701-why-we-still-need-to-learn-in-the-ai-era/",
+              "text": "はてなブックマーク で確認",
+              "source_url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
               "source_date": "2027-01-01"
             }
           ],
-          "summary": "スマートグラスなどAI翻訳が普及する時代において人間が学ぶ意味と判断力を養う方法について、スタンフォード大学の調査データや有識者の見解を交えて考察されている。",
-          "structuredSummary": {
-            "threeLines": [
-              {
-                "text": "スマートグラスによるAI翻訳が普及する時代の学びを問い直す。",
-                "evidence": "中国語の検定に合格した直後、スマートグラスがAI翻訳してくれた"
-              },
-              {
-                "text": "人間が学ぶ意味と判断力を養う方法を考察している。",
-                "evidence": "AIが普及する時代において人間が学ぶ意味と判断力を養う方法を"
-              },
-              {
-                "text": "スタンフォード大学の調査データや有識者の見解を交えている。",
-                "evidence": "スタンフォード大学の調査データや有識者の見解を交えて考察する。"
-              }
-            ],
-            "technical": [
-              {
-                "text": "スマートグラスによるAI翻訳技術。",
-                "evidence": "スマートグラスがAI翻訳してくれた"
-              }
-            ],
-            "comparison": [],
-            "impact": [],
-            "actions": [],
-            "keywords": [
-              {
-                "text": "スマートグラス",
-                "evidence": "スマートグラスがAI翻訳してくれた"
-              },
-              {
-                "text": "AI翻訳",
-                "evidence": "スマートグラスがAI翻訳してくれた"
-              },
-              {
-                "text": "AI",
-                "evidence": "AIが普及する時代において人間が学ぶ意味と判断力を養う方法を"
-              }
-            ]
-          },
-          "reportedFact": "スマートグラスによるAI翻訳の登場を背景に、人間が学ぶ意味と判断力を養う方法がスタンフォード大学の調査データなどを交えて考察されている。",
-          "why_it_matters": "AI普及環境において人間側の学習や判断力習得の在り方を確認できるため。",
-          "implications": [
-            {
-              "text": "AIによる翻訳技術が進化するなかで、語学や知識の習得アプローチを再検討する仮説が考えられる。",
-              "confidence": "hypothesis"
-            }
-          ]
+          "implications": [],
+          "summaryStatus": "要約保留・API異常のため中止",
+          "summaryReason": "PROVIDER_STOP"
         }
       ]
     }
